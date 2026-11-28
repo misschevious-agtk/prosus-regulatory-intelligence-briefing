@@ -18,10 +18,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-11-23-6ed6ef5e9e
-cluster_size: 180
+cluster_size: 231
 cluster_role: sibling
 cluster_canonical_slug: google-s-general-search-services-proposed-user-choice-conduct-requirem
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # AkzoNobel / Axalta merger inquiry

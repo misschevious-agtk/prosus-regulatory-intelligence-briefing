@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-d9a1f01ae4
-cluster_size: 5
+cluster_id: cluster-2026-11-21-e6b0bc1ff2
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: building-legal-ai-for-public-service-across-borders
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Building Legal AI for Public Service Across Borders

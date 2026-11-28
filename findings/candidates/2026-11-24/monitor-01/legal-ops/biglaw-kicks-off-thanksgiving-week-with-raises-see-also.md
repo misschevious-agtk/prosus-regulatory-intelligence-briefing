@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-11-20-3a2787b859
-cluster_size: 257
+cluster_id: cluster-2026-11-21-38e7d1f1fa
+cluster_size: 245
 cluster_role: sibling
-ranked_at: '2026-11-27T17:16:03+00:00'
-cluster_canonical_slug: openai-opens-astra-for-law-to-all-chatgpt-enterprise-customers-and-rel
+ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_canonical_slug: our-first-phase-of-embedded-assessments
 ---
 
 # Biglaw Kicks Off Thanksgiving Week With Raises — See Also

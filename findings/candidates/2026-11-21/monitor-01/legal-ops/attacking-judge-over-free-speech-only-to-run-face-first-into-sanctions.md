@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-2570df2fc5
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: attacking-judge-over-free-speech-only-to-run-face-first-into-sanctions
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_id: cluster-2026-11-21-f8e7cf8d07
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Attacking Judge Over Free Speech Only To Run Face First Into Sanctions Is Perfect Metaphor For LSU Football

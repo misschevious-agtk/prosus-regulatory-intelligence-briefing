@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-20-1d2271dbc8
-cluster_size: 8
+cluster_id: cluster-2026-11-21-3c2e26cd11
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: incoming-faxes-to-uspto-restored
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Issue with Incoming Faxes to USPTO

@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-da921d77c7
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: visiting-judges-return-to-the-federal-circuit
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_id: cluster-2026-11-21-8579914e01
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # The Wait for Oral Argument at the Federal Circuit

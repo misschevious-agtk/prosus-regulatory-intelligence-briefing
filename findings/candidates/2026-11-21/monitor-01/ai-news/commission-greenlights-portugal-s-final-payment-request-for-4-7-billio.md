@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-20-0d4a5e64a3
-cluster_size: 26
+cluster_id: cluster-2026-11-21-2a2a2efd57
+cluster_size: 8
 cluster_role: sibling
-cluster_canonical_slug: commission-greenlights-greece-s-final-payment-requests-for-11-32-billi
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_canonical_slug: commission-greenlights-portugal-s-final-payment-request-for-4-7-billio
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Commission greenlights Portugal's final payment request for €4.7 billion under NextGenerationEU

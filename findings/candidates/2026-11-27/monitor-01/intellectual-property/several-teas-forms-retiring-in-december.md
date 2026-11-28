@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-f683cf3b50
-cluster_size: 119
+cluster_id: cluster-2026-11-21-38760f2ab1
+cluster_size: 120
 cluster_role: sibling
 cluster_canonical_slug: uspto-announces-additions-to-solicitor-s-office
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Several TEAS forms retiring in December

@@ -1,0 +1,38 @@
+---
+date_found: 2026-11-28
+monitor: monitor-01
+domain: legal-ops
+source_url: https://abovethelaw.com/2026/11/how-lexisnexis-protege-helps-attorneys-meet-emerging-ai-standards/
+source_publisher: Above the Law
+source_date: Tue, 24 Nov 2026 18:48:00 +0000
+source_method: rss
+title: How LexisNexis Protégé Helps Attorneys Meet Emerging AI Standards
+matched_keywords:
+- Above the Law
+- LexisNexis
+match_count: 2
+status: candidate
+entities: []
+case_numbers: []
+cluster_id: cluster-2026-11-21-38e7d1f1fa
+cluster_size: 245
+cluster_role: sibling
+cluster_canonical_slug: our-first-phase-of-embedded-assessments
+ranked_at: '2026-11-28T15:59:31+00:00'
+---
+
+# How LexisNexis Protégé Helps Attorneys Meet Emerging AI Standards
+
+**Source:** [Above the Law](https://abovethelaw.com/2026/11/how-lexisnexis-protege-helps-attorneys-meet-emerging-ai-standards/)
+**Published:** Tue, 24 Nov 2026 18:48:00 +0000
+**Matched keywords (2):** Above the Law, LexisNexis
+
+## Summary excerpt
+
+[Sponsored] As expectations for legal AI grow, so does the importance of choosing a partner you can trust. The post How LexisNexis Protégé Helps Attorneys Meet Emerging AI Standards appeared first on Above the Law .
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

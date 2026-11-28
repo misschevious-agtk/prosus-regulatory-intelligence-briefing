@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-23-6392c7b2fc
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Elite Litigation Boutique Pays Bonuses Up To $187.5K

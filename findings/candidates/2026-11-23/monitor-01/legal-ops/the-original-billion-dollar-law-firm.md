@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-db1bb5ec10
-cluster_size: 4
+cluster_id: cluster-2026-11-21-7c12980c92
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: the-original-billion-dollar-law-firm
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # The Original Billion-Dollar Law Firm

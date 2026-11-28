@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-95910fa4bd
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: guest-post-the-outcome-of-ukipo-s-consultation-on-changes-to-the-uk-de
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_id: cluster-2026-11-21-a8abb8db62
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # [Guest post] The outcome of UKIPO’s consultation on changes to the UK designs framework

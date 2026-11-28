@@ -1,6 +1,6 @@
 # State of the Monitors — 2026 W48
 
-_Generated 2026-11-27T17:16:06.639170+00:00_
+_Generated 2026-11-28T15:59:33.937441+00:00_
 
 ## Summary
 

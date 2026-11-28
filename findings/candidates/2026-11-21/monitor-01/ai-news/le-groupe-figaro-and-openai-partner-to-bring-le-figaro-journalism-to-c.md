@@ -18,11 +18,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-20-39662ba7fe
-cluster_size: 17
-cluster_role: sibling
-cluster_canonical_slug: le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-c
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_id: cluster-2026-11-21-6c216ed717
+cluster_size: 15
+cluster_role: canonical
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT

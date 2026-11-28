@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-26-45fe5ee364
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: don-t-show-me-the-money
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Don’t Show Me The Money

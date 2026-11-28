@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-25-9769f41feb
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: 5-habits-that-keep-great-legal-rainmakers-on-top-of-their-game
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # 5 Habits That Keep Great Legal Rainmakers On Top Of Their Game

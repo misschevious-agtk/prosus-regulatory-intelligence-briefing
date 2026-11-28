@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-f683cf3b50
-cluster_size: 119
+cluster_id: cluster-2026-11-21-eb02baeda6
+cluster_size: 4
 cluster_role: sibling
-cluster_canonical_slug: uspto-announces-additions-to-solicitor-s-office
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_canonical_slug: attend-patent-center-and-docx-training
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Attend Patent Center and DOCX training

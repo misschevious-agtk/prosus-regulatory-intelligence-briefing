@@ -18,9 +18,9 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-11-23-8438592ba0
-cluster_size: 108
+cluster_size: 123
 cluster_role: sibling
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 cluster_canonical_slug: commission-welcomes-european-citizens-panel-recommendations-on-democra
 ---
 

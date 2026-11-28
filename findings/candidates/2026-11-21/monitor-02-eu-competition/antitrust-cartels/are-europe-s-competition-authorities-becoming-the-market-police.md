@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-be3b458b78
-cluster_size: 207
-cluster_role: sibling
-cluster_canonical_slug: strategic-review-of-cma-markets-remedies
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_id: cluster-2026-11-21-b5c84e2e0a
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Are Europe’s Competition Authorities Becoming the Market Police?

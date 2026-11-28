@@ -16,10 +16,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-23-7d2f4b7981
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: rule-17-real-party-in-interest-no-swapping-the-original-plaintiff-back
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # Rule 17 Real Party in Interest: No Swapping the Original Plaintiff Back After a Tactical Substitution

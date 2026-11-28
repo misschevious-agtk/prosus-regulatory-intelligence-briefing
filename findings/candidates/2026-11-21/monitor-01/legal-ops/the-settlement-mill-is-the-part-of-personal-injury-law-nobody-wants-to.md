@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-20-50e46129cf
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: the-settlement-mill-is-the-part-of-personal-injury-law-nobody-wants-to
-ranked_at: '2026-11-27T17:16:03+00:00'
+cluster_id: cluster-2026-11-21-36aceac572
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # The Settlement Mill Is The Part Of Personal Injury Law Nobody Wants To Talk About

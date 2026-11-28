@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-21-4976aa5f5a
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-11-27T17:16:03+00:00'
+ranked_at: '2026-11-28T15:59:31+00:00'
 ---
 
 # The EU and the United Kingdom turn closeness into common strength and prosperity at second bilateral summit

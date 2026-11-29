@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-bc13bedb63
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: litigation-boutique-offering-bonuses-up-to-247k
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-b989b3a4f7
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Litigation Boutique Offering Bonuses Up To $247K

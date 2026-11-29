@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-0c2ff67fe5
+cluster_id: cluster-2026-11-22-025e608c38
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: as-ross-seeks-to-come-back-from-the-dead-clio-sues-to-keep-from-having
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # As ROSS Seeks to Come Back from the Dead, Clio Sues to Keep from Having to Resume Its Case Law Feed

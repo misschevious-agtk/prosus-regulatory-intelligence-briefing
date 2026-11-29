@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-022b8017ec
+cluster_id: cluster-2026-11-22-cbfbe77e07
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: updated-service-alert-outlook-access-issues
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # UPDATED: Service Alert: Outlook Access Issues

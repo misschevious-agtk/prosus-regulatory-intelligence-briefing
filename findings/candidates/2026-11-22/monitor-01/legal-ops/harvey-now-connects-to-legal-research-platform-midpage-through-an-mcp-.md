@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-3ed5313bc3
+cluster_id: cluster-2026-11-22-c9cb748f67
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: harvey-now-connects-to-legal-research-platform-midpage-through-an-mcp-
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Harvey Now Connects to Legal Research Platform Midpage Through An MCP Connector

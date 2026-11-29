@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-6e0d5e79d7
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: kirkland-s-125-million-trump-deal-was-never-written-down-but-the-hours
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-b50ed33ccf
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Kirkland’s $125 Million Trump Deal Was Never Written Down, But The Hours Sure Were

@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: Competition and Markets Authority
 case_numbers: []
-cluster_id: cluster-2026-11-21-38e7d1f1fa
-cluster_size: 245
+cluster_id: cluster-2026-11-22-9c5f4b1fc9
+cluster_size: 250
 cluster_role: sibling
 cluster_canonical_slug: our-first-phase-of-embedded-assessments
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Tell us your views on personal AI agents

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-ab11f616a8
-cluster_size: 3
+cluster_id: cluster-2026-11-22-49f7979787
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-failure-to-protect-our-soldiers
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # The Failure To Protect Our Soldiers

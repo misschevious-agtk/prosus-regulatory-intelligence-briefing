@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-b8b5617155
+cluster_id: cluster-2026-11-22-cc7e12dfc9
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: new-ai-model-shows-how-to-evacuate-for-fires-one-safe-step-at-a-time
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # New AI Model Shows How to Evacuate for Fires One Safe Step at a Time

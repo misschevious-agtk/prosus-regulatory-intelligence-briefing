@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-49a11b06dd
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: the-justice-department-s-law-school-to-prosecutor-pipeline-is-raising-
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-6392f90d66
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # The Justice Department’s Law School-To-Prosecutor Pipeline Is Raising Alarms

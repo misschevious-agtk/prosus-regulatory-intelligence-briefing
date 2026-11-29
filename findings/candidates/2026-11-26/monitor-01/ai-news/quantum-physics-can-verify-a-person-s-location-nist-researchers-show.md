@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-e020eb2e5a
+cluster_id: cluster-2026-11-22-1150889c22
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: quantum-physics-can-verify-a-person-s-location-nist-researchers-show
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Quantum Physics Can Verify a Person’s Location, NIST Researchers Show

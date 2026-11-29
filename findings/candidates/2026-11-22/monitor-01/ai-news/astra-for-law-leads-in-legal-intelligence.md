@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-04edb6d82a
+cluster_id: cluster-2026-11-22-98206ac5e2
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: astra-for-law-leads-in-legal-intelligence
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Astra for Law leads in legal intelligence

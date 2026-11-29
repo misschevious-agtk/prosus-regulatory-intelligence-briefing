@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-eb02baeda6
-cluster_size: 4
+cluster_id: cluster-2026-11-22-cb56c96e41
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: attend-patent-center-and-docx-training
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Attend Patent Center and DOCX training

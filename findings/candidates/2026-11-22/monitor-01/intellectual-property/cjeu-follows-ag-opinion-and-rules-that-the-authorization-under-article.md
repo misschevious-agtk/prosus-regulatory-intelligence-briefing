@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: CJEU
 case_numbers: []
-cluster_id: cluster-2026-11-21-3f6ea604da
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: cjeu-follows-ag-opinion-and-rules-that-the-authorization-under-article
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-05ac651067
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # CJEU follows AG Opinion and rules that the authorization under Article 17(1) of the DSM Directive also covers acts of reproduction

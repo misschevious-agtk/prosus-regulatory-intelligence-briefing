@@ -19,11 +19,11 @@ entities:
   jurisdiction: EU
   matched_alias: EPO
 case_numbers: []
-cluster_id: cluster-2026-11-21-a183cdaa89
-cluster_size: 67
+cluster_id: cluster-2026-11-22-9b7e2d88d2
+cluster_size: 69
 cluster_role: sibling
 cluster_canonical_slug: missed-a-patent-deadline-in-australia-or-new-zealand-due-to-the-micros
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # The Great Outlook Apocalypse of 2026 - Did you survive?

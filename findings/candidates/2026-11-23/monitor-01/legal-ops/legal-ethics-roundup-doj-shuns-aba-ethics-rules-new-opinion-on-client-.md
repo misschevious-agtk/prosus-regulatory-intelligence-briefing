@@ -20,9 +20,9 @@ entities:
   matched_alias: DOJ
 case_numbers: []
 cluster_id: cluster-2026-11-23-dbbed85d97
-cluster_size: 10
+cluster_size: 11
 cluster_role: canonical
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Legal Ethics Roundup: DOJ Shuns ABA Ethics Rules, New Opinion On Client Fraud, Katie Zacharia Bar Probe, SCOTUS Reform, Multijurisdictional Practice, Judicial Disclosures, AI Ethics Tracker & More

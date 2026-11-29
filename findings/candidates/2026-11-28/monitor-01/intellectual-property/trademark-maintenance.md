@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-21-38760f2ab1
-cluster_size: 120
+cluster_id: cluster-2026-11-22-3f3bfc9297
+cluster_size: 126
 cluster_role: sibling
-cluster_canonical_slug: uspto-announces-additions-to-solicitor-s-office
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Trademark Maintenance

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-fe57429c30
-cluster_size: 33
+cluster_id: cluster-2026-11-22-645ea937f2
+cluster_size: 22
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-11-20-26
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Elite Boutique Firm Announces Above-Market Salaries For Associates Ahead Of Thanksgiving

@@ -18,9 +18,9 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-11-26-53c24750a9
-cluster_size: 8
+cluster_size: 9
 cluster_role: canonical
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Temu commits to complying with EU consumer protection rules following action by national authorities

@@ -18,7 +18,7 @@ cluster_id: cluster-2026-11-23-aa6c82be84
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: the-money-train-see-generally
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # The Money Train — See Generally

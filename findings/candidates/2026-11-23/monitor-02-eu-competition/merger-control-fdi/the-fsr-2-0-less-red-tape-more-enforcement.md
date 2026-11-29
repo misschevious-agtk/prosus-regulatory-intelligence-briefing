@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-0af0c1110d
-cluster_size: 19
+cluster_id: cluster-2026-11-22-d7b9e4f0ee
+cluster_size: 18
 cluster_role: sibling
 cluster_canonical_slug: jd-com-ceconomy-and-metro-lisbon-takeaways-from-the-commission-s-first
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # The FSR 2.0: Less Red Tape, More Enforcement?

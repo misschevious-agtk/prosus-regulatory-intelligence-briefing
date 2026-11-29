@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-201c6b176f
+cluster_id: cluster-2026-11-22-ee2998ca3c
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: at-cliocon-legal-s-ai-future-is-already-here-along-with-3-000-people-e
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # At ClioCon, Legal’s AI Future Is Already Here, Along with 3,000 People Eager to Shape It

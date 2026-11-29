@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-21-cbd545ba9b
-cluster_size: 35
-cluster_role: sibling
-cluster_canonical_slug: la-cnil-a-prononc-38-nouvelles-sanctions-en-proc-dure-simplifi-e-depui
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-2f12369224
+cluster_size: 33
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026

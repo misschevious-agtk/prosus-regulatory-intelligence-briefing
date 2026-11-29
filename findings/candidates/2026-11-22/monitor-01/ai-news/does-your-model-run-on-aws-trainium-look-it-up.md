@@ -18,11 +18,10 @@ entities:
   jurisdiction: US
   matched_alias: AWS
 case_numbers: []
-cluster_id: cluster-2026-11-21-96fb6ac881
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: does-your-model-run-on-aws-trainium-look-it-up
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-db8f85a0bb
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Does Your Model Run on AWS Trainium? Look It Up

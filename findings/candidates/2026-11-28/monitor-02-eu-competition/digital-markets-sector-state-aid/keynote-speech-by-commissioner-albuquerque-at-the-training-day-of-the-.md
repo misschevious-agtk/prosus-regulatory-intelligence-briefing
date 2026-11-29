@@ -22,10 +22,10 @@ entities:
   matched_alias: ECB
 case_numbers: []
 cluster_id: cluster-2026-11-23-8438592ba0
-cluster_size: 123
+cluster_size: 116
 cluster_role: sibling
 cluster_canonical_slug: commission-welcomes-european-citizens-panel-recommendations-on-democra
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Keynote speech by Commissioner Albuquerque at the Training Day' of the 10th Anniversary of the ECB Simulation Conference for University Students

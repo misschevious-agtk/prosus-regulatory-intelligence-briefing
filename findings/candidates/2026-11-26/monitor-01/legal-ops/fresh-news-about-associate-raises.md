@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-26-3e0ac996db
-cluster_size: 12
+cluster_size: 16
 cluster_role: canonical
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Fresh News About Associate Raises

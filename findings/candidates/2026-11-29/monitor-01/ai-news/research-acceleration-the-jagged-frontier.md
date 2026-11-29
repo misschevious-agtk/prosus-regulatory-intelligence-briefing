@@ -1,0 +1,41 @@
+---
+date_found: 2026-11-29
+monitor: monitor-01
+domain: ai-news
+source_url: https://openai.com/index/research-acceleration-jagged-frontier
+source_publisher: OpenAI blog
+source_date: Wed, 18 Nov 2026 08:00:00 GMT
+source_method: rss
+title: 'Research acceleration: The jagged frontier'
+matched_keywords:
+- OpenAI
+match_count: 1
+status: candidate
+entities:
+- name: OpenAI
+  type: company
+  jurisdiction: US
+  matched_alias: OpenAI
+case_numbers: []
+cluster_id: cluster-2026-11-22-9c5f4b1fc9
+cluster_size: 250
+cluster_role: sibling
+cluster_canonical_slug: our-first-phase-of-embedded-assessments
+ranked_at: '2026-11-29T16:03:53+00:00'
+---
+
+# Research acceleration: The jagged frontier
+
+**Source:** [OpenAI blog](https://openai.com/index/research-acceleration-jagged-frontier)
+**Published:** Wed, 18 Nov 2026 08:00:00 GMT
+**Matched keywords (1):** OpenAI
+
+## Summary excerpt
+
+OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

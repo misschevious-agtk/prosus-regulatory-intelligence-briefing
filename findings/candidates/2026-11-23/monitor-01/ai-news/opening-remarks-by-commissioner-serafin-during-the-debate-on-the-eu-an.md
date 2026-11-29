@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-11-23-8438592ba0
-cluster_size: 123
+cluster_size: 116
 cluster_role: sibling
 cluster_canonical_slug: commission-welcomes-european-citizens-panel-recommendations-on-democra
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Opening remarks by Commissioner Serafin during the debate on the EU Anti-fraud Architecture Review (INI Report) at the European Parliament in Strasbourg

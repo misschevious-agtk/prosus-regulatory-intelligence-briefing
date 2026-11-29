@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-a3084aed53
+cluster_id: cluster-2026-11-22-8daffa396c
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: https-www-uspto-gov-tampa
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # https://www.uspto.gov/Tampa

@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-21-81395bf940
-cluster_size: 159
+cluster_id: cluster-2026-11-22-a52f965a03
+cluster_size: 114
 cluster_role: sibling
 cluster_canonical_slug: strategic-review-of-cma-markets-remedies
-ranked_at: '2026-11-28T15:59:31+00:00'
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Developer experience with IAM and Kubernetes

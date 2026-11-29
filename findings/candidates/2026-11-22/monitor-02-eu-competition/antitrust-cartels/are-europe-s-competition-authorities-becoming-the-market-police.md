@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-21-b5c84e2e0a
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: are-europe-s-competition-authorities-becoming-the-market-police
-ranked_at: '2026-11-28T15:59:31+00:00'
+cluster_id: cluster-2026-11-22-078c813bf4
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-11-29T16:03:53+00:00'
 ---
 
 # Are Europe’s Competition Authorities Becoming the Market Police?

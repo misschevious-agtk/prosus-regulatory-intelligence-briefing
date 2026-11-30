@@ -32,11 +32,10 @@ entities:
   jurisdiction: EU
   matched_alias: EDPB
 case_numbers: []
-cluster_id: cluster-2026-11-22-a8298d51dc
+cluster_id: cluster-2026-11-23-c6900d5612
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: digital-omnibus-eu-dpas-reject-many-proposed-changes-to-the-gdpr
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Digital Omnibus: EU DPAs reject many proposed changes to the GDPR

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-22-3becb57638
+cluster_id: cluster-2026-11-23-e3e08a8e94
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: chariot-claims-raises-10m-series-a-to-fuel-mass-consumer-arbitrations
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Chariot Claims Raises $10M Series A To Fuel Mass Consumer Arbitrations

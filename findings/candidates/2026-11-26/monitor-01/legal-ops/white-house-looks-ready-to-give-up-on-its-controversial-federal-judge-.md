@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-25-f17a8fc130
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: white-house-looks-ready-to-give-up-on-its-controversial-federal-judge-
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # White House Looks Ready To Give Up On Its Controversial Federal Judge Pick

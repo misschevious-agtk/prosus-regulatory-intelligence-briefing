@@ -18,11 +18,10 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-22-1102baf972
-cluster_size: 9
-cluster_role: sibling
-cluster_canonical_slug: nexfibre-substantial-merger-inquiry
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_id: cluster-2026-11-23-61cad17830
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # nexfibre / Substantial merger inquiry

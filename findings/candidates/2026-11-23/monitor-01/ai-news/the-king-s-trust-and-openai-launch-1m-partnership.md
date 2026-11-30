@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-22-f2eda9d413
-cluster_size: 13
+cluster_id: cluster-2026-11-23-5b1869d9f9
+cluster_size: 11
 cluster_role: sibling
 cluster_canonical_slug: le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-c
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # The King’s Trust and OpenAI launch £1m partnership

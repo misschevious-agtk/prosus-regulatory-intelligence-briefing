@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-22-26e28aea23
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: federal-circuit-reversal-rates-by-tribunal-district-courts-vs-the-ptab
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_id: cluster-2026-11-23-41e0978823
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Federal Circuit Reversal Rates by Tribunal: District Courts vs. the PTAB

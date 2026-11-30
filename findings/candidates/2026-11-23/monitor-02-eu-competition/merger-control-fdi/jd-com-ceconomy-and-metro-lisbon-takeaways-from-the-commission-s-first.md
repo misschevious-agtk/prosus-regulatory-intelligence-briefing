@@ -19,11 +19,10 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-22-d7b9e4f0ee
-cluster_size: 18
-cluster_role: sibling
-cluster_canonical_slug: jd-com-ceconomy-and-metro-lisbon-takeaways-from-the-commission-s-first
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_id: cluster-2026-11-23-5fd664c691
+cluster_size: 16
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # JD.com/CECONOMY and Metro Lisbon: Takeaways From The Commission’s First Two FSR Decisions Concerning Chinese Companies

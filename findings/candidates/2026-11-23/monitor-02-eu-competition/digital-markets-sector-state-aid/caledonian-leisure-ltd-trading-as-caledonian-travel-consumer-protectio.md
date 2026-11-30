@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-22-a52f965a03
-cluster_size: 114
+cluster_id: cluster-2026-11-23-af3c3969c8
+cluster_size: 69
 cluster_role: sibling
-cluster_canonical_slug: strategic-review-of-cma-markets-remedies
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_canonical_slug: ocs-mitie-merger-inquiry
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Caledonian Leisure Ltd trading as Caledonian Travel: consumer protection enforcement case

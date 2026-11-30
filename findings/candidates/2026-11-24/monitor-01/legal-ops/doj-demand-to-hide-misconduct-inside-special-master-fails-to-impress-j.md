@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-11-22-f449102c3a
-cluster_size: 3
+cluster_id: cluster-2026-11-23-da00fabe61
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: doj-demand-to-hide-misconduct-inside-special-master-fails-to-impress-j
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # DOJ Demand To Hide Misconduct Inside Special Master Fails To Impress Judge

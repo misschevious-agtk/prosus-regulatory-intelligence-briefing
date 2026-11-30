@@ -22,7 +22,7 @@ cluster_id: cluster-2026-11-24-6b49c824f2
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: supreme-court-tries-to-skirt-state-disclosure-laws-using-your-aunt-s-f
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Supreme Court Tries To Skirt State Disclosure Laws Using Your Aunt’s Facebook Privacy Notice

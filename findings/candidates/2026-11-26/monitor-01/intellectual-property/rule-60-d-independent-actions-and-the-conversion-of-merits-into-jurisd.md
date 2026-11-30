@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-22-8be7700930
-cluster_size: 5
+cluster_id: cluster-2026-11-23-2dd852e38d
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: rule-60-d-independent-actions-and-the-conversion-of-merits-into-jurisd
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Rule 60(d) Independent Actions and the Conversion of Merits Into Jurisdiction

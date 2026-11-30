@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-25-85c759e90b
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: the-global-war-on-vpns-draws-closer
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # The Global War On VPNs Draws Closer

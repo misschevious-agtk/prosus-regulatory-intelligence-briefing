@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-23-8438592ba0
-cluster_size: 116
+cluster_id: cluster-2026-11-30-88dfedc137
+cluster_size: 118
 cluster_role: sibling
-cluster_canonical_slug: commission-welcomes-european-citizens-panel-recommendations-on-democra
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Speech by Commissioner Lahbib at the European Parliament on Combating Gender-Based Violence in the Age of Digital Technology

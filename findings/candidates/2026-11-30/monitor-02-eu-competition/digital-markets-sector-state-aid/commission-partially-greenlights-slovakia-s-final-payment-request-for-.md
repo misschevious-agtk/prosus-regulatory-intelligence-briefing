@@ -1,0 +1,42 @@
+---
+date_found: 2026-11-30
+monitor: monitor-02-eu-competition
+domain: digital-markets-sector-state-aid
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620
+source_publisher: European Commission press
+source_date: Mon, 30 Nov 2026 09:39:21 GMT
+source_method: rss
+title: Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU
+matched_keywords:
+- resilience
+- European Commission
+match_count: 2
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+case_numbers: []
+cluster_id: cluster-2026-11-30-909675c7a1
+cluster_size: 8
+cluster_role: sibling
+cluster_canonical_slug: commission-greenlights-italy-s-final-payment-request-for-28-4-billion-
+ranked_at: '2026-11-30T19:59:40+00:00'
+---
+
+# Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620)
+**Published:** Mon, 30 Nov 2026 09:39:21 GMT
+**Matched keywords (2):** resilience, European Commission
+
+## Summary excerpt
+
+European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Slovakia's ninth and final payment request for €647 million under the Recovery and Resilience Facility, the centrepiece of NextGenerationEU.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

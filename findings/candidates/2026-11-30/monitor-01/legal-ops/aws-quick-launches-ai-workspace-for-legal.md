@@ -1,0 +1,40 @@
+---
+date_found: 2026-11-30
+monitor: monitor-01
+domain: legal-ops
+source_url: https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/
+source_publisher: Artificial Lawyer
+source_date: Mon, 30 Nov 2026 11:24:33 +0000
+source_method: rss
+title: AWS Quick Launches AI Workspace for Legal
+matched_keywords:
+- AWS
+match_count: 1
+status: candidate
+entities:
+- name: Amazon
+  type: bigtech
+  jurisdiction: US
+  matched_alias: AWS
+case_numbers: []
+cluster_id: cluster-2026-11-30-449a7b9e8d
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
+---
+
+# AWS Quick Launches AI Workspace for Legal
+
+**Source:** [Artificial Lawyer](https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/)
+**Published:** Mon, 30 Nov 2026 11:24:33 +0000
+**Matched keywords (1):** AWS
+
+## Summary excerpt
+
+Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise. This includes some of their own ...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

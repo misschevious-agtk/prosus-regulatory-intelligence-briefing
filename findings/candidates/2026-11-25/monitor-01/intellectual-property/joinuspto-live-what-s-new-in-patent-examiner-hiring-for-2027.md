@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-22-2681a0f94a
+cluster_id: cluster-2026-11-23-c2a8b03f91
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: joinuspto-live-what-s-new-in-patent-examiner-hiring-for-2027
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # JoinUSPTO Live: What’s new in patent examiner hiring for 2027

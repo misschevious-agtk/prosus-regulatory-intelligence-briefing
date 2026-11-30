@@ -20,11 +20,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-11-22-350b00319c
-cluster_size: 3
+cluster_id: cluster-2026-11-23-78f9e8bb1a
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: 18-years-of-federal-circuit-mandamus-the-rise-and-fall-of-the-texas-ve
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # 18 Years of Federal Circuit Mandamus: The Rise and Fall of the Texas Venue Surge

@@ -1,0 +1,45 @@
+---
+date_found: 2026-11-30
+monitor: monitor-02-eu-competition
+domain: merger-control-fdi
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616
+source_publisher: European Commission press
+source_date: Mon, 30 Nov 2026 07:57:22 GMT
+source_method: rss
+title: Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation
+matched_keywords:
+- commitments
+match_count: 1
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+- name: Meta Platforms
+  type: bigtech
+  jurisdiction: US
+  matched_alias: Facebook
+case_numbers: []
+cluster_id: cluster-2026-11-30-88dfedc137
+cluster_size: 118
+cluster_role: sibling
+cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
+ranked_at: '2026-11-30T19:59:40+00:00'
+---
+
+# Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616)
+**Published:** Mon, 30 Nov 2026 07:57:22 GMT
+**Matched keywords (1):** commitments
+
+## Summary excerpt
+
+European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA).
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

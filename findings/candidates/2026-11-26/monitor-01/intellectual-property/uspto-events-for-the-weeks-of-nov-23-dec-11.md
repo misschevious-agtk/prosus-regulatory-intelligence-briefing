@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-22-3f3bfc9297
-cluster_size: 126
+cluster_id: cluster-2026-11-23-4e76d9ae46
+cluster_size: 131
 cluster_role: sibling
 cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # USPTO events for the weeks of Nov. 23 - Dec. 11

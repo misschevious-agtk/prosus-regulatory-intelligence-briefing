@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-11-22-645ea937f2
-cluster_size: 22
+cluster_id: cluster-2026-11-23-74f52a26b8
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-11-20-26
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Forget Impeachment, Just Stop Paying For Todd Blanche’s DOJ

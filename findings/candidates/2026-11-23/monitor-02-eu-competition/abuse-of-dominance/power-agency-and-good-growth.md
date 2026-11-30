@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-22-455d4a5d61
-cluster_size: 6
+cluster_id: cluster-2026-11-23-2bc38363eb
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: power-agency-and-good-growth
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Power, agency and good growth

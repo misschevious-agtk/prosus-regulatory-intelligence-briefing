@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-22-e75d82321c
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: some-law-firm-names-are-simply-too-long
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_id: cluster-2026-11-23-b19a92fb95
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Some Law Firm Names Are Simply Too Long

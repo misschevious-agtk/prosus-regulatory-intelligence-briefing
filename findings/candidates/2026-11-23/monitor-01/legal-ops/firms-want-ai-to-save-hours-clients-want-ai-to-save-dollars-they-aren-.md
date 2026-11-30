@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-22-4879a7587b
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: firms-want-ai-to-save-hours-clients-want-ai-to-save-dollars-they-aren-
-ranked_at: '2026-11-29T16:03:53+00:00'
+cluster_id: cluster-2026-11-23-40248d4cba
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Firms Want AI To Save Hours, Clients Want AI To Save Dollars — They Aren’t The Same Number

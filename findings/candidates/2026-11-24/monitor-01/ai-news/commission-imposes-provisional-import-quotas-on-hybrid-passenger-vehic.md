@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-24-36382b60c8
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-11-29T16:03:53+00:00'
+ranked_at: '2026-11-30T19:59:40+00:00'
 ---
 
 # Commission imposes provisional import quotas on hybrid passenger vehicles

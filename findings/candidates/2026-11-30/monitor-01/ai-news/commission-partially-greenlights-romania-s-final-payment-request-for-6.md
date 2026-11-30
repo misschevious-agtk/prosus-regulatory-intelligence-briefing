@@ -1,0 +1,41 @@
+---
+date_found: 2026-11-30
+monitor: monitor-01
+domain: ai-news
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621
+source_publisher: European Commission press
+source_date: Mon, 30 Nov 2026 09:41:04 GMT
+source_method: rss
+title: Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU
+matched_keywords:
+- European Commission
+match_count: 1
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+case_numbers: []
+cluster_id: cluster-2026-11-30-909675c7a1
+cluster_size: 8
+cluster_role: sibling
+cluster_canonical_slug: commission-greenlights-italy-s-final-payment-request-for-28-4-billion-
+ranked_at: '2026-11-30T19:59:40+00:00'
+---
+
+# Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621)
+**Published:** Mon, 30 Nov 2026 09:41:04 GMT
+**Matched keywords (1):** European Commission
+
+## Summary excerpt
+
+European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission partially greenlighted Romania's sixth and final payment request for €6 billion under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

@@ -18,10 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-11-30-c8143a7e62
-cluster_size: 1
-cluster_role: canonical
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-544cfe0d64
+cluster_size: 183
+cluster_role: sibling
+ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
 ---
 
 # Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge & More

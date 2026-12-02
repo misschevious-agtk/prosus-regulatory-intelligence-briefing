@@ -13,10 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-30-9fc901c617
-cluster_size: 1
-cluster_role: canonical
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-12-02-cac9e8dcc9
+cluster_size: 6
+cluster_role: sibling
+ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: incoming-biglaw-chair-to-ring-in-the-new-year-by-combining-with-boutiq
 ---
 
 # Associate Compensation Scorecard: Which Firms Are Making It Rain Raises & Bonuses?

@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-24-fb6714daba
+cluster_id: cluster-2026-11-25-d024ba4aa6
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: startup-alley-gets-a-shake-up-for-2027-as-applications-open-for-aba-te
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Startup Alley Gets A Shake-Up for 2027, As Applications Open for ABA TECHSHOW’s Annual Pitch Competition

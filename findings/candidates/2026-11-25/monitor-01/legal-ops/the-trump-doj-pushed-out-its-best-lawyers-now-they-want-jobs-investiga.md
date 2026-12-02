@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-11-24-f875868c9a
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: the-trump-doj-pushed-out-its-best-lawyers-now-they-want-jobs-investiga
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-6866aac97e
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # The Trump DOJ Pushed Out Its Best Lawyers, Now They Want Jobs Investigating It

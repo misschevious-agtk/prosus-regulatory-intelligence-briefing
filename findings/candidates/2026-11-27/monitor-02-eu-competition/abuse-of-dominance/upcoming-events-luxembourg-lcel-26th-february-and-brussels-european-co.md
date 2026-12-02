@@ -21,11 +21,11 @@ entities:
   jurisdiction: EU
   matched_alias: Court of Justice
 case_numbers: []
-cluster_id: cluster-2026-11-23-a235cc276a
-cluster_size: 8
+cluster_id: cluster-2026-11-25-6ea2651567
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: upcoming-events-luxembourg-lcel-26th-february-and-brussels-european-co
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Upcoming events: Luxembourg (LCEL, 26th February) and Brussels (European Commission, 5th March)

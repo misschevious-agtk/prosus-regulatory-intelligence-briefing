@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-24-d8eab40707
-cluster_size: 6
+cluster_id: cluster-2026-11-25-bbac57da95
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: 15-organizations-call-on-congress-to-address-abuse-of-drug-patent-syst
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # 15 Organizations Call On Congress To Address Abuse Of Drug Patent System

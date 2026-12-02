@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-23-af3c3969c8
-cluster_size: 69
+cluster_id: cluster-2026-11-25-c03d3ca7e1
+cluster_size: 6
 cluster_role: sibling
-cluster_canonical_slug: ocs-mitie-merger-inquiry
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_canonical_slug: how-to-engage-with-the-cma-s-private-dental-services-market-study
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # How to engage with the CMA’s private dental services market study

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-24-5c87a1f60e
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: beaver-s-mini-mart-files-motion-to-dismiss-that-is-a-masterful-takedow
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-ebb94d3462
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Beaver’s Mini Mart Files Motion To Dismiss That Is A Masterful Takedown Of Buc-ee’s Bullshit

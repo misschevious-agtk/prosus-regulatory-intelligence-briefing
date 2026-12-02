@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-1ad091c446
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: cliocon-2026-a-quick-wrap-up-of-everything-clio-announced-today-and-it
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-9612b2d4cc
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # ClioCon 2026: A Quick Wrap-Up of Everything Clio Announced Today (And It’s A Lot)

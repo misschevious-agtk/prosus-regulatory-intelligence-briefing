@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-6bc237fcd5
-cluster_size: 8
+cluster_id: cluster-2026-11-25-dd4fbbd064
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: following-the-footnotes-how-enablement-became-a-question-of-law
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Following the Footnotes: How Enablement Became a Question of Law

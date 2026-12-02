@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-e6e145f0e5
-cluster_size: 6
+cluster_id: cluster-2026-11-25-6d87cffb5e
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: indefiniteness-claiming-a-measurement-without-the-test-method
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Indefiniteness: Claiming a Measurement Without the Test Method

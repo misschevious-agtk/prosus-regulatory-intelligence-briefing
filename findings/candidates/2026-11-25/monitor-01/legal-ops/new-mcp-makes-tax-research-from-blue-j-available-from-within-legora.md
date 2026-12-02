@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-f453aea25b
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: new-mcp-makes-tax-research-from-blue-j-available-from-within-legora
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-75df8032a6
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # New MCP Makes Tax Research from Blue J Available from within Legora

@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-24-b5dba22267
+cluster_id: cluster-2026-11-25-28b7e25f3d
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: acteurs-du-secteur-de-la-livraison-comment-d-finir-les-responsabilit-s
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?

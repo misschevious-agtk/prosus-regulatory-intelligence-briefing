@@ -20,11 +20,11 @@ entities:
   jurisdiction: INT
   matched_alias: WIPO
 case_numbers: []
-cluster_id: cluster-2026-11-23-47dcd86349
-cluster_size: 8
+cluster_id: cluster-2026-11-25-7632f54d51
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: wipo-world-intellectual-property-indicators-global-patent-and-trademar
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # WIPO World Intellectual Property Indicators: Global Patent and Trademark Filings Hit Record High; India Crosses 100,000 Annual Patent Application Mark

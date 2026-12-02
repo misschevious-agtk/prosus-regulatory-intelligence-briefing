@@ -18,11 +18,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-30-909675c7a1
-cluster_size: 8
+cluster_id: cluster-2026-11-30-88dfedc137
+cluster_size: 106
 cluster_role: sibling
-cluster_canonical_slug: commission-greenlights-italy-s-final-payment-request-for-28-4-billion-
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU

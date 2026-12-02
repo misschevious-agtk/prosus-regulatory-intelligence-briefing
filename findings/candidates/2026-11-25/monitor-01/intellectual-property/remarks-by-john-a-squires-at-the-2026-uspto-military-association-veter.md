@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-23-70a2ef8d93
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: remarks-by-john-a-squires-at-the-2026-uspto-military-association-veter
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-cc58ebaf10
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Remarks by John A. Squires at the 2026 USPTO Military Association Veterans Day Event

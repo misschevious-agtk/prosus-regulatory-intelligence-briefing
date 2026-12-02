@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-25-1505b95af5
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: trying-to-move-thanksgiving-has-not-gone-well-historically-speaking
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Trying To Move Thanksgiving Has Not Gone Well, Historically Speaking

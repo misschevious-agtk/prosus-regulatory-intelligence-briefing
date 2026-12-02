@@ -17,11 +17,11 @@ entities:
   jurisdiction: IT
   matched_alias: Italian Competition Authority
 case_numbers: []
-cluster_id: cluster-2026-11-23-7e3a1afa48
-cluster_size: 72
+cluster_id: cluster-2026-11-25-544cfe0d64
+cluster_size: 183
 cluster_role: sibling
-cluster_canonical_slug: missed-a-patent-deadline-in-australia-or-new-zealand-due-to-the-micros
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Face the music, Suno: Italian Competition Authority probes AI music generator’s terms of service

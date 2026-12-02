@@ -19,11 +19,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-23-05d18df218
-cluster_size: 258
-cluster_role: sibling
-cluster_canonical_slug: our-first-phase-of-embedded-assessments
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-5cd468eb4d
+cluster_size: 214
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # OpenAI Held Talks With AI Native Law Firm

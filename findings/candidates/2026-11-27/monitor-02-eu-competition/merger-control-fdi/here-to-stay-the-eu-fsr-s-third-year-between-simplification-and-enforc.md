@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-5fd664c691
-cluster_size: 16
+cluster_id: cluster-2026-11-25-03644c2d1e
+cluster_size: 12
 cluster_role: sibling
-cluster_canonical_slug: jd-com-ceconomy-and-metro-lisbon-takeaways-from-the-commission-s-first
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_canonical_slug: the-fsr-2-0-less-red-tape-more-enforcement
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Here to Stay: The EU FSR's Third Year Between Simplification and Enforcement

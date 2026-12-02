@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-24-cff6eb1d2b
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: trump-s-sparklemagic-lawyer-informs-friendly-judge-that-his-order-is-m
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-2e38b6ae65
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Trump’s Sparklemagic Lawyer Informs Friendly Judge That His Order Is More Of A Suggestion

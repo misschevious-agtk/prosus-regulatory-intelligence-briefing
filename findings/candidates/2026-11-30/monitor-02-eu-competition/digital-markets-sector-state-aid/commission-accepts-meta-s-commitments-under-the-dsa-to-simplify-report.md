@@ -26,9 +26,9 @@ entities:
   matched_alias: Facebook
 case_numbers: []
 cluster_id: cluster-2026-11-30-88dfedc137
-cluster_size: 118
+cluster_size: 106
 cluster_role: canonical
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation

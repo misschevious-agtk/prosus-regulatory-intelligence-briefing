@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-23-558e0fdd41
-cluster_size: 31
+cluster_id: cluster-2026-11-25-7b7eb84185
+cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: la-cnil-a-prononc-38-nouvelles-sanctions-en-proc-dure-simplifi-e-depui
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros

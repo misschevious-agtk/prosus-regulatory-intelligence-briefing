@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-25-40489ad3e5
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Commission issues positive opinion on the compatibility of a sustainability agreement in the French wine sector with competition rules for agriculture

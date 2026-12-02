@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-25-21cf1ab37f
-cluster_size: 12
+cluster_size: 11
 cluster_role: canonical
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Alaska Tries A Biglaw Partner For Attorney General After The Trump Pick Flamed Out — See Also

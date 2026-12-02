@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-24-d81c72eddc
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: orrick-matches-cravath-on-raises-and-bonuses-translated-from-orrick-sp
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-98da5f509a
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Orrick Matches Cravath On Raises And Bonuses, Translated From Orrick-Speak

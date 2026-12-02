@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-a77f81c77e
-cluster_size: 8
+cluster_id: cluster-2026-11-25-117343cb03
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: nist-launches-center-to-drive-the-manufacture-of-quantum-technologies
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # NIST Launches Center to Drive the Manufacture of Quantum Technologies

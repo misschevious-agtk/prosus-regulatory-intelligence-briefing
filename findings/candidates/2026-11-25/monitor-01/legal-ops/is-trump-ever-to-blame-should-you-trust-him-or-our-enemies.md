@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-24-c2a2f4d69d
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: is-trump-ever-to-blame-should-you-trust-him-or-our-enemies
-ranked_at: '2026-11-30T19:59:40+00:00'
+cluster_id: cluster-2026-11-25-7a362e67fa
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Is Trump Ever To Blame? Should You Trust Him Or Our Enemies?

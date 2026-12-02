@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-23-01547f31b9
-cluster_size: 8
+cluster_id: cluster-2026-11-25-16c28556e1
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: nist-developed-quantum-sensors-improve-nuclear-monitoring
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # NIST-Developed Quantum Sensors Improve Nuclear Monitoring

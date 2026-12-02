@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-25-6bfc9d35a0
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: 3-more-questions-for-a-patent-litigator-turned-legal-recruiter-part-ii
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # 3 More Questions For A Patent Litigator Turned Legal Recruiter (Part II)

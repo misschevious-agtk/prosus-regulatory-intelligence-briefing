@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-26-57a65f8b78
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: firm-matching-original-special-bonus-now-that-the-market-is-beating-it
-ranked_at: '2026-11-30T19:59:40+00:00'
+ranked_at: '2026-12-02T03:59:51+00:00'
 ---
 
 # Firm Matching Original Special Bonus… Now That The Market Is Beating It

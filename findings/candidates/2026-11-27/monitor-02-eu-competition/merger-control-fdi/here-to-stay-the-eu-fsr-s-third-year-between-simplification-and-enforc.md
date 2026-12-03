@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-25-03644c2d1e
-cluster_size: 12
+cluster_id: cluster-2026-11-26-f78190a587
+cluster_size: 11
 cluster_role: sibling
 cluster_canonical_slug: the-fsr-2-0-less-red-tape-more-enforcement
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Here to Stay: The EU FSR's Third Year Between Simplification and Enforcement

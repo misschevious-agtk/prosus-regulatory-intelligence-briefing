@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-25-544cfe0d64
-cluster_size: 183
+cluster_id: cluster-2026-11-26-a96e44438a
+cluster_size: 187
 cluster_role: sibling
 cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Patent Public Search to require registration for access beginning Dec. 4, 2026

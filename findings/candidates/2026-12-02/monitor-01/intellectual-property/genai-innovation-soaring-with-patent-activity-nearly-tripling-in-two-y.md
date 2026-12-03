@@ -20,11 +20,11 @@ entities:
   jurisdiction: INT
   matched_alias: WIPO
 case_numbers: []
-cluster_id: cluster-2026-11-25-ffdc25f580
+cluster_id: cluster-2026-11-26-5357e3d58c
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: genai-innovation-soaring-with-patent-activity-nearly-tripling-in-two-y
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # GenAI Innovation Soaring, With Patent Activity Nearly Tripling in Two Years

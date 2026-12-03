@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-25-52db779e07
-cluster_size: 6
+cluster_id: cluster-2026-11-26-435a6708dc
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: summary-judgment-without-claim-construction
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Summary Judgment Without Claim Construction

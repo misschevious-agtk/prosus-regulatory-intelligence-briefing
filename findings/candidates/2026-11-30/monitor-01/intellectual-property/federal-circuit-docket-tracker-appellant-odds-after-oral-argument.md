@@ -16,10 +16,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-29-c7d2901257
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: federal-circuit-docket-tracker-appellant-odds-after-oral-argument
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Federal Circuit Docket Tracker: Appellant Odds After Oral Argument

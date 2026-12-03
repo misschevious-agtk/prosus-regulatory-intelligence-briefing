@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-25-8bf081e81b
+cluster_id: cluster-2026-11-26-04e7cbd214
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: happy-thanksgiving-patents-for-the-turkey-cranberries-and-pie
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Happy Thanksgiving: Patents for the Turkey, Cranberries and Pie

@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-11-25-f9b5255653
-cluster_size: 14
+cluster_id: cluster-2026-11-26-fa58c23407
+cluster_size: 12
 cluster_role: sibling
 cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Unfair Trading Conditions Meet AI Search: The Turkish Competition Board's Interim Measures against Google in Comparative Perspective

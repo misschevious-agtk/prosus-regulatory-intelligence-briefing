@@ -24,11 +24,11 @@ entities:
   jurisdiction: CN
   matched_alias: TikTok
 case_numbers: []
-cluster_id: cluster-2026-11-25-8f7330303d
-cluster_size: 6
+cluster_id: cluster-2026-11-26-9abc1d19dc
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: tiktok-unlawfully-tracks-your-shopping-habits-and-your-use-of-dating-a
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # TikTok unlawfully tracks your shopping habits – and your use of dating apps

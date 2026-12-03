@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-02-718390d3be
-cluster_size: 2
+cluster_id: cluster-2026-11-30-88dfedc137
+cluster_size: 108
 cluster_role: sibling
-cluster_canonical_slug: global-gateway-continues-to-mobilise-growing-investments-and-to-delive
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Global Gateway continues to mobilise growing investments and to deliver strategic benefits for the EU and its partners

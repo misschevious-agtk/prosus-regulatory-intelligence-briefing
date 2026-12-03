@@ -19,9 +19,9 @@ entities:
   matched_alias: WIPO
 case_numbers: []
 cluster_id: cluster-2026-11-30-d71a3619fe
-cluster_size: 2
+cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # The Global Innovation Index (GII) 2026

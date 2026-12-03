@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-25-dfd11600fe
-cluster_size: 345
+cluster_id: cluster-2026-11-26-ed73999fd2
+cluster_size: 333
 cluster_role: sibling
-cluster_canonical_slug: google-s-general-search-services-proposed-user-choice-conduct-requirem
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: bae-systems-undertakings-review
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # McCormick / Unilever merger inquiry

@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-25-b4396b3a53
+cluster_id: cluster-2026-11-26-4870f9c251
 cluster_size: 14
 cluster_role: sibling
 cluster_canonical_slug: d-couvrez-les-laur-ats-du-concours-troph-es-des-classes-2026-comment-j
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Trophées des classes 2027 - Ensemble, tous protégés sur Internet !

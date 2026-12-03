@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-11-25-5cd468eb4d
-cluster_size: 214
+cluster_id: cluster-2026-11-26-5e5b324dcb
+cluster_size: 187
 cluster_role: sibling
 cluster_canonical_slug: openai-held-talks-with-ai-native-law-firm
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Did Google’s AI agents really build an operating system for $916?

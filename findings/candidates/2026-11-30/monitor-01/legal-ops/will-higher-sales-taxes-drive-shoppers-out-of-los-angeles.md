@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-26-c6f64bbb8e
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: will-higher-sales-taxes-drive-shoppers-out-of-los-angeles
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Will Higher Sales Taxes Drive Shoppers Out Of Los Angeles?

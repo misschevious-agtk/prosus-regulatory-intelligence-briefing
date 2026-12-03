@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-25-5cd468eb4d
-cluster_size: 214
+cluster_id: cluster-2026-11-26-3fd0d6c441
+cluster_size: 5
 cluster_role: sibling
-cluster_canonical_slug: openai-held-talks-with-ai-native-law-firm
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: biglaw-associates-fishing-for-raises-just-got-a-bite
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Biglaw Associates Fishing For Raises Just Got A Bite

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-26-42eacecf80
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: the-cynical-origin-of-the-presidential-turkey-pardon
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # The Cynical Origin Of The Presidential Turkey Pardon

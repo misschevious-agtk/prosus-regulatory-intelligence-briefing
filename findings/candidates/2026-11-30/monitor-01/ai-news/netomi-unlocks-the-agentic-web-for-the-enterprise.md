@@ -17,10 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-30-f178715e6f
-cluster_size: 2
-cluster_role: canonical
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_id: cluster-2026-11-26-5e5b324dcb
+cluster_size: 187
+cluster_role: sibling
+ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_canonical_slug: openai-held-talks-with-ai-native-law-firm
 ---
 
 # Netomi unlocks the agentic web for the enterprise

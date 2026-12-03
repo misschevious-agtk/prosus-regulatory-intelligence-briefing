@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-25-21cf1ab37f
-cluster_size: 11
+cluster_id: cluster-2026-11-26-40bbbc64c3
+cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: alaska-tries-a-biglaw-partner-for-attorney-general-after-the-trump-pic
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Biglaw Partner Trades Billable Hours For Alaska’s Attorney General Role

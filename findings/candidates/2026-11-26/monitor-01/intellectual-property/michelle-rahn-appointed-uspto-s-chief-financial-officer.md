@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-25-29e8e8f396
+cluster_id: cluster-2026-11-26-38cfbd9412
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: michelle-rahn-appointed-uspto-s-chief-financial-officer
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Michelle Rahn appointed USPTO's Chief Financial Officer

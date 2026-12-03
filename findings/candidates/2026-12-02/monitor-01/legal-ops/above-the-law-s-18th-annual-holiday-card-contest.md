@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-11-30-0e0fb190a7
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: a-magic-compensation-match
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Above The Law’s 18th Annual Holiday Card Contest

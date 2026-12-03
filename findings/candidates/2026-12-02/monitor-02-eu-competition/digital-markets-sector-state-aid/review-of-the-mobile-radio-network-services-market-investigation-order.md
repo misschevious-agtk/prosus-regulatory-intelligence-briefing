@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-30-2dd2701d29
-cluster_size: 9
+cluster_id: cluster-2026-12-03-ecef194409
+cluster_size: 27
 cluster_role: sibling
-cluster_canonical_slug: how-to-engage-with-the-cma-s-childcare-market-study
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: proposed-decision-sms-investigation-into-microsoft-s-business-software
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Review of the Mobile Radio Network Services Market Investigation Order 2023

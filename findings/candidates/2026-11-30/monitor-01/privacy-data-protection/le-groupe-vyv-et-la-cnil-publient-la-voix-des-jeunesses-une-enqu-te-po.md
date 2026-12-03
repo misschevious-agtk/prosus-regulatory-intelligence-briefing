@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-25-7b7eb84185
-cluster_size: 24
+cluster_id: cluster-2026-11-26-35a80b99ff
+cluster_size: 22
 cluster_role: sibling
-cluster_canonical_slug: la-cnil-a-prononc-38-nouvelles-sanctions-en-proc-dure-simplifi-e-depui
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: conservation-des-mots-de-passe-clients-en-clair-la-cnil-prononce-une-s
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle

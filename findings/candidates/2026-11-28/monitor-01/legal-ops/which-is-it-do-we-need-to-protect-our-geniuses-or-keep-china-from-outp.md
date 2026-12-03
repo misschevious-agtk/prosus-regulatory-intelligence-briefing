@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-25-7a362e67fa
-cluster_size: 6
+cluster_id: cluster-2026-11-26-a8e5566274
+cluster_size: 5
 cluster_role: sibling
-cluster_canonical_slug: is-trump-ever-to-blame-should-you-trust-him-or-our-enemies
-ranked_at: '2026-12-02T03:59:51+00:00'
+cluster_canonical_slug: which-is-it-do-we-need-to-protect-our-geniuses-or-keep-china-from-outp
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Which Is It: Do We Need To ‘Protect Our Geniuses’ Or Keep China From Outpacing Us On AI At All Costs?

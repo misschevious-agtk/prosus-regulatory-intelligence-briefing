@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-26-3e0ac996db
 cluster_size: 21
 cluster_role: canonical
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # Fresh News About Associate Raises

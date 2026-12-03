@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-30-6d60918753
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-02T03:59:51+00:00'
+ranked_at: '2026-12-03T08:43:13+00:00'
 ---
 
 # President von der Leyen receives Blueprint to power Europe's economy with industrial AI

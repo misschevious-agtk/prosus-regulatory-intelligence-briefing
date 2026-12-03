@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-03
+monitor: monitor-02-eu-competition
+domain: abuse-of-dominance
+source_url: https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry
+source_publisher: CMA news
+source_date: '2026-11-25T13:00:26Z'
+source_method: rss
+title: Global / Alight merger inquiry
+matched_keywords:
+- CMA
+match_count: 1
+status: candidate
+entities:
+- name: Competition and Markets Authority
+  type: regulator
+  jurisdiction: UK
+  matched_alias: CMA
+case_numbers: []
+cluster_id: cluster-2026-11-26-ed73999fd2
+cluster_size: 333
+cluster_role: sibling
+cluster_canonical_slug: bae-systems-undertakings-review
+ranked_at: '2026-12-03T08:43:13+00:00'
+---
+
+# Global / Alight merger inquiry
+
+**Source:** [CMA news](https://www.gov.uk/cma-cases/global-slash-alight-merger-inquiry)
+**Published:** 2026-11-25T13:00:26Z
+**Matched keywords (1):** CMA
+
+## Summary excerpt
+
+The Competition and Markets Authority (CMA) is seeking views on the anticipated acquisition by Global Media & Entertainment Limited of Radiant Holdco Limited (Alight Media).
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

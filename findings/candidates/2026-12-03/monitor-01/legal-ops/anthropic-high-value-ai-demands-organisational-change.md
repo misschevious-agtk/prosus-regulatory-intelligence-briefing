@@ -21,7 +21,7 @@ cluster_id: cluster-2026-11-30-3d36acc5b5
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: anthropic-high-value-ai-demands-organisational-change
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Anthropic: High-Value AI Demands Organisational Change

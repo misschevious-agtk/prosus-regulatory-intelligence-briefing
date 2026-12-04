@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-11-26-229edf1030
-cluster_size: 5
+cluster_id: cluster-2026-11-27-f6c9812d71
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-11-25-26
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Morning Docket: 11.25.26

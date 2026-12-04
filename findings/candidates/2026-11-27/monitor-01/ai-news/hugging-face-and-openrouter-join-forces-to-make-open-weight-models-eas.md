@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-26-ec78d5f293
+cluster_id: cluster-2026-11-27-bbfc5b9d3b
 cluster_size: 17
 cluster_role: sibling
-cluster_canonical_slug: welcome-le-chonk-mistral-large-4-on-hugging-face
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_canonical_slug: decision-models-in-hugging-face
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Hugging Face and OpenRouter join forces to make open-weight models easy to run

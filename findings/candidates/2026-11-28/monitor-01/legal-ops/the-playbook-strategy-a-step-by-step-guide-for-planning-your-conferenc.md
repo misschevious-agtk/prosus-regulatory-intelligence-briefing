@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-26-6b5d84c148
-cluster_size: 5
+cluster_id: cluster-2026-11-27-c0d87d0474
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: the-playbook-strategy-a-step-by-step-guide-for-planning-your-conferenc
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # The Playbook Strategy: A Step-By-Step Guide For Planning Your Conference Success!

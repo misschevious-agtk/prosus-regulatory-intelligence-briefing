@@ -18,10 +18,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-11-27-e2897d45c1
-cluster_size: 36
+cluster_size: 42
 cluster_role: sibling
 cluster_canonical_slug: transparency-data-cma-prompt-payment-data-july-to-september-2026
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Transparency data: CMA: prompt payment data, July to September 2026

@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-26-35a80b99ff
-cluster_size: 22
-cluster_role: sibling
-cluster_canonical_slug: conservation-des-mots-de-passe-clients-en-clair-la-cnil-prononce-une-s
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_id: cluster-2026-11-27-28fbf23002
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation

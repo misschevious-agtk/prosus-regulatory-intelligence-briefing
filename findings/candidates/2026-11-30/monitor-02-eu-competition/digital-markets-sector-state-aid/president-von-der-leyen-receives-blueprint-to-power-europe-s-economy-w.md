@@ -21,7 +21,7 @@ cluster_id: cluster-2026-11-30-6d60918753
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: president-von-der-leyen-receives-blueprint-to-power-europe-s-economy-w
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # President von der Leyen receives Blueprint to power Europe's economy with industrial AI

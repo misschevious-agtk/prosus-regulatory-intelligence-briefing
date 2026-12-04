@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-02-e5daa9a8dd
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # All I Want For Christmas … Is A Better Book Of Business

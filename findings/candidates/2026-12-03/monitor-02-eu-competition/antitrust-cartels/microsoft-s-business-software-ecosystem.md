@@ -20,10 +20,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-03-ecef194409
-cluster_size: 27
+cluster_size: 45
 cluster_role: sibling
 cluster_canonical_slug: proposed-decision-sms-investigation-into-microsoft-s-business-software
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Microsoft’s business software ecosystem

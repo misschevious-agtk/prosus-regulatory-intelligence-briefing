@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-26-35a80b99ff
-cluster_size: 22
+cluster_id: cluster-2026-11-27-d6dc08a227
+cluster_size: 13
 cluster_role: sibling
-cluster_canonical_slug: conservation-des-mots-de-passe-clients-en-clair-la-cnil-prononce-une-s
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_canonical_slug: le-groupe-vyv-et-la-cnil-publient-la-voix-des-jeunesses-une-enqu-te-po
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # IA et éducation : une résolution mondiale pour la protection des données

@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-11-30-88dfedc137
-cluster_size: 108
+cluster_size: 119
 cluster_role: sibling
 cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Questions and answers on the European Strategy for Fusion Leadership

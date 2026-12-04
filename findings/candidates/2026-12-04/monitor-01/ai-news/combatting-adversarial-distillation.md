@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-04
+monitor: monitor-01
+domain: ai-news
+source_url: https://openai.com/index/combatting-adversarial-distillation
+source_publisher: OpenAI blog
+source_date: Fri, 20 Nov 2026 10:00:00 GMT
+source_method: rss
+title: Combatting adversarial distillation
+matched_keywords:
+- OpenAI
+match_count: 1
+status: candidate
+entities:
+- name: OpenAI
+  type: company
+  jurisdiction: US
+  matched_alias: OpenAI
+case_numbers: []
+cluster_id: cluster-2026-11-27-baa3f3cdde
+cluster_size: 165
+cluster_role: sibling
+cluster_canonical_slug: broadening-access-to-ai-for-scientists
+ranked_at: '2026-12-04T15:42:34+00:00'
+---
+
+# Combatting adversarial distillation
+
+**Source:** [OpenAI blog](https://openai.com/index/combatting-adversarial-distillation)
+**Published:** Fri, 20 Nov 2026 10:00:00 GMT
+**Matched keywords (1):** OpenAI
+
+## Summary excerpt
+
+OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

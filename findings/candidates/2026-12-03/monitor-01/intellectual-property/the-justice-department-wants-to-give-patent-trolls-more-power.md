@@ -20,7 +20,7 @@ cluster_id: cluster-2026-12-02-9d6a58f786
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-justice-department-wants-to-give-patent-trolls-more-power
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # The Justice Department Wants To Give Patent Trolls More Power

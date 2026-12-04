@@ -19,11 +19,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-26-bf65a4245f
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: patent-public-search-login-requirement-no-more-anonymous-searching
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_id: cluster-2026-11-27-d6da611907
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Patent Public Search Login Requirement: No More Anonymous Searching

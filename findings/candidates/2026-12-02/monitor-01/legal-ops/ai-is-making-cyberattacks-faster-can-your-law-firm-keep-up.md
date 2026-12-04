@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-cdd06c08a1
-cluster_size: 3
+cluster_id: cluster-2026-11-27-baa3f3cdde
+cluster_size: 165
 cluster_role: sibling
-ranked_at: '2026-12-03T08:43:13+00:00'
-cluster_canonical_slug: legora-s-kyle-poe-ai-s-impact-on-the-business-of-law
+ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_canonical_slug: broadening-access-to-ai-for-scientists
 ---
 
 # AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?

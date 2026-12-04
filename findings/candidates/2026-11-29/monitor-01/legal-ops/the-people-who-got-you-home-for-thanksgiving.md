@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-26-f044081a62
-cluster_size: 4
+cluster_id: cluster-2026-11-27-270b8c42b2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: the-people-who-got-you-home-for-thanksgiving
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # The People Who Got You Home For Thanksgiving

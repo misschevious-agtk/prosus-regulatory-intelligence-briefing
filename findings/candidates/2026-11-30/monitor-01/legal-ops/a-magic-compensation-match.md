@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-11-30-0e0fb190a7
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # A Magic Compensation Match

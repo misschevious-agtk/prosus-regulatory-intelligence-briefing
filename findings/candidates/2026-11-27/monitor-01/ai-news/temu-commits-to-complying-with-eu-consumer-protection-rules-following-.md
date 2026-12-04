@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-26-53c24750a9
-cluster_size: 9
-cluster_role: sibling
-cluster_canonical_slug: temu-commits-to-complying-with-eu-consumer-protection-rules-following-
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_id: cluster-2026-11-27-c8b64287e8
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Temu commits to complying with EU consumer protection rules following action by national authorities

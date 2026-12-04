@@ -17,10 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-02-6cb040e39a
-cluster_size: 2
-cluster_role: canonical
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_id: cluster-2026-11-30-88dfedc137
+cluster_size: 119
+cluster_role: sibling
+ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
 ---
 
 # Entry into force or application of EU legislation - Key milestones (1 - 31 December)

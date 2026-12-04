@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-26-c9e9c8c9af
-cluster_size: 4
+cluster_id: cluster-2026-11-27-2abb3fdbfa
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: building-on-nemotron-3-5-parse-open-data-fine-tuning-and-faster-infere
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference

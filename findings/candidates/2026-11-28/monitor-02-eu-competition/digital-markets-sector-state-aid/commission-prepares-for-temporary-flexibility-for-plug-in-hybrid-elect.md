@@ -21,7 +21,7 @@ cluster_id: cluster-2026-11-28-0932ca4bbe
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: commission-prepares-for-temporary-flexibility-for-plug-in-hybrid-elect
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Commission prepares for temporary flexibility for plug-in hybrid electric vehicles

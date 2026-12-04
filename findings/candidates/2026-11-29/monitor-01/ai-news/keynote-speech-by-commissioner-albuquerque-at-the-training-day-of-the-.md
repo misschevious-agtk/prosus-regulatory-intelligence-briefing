@@ -22,10 +22,10 @@ entities:
   matched_alias: ECB
 case_numbers: []
 cluster_id: cluster-2026-11-30-88dfedc137
-cluster_size: 108
+cluster_size: 119
 cluster_role: sibling
 cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
-ranked_at: '2026-12-03T08:43:13+00:00'
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Keynote speech by Commissioner Albuquerque at the Training Day' of the 10th Anniversary of the ECB Simulation Conference for University Students

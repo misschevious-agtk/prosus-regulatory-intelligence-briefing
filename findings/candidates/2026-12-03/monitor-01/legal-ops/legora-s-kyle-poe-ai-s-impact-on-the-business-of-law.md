@@ -14,10 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-cdd06c08a1
-cluster_size: 3
-cluster_role: canonical
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_id: cluster-2026-11-27-baa3f3cdde
+cluster_size: 165
+cluster_role: sibling
+ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_canonical_slug: broadening-access-to-ai-for-scientists
 ---
 
 # Legora’s Kyle Poe: AI’s Impact on the Business of Law

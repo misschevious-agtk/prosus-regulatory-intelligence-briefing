@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-26-ed73999fd2
-cluster_size: 333
+cluster_id: cluster-2026-11-27-2266f34d03
+cluster_size: 288
 cluster_role: sibling
-cluster_canonical_slug: bae-systems-undertakings-review
-ranked_at: '2026-12-03T08:43:13+00:00'
+cluster_canonical_slug: reviewing-the-mobile-radio-network-services-market-investigation-order
+ranked_at: '2026-12-04T15:42:34+00:00'
 ---
 
 # Private dental services market study

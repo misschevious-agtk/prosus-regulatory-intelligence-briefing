@@ -18,11 +18,11 @@ match_count: 6
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-7faacb574d
+cluster_id: cluster-2026-11-28-53f5f1c1b4
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: secret-scoring-join-the-crif-class-action-now
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Secret scoring: Join the CRIF class action now!

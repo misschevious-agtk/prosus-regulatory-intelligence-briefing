@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-67ad14f6a9
+cluster_id: cluster-2026-11-28-b83a9f2e91
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: nist-receives-new-patent-for-microbe-killing-water-heater
-ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # NIST Receives New Patent for Microbe-Killing Water Heater

@@ -18,11 +18,11 @@ entities:
   jurisdiction: EU
   matched_alias: Court of Justice
 case_numbers: []
-cluster_id: cluster-2026-11-27-96140c0f83
+cluster_id: cluster-2026-11-28-fcbdfa5c93
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: what-lukoil-means-for-the-refusal-to-deal-doctrines
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # What Lukoil means for the refusal to deal doctrines

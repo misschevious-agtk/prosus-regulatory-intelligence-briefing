@@ -18,10 +18,10 @@ entities:
   matched_alias: AWS
 case_numbers: []
 cluster_id: cluster-2026-12-02-70e5c2d1de
-cluster_size: 8
+cluster_size: 11
 cluster_role: sibling
 cluster_canonical_slug: amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-pro
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # AWS Quick for Legal + Thomson Reuters Interview

@@ -19,9 +19,9 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-04-83ca701ced
-cluster_size: 3
+cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Corporate report: CMA panel member biographies and disclosures of interest

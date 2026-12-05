@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-8a86b73947
-cluster_size: 16
+cluster_id: cluster-2026-11-28-f1b4f8d7f7
+cluster_size: 17
 cluster_role: sibling
 cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Call-In Powers in Lithuania: More Predictability and Broader Enforcement?

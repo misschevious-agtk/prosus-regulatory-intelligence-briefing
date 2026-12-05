@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-81bb48cb42
-cluster_size: 4
+cluster_id: cluster-2026-11-28-cba45ebaf5
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: will-higher-sales-taxes-drive-shoppers-out-of-los-angeles
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Will Higher Sales Taxes Drive Shoppers Out Of Los Angeles?

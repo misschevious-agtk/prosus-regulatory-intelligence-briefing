@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-b03318c1f4
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: the-cynical-origin-of-the-presidential-turkey-pardon
-ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_id: cluster-2026-11-28-4bcdb3f8e8
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # The Cynical Origin Of The Presidential Turkey Pardon

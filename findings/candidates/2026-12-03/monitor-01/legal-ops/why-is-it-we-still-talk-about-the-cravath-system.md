@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-e4a9e4a1f8
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Why Is It We Still Talk About The ‘Cravath System’?

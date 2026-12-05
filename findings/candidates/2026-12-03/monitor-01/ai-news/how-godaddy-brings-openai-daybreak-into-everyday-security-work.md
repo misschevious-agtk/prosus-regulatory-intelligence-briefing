@@ -18,9 +18,9 @@ entities:
   matched_alias: OpenAI
 case_numbers: []
 cluster_id: cluster-2026-12-03-e6f7f4ea4b
-cluster_size: 2
+cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # How GoDaddy brings OpenAI Daybreak into everyday security work

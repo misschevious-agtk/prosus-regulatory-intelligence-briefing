@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-baa3f3cdde
-cluster_size: 165
+cluster_id: cluster-2026-11-28-58e4642296
+cluster_size: 164
 cluster_role: sibling
 cluster_canonical_slug: broadening-access-to-ai-for-scientists
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion

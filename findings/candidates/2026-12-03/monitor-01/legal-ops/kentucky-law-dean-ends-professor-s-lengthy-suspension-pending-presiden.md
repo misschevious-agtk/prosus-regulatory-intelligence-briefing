@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-c90423d4ee
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Kentucky Law Dean Ends Professor’s Lengthy Suspension Pending President’s Review

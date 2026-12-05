@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-fd8c2dcbd5
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: ai-for-modern-compliance-a-practical-framework-for-leaders
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # AI For Modern Compliance: A Practical Framework For Leaders

@@ -22,11 +22,10 @@ match_count: 10
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-5d6d63ed51
+cluster_id: cluster-2026-11-28-d2a5d60b2e
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: austrian-supreme-court-meta-must-give-users-full-access-to-their-data
-ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Austrian Supreme Court: Meta must give users full access to their data

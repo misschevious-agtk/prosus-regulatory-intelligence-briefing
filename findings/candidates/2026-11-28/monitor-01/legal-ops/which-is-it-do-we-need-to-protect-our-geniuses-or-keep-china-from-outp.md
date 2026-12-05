@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-86e9029849
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: which-is-it-do-we-need-to-protect-our-geniuses-or-keep-china-from-outp
-ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_id: cluster-2026-11-28-eabb330af2
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Which Is It: Do We Need To ‘Protect Our Geniuses’ Or Keep China From Outpacing Us On AI At All Costs?

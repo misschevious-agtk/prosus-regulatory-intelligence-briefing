@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-02-5ab6514d40
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: aba-rates-trump-judicial-nominee-not-qualified-over-alleged-altercatio
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # ABA Rates Trump Judicial Nominee ‘Not Qualified’ Over Alleged Altercation With Staffer

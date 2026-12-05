@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-27-2438fb0435
-cluster_size: 14
+cluster_id: cluster-2026-11-28-1cef0ddc66
+cluster_size: 10
 cluster_role: sibling
 cluster_canonical_slug: openai-held-talks-with-ai-native-law-firm
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # OpenAI Held Talks With AI Native Law Firm

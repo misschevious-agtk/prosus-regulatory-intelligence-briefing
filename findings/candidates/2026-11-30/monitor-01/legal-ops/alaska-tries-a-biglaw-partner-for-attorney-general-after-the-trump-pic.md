@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-aaebbaab4e
-cluster_size: 7
+cluster_id: cluster-2026-11-28-f3daa9c365
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: alaska-tries-a-biglaw-partner-for-attorney-general-after-the-trump-pic
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Alaska Tries A Biglaw Partner For Attorney General After The Trump Pick Flamed Out — See Also

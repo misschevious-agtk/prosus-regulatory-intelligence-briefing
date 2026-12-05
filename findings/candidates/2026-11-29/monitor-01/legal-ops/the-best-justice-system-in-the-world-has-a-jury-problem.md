@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-0126b8a250
-cluster_size: 3
+cluster_id: cluster-2026-11-28-439a90a207
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-best-justice-system-in-the-world-has-a-jury-problem
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # ‘The Best Justice System In The World’ Has A Jury Problem

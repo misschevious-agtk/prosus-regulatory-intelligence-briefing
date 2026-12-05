@@ -1,0 +1,39 @@
+---
+date_found: 2026-12-05
+monitor: monitor-01
+domain: intellectual-property
+source_url: https://patentlyo.com/patent/2026/12/ipr-petitioner-motive-and-sanctions-federal-circuit-protects-a-meritorious-petition-filed-for-money-vlsi-v-opensky.html
+source_publisher: Patently-O
+source_date: Fri, 04 Dec 2026 22:02:47 +0000
+source_method: rss
+title: 'IPR Petitioner Motive and Sanctions: Federal Circuit Protects a Meritorious Petition Filed for Money (VLSI v. OpenSky)'
+matched_keywords:
+- Patent
+- Federal Circuit
+- IPR
+- patent
+match_count: 4
+status: candidate
+entities: []
+case_numbers: []
+cluster_id: cluster-2026-12-05-d2be44e420
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-05T16:08:29+00:00'
+---
+
+# IPR Petitioner Motive and Sanctions: Federal Circuit Protects a Meritorious Petition Filed for Money (VLSI v. OpenSky)
+
+**Source:** [Patently-O](https://patentlyo.com/patent/2026/12/ipr-petitioner-motive-and-sanctions-federal-circuit-protects-a-meritorious-petition-filed-for-money-vlsi-v-opensky.html)
+**Published:** Fri, 04 Dec 2026 22:02:47 +0000
+**Matched keywords (4):** Patent, Federal Circuit, IPR, patent
+
+## Summary excerpt
+
+The Federal Circuit held that VLSI could not end the OpenSky and PQA IPRs over the petitioners' motives and affirmed cancellation of the claims behind its $2+ billion Intel verdict. Continue reading this post on Patently-O.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

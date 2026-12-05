@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-02-7d19ea7be7
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: don-t-waste-december-the-lawyer-s-holiday-networking-playbook
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Don’t Waste December: The Lawyer’s Holiday Networking Playbook

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-27-7d65492c6a
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: biglaw-wants-trophy-office-space-and-weil-is-leaving-a-lot-of-it-behin
-ranked_at: '2026-12-04T15:42:34+00:00'
+cluster_id: cluster-2026-11-28-08efd504c2
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Biglaw Wants ‘Trophy Office Space,’ And Weil Is Leaving A Lot Of It Behind

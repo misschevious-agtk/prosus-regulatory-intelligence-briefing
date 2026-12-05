@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-27-2266f34d03
-cluster_size: 288
+cluster_id: cluster-2026-11-28-9146c6fd38
+cluster_size: 246
 cluster_role: sibling
 cluster_canonical_slug: reviewing-the-mobile-radio-network-services-market-investigation-order
-ranked_at: '2026-12-04T15:42:34+00:00'
+ranked_at: '2026-12-05T16:08:29+00:00'
 ---
 
 # Reviewing the Mobile Radio Network Services Market Investigation Order 2023

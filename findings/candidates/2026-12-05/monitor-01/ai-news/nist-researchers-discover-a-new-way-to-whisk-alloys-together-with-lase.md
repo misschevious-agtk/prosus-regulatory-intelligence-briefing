@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-28-f8f22dd3ee
+cluster_id: cluster-2026-11-29-b488096ab9
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: nist-researchers-discover-a-new-way-to-whisk-alloys-together-with-lase
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # NIST Researchers Discover a New Way to Whisk Alloys Together With Lasers

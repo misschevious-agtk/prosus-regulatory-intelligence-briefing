@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-28-58e4642296
-cluster_size: 164
+cluster_id: cluster-2026-11-29-584e572241
+cluster_size: 163
 cluster_role: sibling
 cluster_canonical_slug: broadening-access-to-ai-for-scientists
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Managing frontier AI risk: From training to deployment

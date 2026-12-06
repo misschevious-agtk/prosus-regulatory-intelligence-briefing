@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-28-63cd0de38b
+cluster_id: cluster-2026-11-29-cd2400f035
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: nist-report-provides-guidelines-for-transition-to-post-quantum-cryptog
-ranked_at: '2026-12-05T16:08:29+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards

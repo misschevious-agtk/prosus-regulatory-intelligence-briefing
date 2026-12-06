@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-11-30-88dfedc137
-cluster_size: 122
+cluster_size: 127
 cluster_role: sibling
 cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation

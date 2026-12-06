@@ -17,7 +17,7 @@ cluster_id: cluster-2026-11-30-0e0fb190a7
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: a-magic-compensation-match
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # A Magic Compensation Match

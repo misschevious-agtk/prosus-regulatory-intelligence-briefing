@@ -21,7 +21,7 @@ cluster_id: cluster-2026-11-30-6d60918753
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: president-von-der-leyen-receives-blueprint-to-power-europe-s-economy-w
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint

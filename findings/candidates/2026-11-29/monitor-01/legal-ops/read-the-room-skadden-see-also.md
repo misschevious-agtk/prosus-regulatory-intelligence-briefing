@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-28-78b24a9dce
-cluster_size: 13
+cluster_id: cluster-2026-11-29-fa8012de5a
+cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: fresh-news-about-associate-raises
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Read The Room, Skadden — See Also

@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: EPO
 case_numbers: []
-cluster_id: cluster-2026-11-28-616db26c49
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: trapped-in-the-examples-escaping-intermediate-generalisations-in-pharm
-ranked_at: '2026-12-05T16:08:29+00:00'
+cluster_id: cluster-2026-11-29-c29c9d0bb5
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Trapped in the examples: Escaping intermediate generalisations in pharma patents

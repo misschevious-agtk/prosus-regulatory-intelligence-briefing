@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-04-a645a1ab7d
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: simpson-thacher-s-ai-plan-comes-with-a-million-hour-commitment
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment

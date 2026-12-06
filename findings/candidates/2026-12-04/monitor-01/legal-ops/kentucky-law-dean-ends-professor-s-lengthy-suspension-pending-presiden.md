@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-c90423d4ee
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: kentucky-law-dean-ends-professor-s-lengthy-suspension-pending-presiden
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Kentucky Law Dean Ends Professor’s Lengthy Suspension Pending President’s Review

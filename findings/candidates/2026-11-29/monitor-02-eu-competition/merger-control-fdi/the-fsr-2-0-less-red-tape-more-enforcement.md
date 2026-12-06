@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-28-8fc257a869
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: the-fsr-2-0-less-red-tape-more-enforcement
-ranked_at: '2026-12-05T16:08:29+00:00'
+cluster_id: cluster-2026-11-29-2d10730281
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # The FSR 2.0: Less Red Tape, More Enforcement?

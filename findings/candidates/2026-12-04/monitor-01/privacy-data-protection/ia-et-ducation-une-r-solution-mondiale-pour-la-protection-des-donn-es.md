@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-28-d4392ac3d6
-cluster_size: 12
+cluster_id: cluster-2026-11-29-97e7a3bcfd
+cluster_size: 11
 cluster_role: sibling
 cluster_canonical_slug: le-groupe-vyv-et-la-cnil-publient-la-voix-des-jeunesses-une-enqu-te-po
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # IA et éducation : une résolution mondiale pour la protection des données

@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: Commission Nationale de l'Informatique
 case_numbers: []
-cluster_id: cluster-2026-11-28-b934be5911
-cluster_size: 69
-cluster_role: sibling
-cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
-ranked_at: '2026-12-05T16:08:29+00:00'
+cluster_id: cluster-2026-11-29-0e718654b0
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 26 novembre 2026

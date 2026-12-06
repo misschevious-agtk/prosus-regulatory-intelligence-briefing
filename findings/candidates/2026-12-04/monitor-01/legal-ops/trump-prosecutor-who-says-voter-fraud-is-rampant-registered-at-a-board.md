@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-b31054fbbe
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: trump-prosecutor-who-says-voter-fraud-is-rampant-registered-at-a-board
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Trump Prosecutor Who Says Voter Fraud Is ‘Rampant,’ Registered At A Boarded-Up Building

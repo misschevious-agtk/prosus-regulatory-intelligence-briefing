@@ -18,11 +18,10 @@ entities:
   jurisdiction: US
   matched_alias: Facebook
 case_numbers: []
-cluster_id: cluster-2026-11-28-8e721cff39
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: supreme-court-tries-to-skirt-state-disclosure-laws-using-your-aunt-s-f
-ranked_at: '2026-12-05T16:08:29+00:00'
+cluster_id: cluster-2026-11-29-7af8baf810
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Supreme Court Tries To Skirt State Disclosure Laws Using Your Aunt’s Facebook Privacy Notice

@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-28-9146c6fd38
-cluster_size: 246
+cluster_id: cluster-2026-11-29-e24d0c05d4
+cluster_size: 204
 cluster_role: sibling
 cluster_canonical_slug: reviewing-the-mobile-radio-network-services-market-investigation-order
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # CMA study reveals catalogue of concerns in private dentistry market

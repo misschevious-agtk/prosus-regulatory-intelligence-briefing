@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-28-0932ca4bbe
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: commission-prepares-for-temporary-flexibility-for-plug-in-hybrid-elect
-ranked_at: '2026-12-05T16:08:29+00:00'
+cluster_id: cluster-2026-11-29-85133bd44c
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Commission prepares for temporary flexibility for plug-in hybrid electric vehicles

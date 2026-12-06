@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-59cf095a0c
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: congress-made-law-school-harder-to-pay-for-prospective-students-respon
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Congress Made Law School Harder To Pay For, Prospective Students Responded By Applying Even Harder

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-02-210899da44
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-delicate-balance-of-being-an-award-winning-novelist-and-a-biglaw-a
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # The Delicate Balance Of Being An Award Winning Novelist And A Biglaw Attorney

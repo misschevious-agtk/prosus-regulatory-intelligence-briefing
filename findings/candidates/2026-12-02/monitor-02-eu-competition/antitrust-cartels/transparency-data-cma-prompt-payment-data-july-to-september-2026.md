@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-28-f44fc6a80d
+cluster_id: cluster-2026-11-29-0e18667056
 cluster_size: 42
 cluster_role: sibling
 cluster_canonical_slug: transparency-data-cma-prompt-payment-data-july-to-september-2026
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Transparency data: CMA: prompt payment data, July to September 2026

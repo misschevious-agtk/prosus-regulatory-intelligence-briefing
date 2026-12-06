@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-02-cac9e8dcc9
-cluster_size: 26
+cluster_size: 36
 cluster_role: sibling
 cluster_canonical_slug: incoming-biglaw-chair-to-ring-in-the-new-year-by-combining-with-boutiq
-ranked_at: '2026-12-05T16:08:29+00:00'
+ranked_at: '2026-12-06T16:11:00+00:00'
 ---
 
 # Big-Time Bonus Cash And A Potential Merger On The Rocks — See Also

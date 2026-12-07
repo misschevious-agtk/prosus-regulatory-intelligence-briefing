@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-29-78bb96e048
+cluster_id: cluster-2026-11-30-727e210cfc
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: at-its-annual-summit-everlaw-unveils-omni-its-agentic-ai-suite-but-ceo
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # At Its Annual Summit, Everlaw Unveils Omni, Its Agentic AI Suite, But CEO Says Customers Are Even More Excited About Opening Its Platform to Other AI Tools

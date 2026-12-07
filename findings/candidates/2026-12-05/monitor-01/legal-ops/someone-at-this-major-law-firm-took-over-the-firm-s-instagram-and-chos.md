@@ -18,10 +18,10 @@ entities:
   matched_alias: Instagram
 case_numbers: []
 cluster_id: cluster-2026-12-02-cac9e8dcc9
-cluster_size: 36
+cluster_size: 43
 cluster_role: sibling
 cluster_canonical_slug: incoming-biglaw-chair-to-ring-in-the-new-year-by-combining-with-boutiq
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Someone At This Major Law Firm Took Over The Firm’s Instagram And Chose Violence — See Also

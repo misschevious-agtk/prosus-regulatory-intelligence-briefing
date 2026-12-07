@@ -21,7 +21,7 @@ cluster_id: cluster-2026-11-30-62640b4077
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: trump-celebrates-thanksgiving-with-another-racist-uncle-social-media-r
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Trump Celebrates Thanksgiving With Another ‘Racist Uncle’ Social Media Rant

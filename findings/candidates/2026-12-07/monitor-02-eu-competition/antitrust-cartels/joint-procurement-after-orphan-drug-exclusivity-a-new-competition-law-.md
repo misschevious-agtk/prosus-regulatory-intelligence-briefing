@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-07
+monitor: monitor-02-eu-competition
+domain: antitrust-cartels
+source_url: https://legalblogs.wolterskluwer.com/competition-blog/joint-procurement-after-orphan-drug-exclusivity-a-new-competition-law-concern/
+source_publisher: Kluwer Competition Law Blog
+source_date: '2026-12-03T09:00:00.000Z'
+source_method: rss
+title: 'Joint Procurement After Orphan Drug Exclusivity: A New Competition Law Concern?'
+matched_keywords:
+- CMA
+match_count: 1
+status: candidate
+entities:
+- name: Competition and Markets Authority
+  type: regulator
+  jurisdiction: UK
+  matched_alias: CMA
+case_numbers: []
+cluster_id: cluster-2026-11-30-643dbbb2e1
+cluster_size: 27
+cluster_role: sibling
+cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
+ranked_at: '2026-12-07T20:32:28+00:00'
+---
+
+# Joint Procurement After Orphan Drug Exclusivity: A New Competition Law Concern?
+
+**Source:** [Kluwer Competition Law Blog](https://legalblogs.wolterskluwer.com/competition-blog/joint-procurement-after-orphan-drug-exclusivity-a-new-competition-law-concern/)
+**Published:** 2026-12-03T09:00:00.000Z
+**Matched keywords (1):** CMA
+
+## Summary excerpt
+
+In November 2026, the European Union is approaching the finalization of two important legislative initiatives: the adoption of the Critical Medicines Act (CMA) and the revision of pharmaceutical legislation . The first provides for joint procurement of medicines, while the latter changes the conditions and duration of regulatory protection for pharmaceutical innovations. These reforms raise a question for competition law: can long-term procurement of medicines hinder market access for companies after the expiry of exclusive rights to those medicines? This matter is especially relevant to orphan drugs, including medicines for the treatment of rare oncological diseases.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

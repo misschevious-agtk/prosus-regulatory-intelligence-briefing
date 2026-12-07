@@ -18,11 +18,10 @@ entities:
   jurisdiction: INT
   matched_alias: WIPO
 case_numbers: []
-cluster_id: cluster-2026-11-29-fb1da3887e
+cluster_id: cluster-2026-11-30-df05d67b0f
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: wipo-appoints-princess-sirivannavari-nariratana-rajakanya-of-thailand-
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # WIPO Appoints Princess Sirivannavari Nariratana Rajakanya of Thailand as Ambassador for Fashion and Design

@@ -33,11 +33,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-11-29-c974b85cf0
+cluster_id: cluster-2026-11-30-1a48df2429
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: ai-training-platform-outlier-illegally-surveils-european-platform-work
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # AI training platform Outlier illegally surveils European platform workers

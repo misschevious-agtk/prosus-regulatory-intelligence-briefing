@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-29-22b3bcdbe2
-cluster_size: 222
+cluster_id: cluster-2026-11-30-ce07ffaf7b
+cluster_size: 162
 cluster_role: sibling
 cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Patent Public Search (PPUBS) Maintenance

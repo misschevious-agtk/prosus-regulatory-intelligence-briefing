@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-29-e9f23dba32
-cluster_size: 6
+cluster_id: cluster-2026-11-30-cb8d492d89
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: openai-held-talks-with-ai-native-law-firm
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Biglaw’s AI Shift Is Changing How Legal Work Gets Priced

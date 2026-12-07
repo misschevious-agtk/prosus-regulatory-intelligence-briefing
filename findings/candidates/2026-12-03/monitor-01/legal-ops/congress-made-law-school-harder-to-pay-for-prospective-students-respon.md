@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-59cf095a0c
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Congress Made Law School Harder To Pay For, Prospective Students Responded By Applying Even Harder

@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-29-22b3bcdbe2
-cluster_size: 222
+cluster_id: cluster-2026-12-02-c6c6e17600
+cluster_size: 20
 cluster_role: sibling
-cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_canonical_slug: morning-docket-12-01-26
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Question: Are Nvidia’s Lawyers The Dumbest People On The Planet?

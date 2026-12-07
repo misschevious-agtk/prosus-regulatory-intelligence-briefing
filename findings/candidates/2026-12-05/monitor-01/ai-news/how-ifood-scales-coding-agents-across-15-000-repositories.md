@@ -17,11 +17,11 @@ entities:
   jurisdiction: BR
   matched_alias: iFood
 case_numbers: []
-cluster_id: cluster-2026-11-29-584e572241
-cluster_size: 163
+cluster_id: cluster-2026-11-30-622f325186
+cluster_size: 161
 cluster_role: sibling
-cluster_canonical_slug: broadening-access-to-ai-for-scientists
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_canonical_slug: how-openai-s-performance-factory-keeps-chatgpt-fast
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # How iFood scales coding agents across 15,000 repositories

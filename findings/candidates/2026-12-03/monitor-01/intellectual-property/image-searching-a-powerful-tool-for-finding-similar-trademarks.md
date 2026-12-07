@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-29-517028b9f6
-cluster_size: 5
+cluster_id: cluster-2026-11-30-fd7b54675a
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: image-searching-a-powerful-tool-for-finding-similar-trademarks
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Image searching: a powerful tool for finding similar trademarks

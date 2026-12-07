@@ -18,7 +18,7 @@ cluster_id: cluster-2026-11-30-7a0b8768e4
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: ed-martin-learns-the-dc-bar-is-not-a-court-is-still-his-daddy
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Ed Martin Learns The DC Bar Is Not A Court, Is Still His Daddy

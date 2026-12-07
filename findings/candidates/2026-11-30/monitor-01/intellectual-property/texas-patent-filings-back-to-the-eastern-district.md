@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-29-40cfbf5600
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: texas-patent-filings-back-to-the-eastern-district
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_id: cluster-2026-11-30-2312ff529a
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Texas Patent Filings: Back to the Eastern District

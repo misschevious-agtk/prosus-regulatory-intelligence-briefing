@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-29-e24d0c05d4
-cluster_size: 204
+cluster_id: cluster-2026-11-30-446cfdb299
+cluster_size: 162
 cluster_role: sibling
-cluster_canonical_slug: reviewing-the-mobile-radio-network-services-market-investigation-order
-ranked_at: '2026-12-06T16:11:00+00:00'
+cluster_canonical_slug: review-of-the-mobile-radio-network-services-market-investigation-order
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Private dental services market study

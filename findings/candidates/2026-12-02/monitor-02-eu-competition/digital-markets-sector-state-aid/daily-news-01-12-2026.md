@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-11-30-88dfedc137
-cluster_size: 127
+cluster_size: 128
 cluster_role: sibling
 cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Daily News 01 / 12 / 2026

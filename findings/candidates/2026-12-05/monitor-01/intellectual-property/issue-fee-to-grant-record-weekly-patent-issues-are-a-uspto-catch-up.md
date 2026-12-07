@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-11-29-56330d99aa
-cluster_size: 7
+cluster_id: cluster-2026-11-30-bacf11c149
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: issue-fee-to-grant-record-weekly-patent-issues-are-a-uspto-catch-up
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Issue Fee to Grant: Record Weekly Patent Issues Are a USPTO Catch-Up

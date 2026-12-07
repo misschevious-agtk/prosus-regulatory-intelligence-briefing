@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-07
+monitor: monitor-02-eu-competition
+domain: merger-control-fdi
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710
+source_publisher: European Commission press
+source_date: Mon, 07 Dec 2026 10:25:18 GMT
+source_method: rss
+title: Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines
+matched_keywords:
+- Merger Guidelines
+match_count: 1
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+case_numbers: []
+cluster_id: cluster-2026-11-30-643dbbb2e1
+cluster_size: 27
+cluster_role: sibling
+cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
+ranked_at: '2026-12-07T20:32:28+00:00'
+---
+
+# Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710)
+**Published:** Mon, 07 Dec 2026 10:25:18 GMT
+**Matched keywords (1):** Merger Guidelines
+
+## Summary excerpt
+
+European Commission Speech Brussels, 07 Dec 2026 Today, we come up with something that is important, that has been part of our daily work for almost one year and a half, which are the merger guidelines. The cu...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

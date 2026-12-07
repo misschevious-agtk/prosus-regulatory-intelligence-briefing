@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-07
+monitor: monitor-02-eu-competition
+domain: abuse-of-dominance
+source_url: https://www.gov.uk/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry
+source_publisher: CMA news
+source_date: '2026-11-26T14:00:42Z'
+source_method: rss
+title: The Brink’s Company / NCR Atleos Corporation merger inquiry
+matched_keywords:
+- CMA
+match_count: 1
+status: candidate
+entities:
+- name: Competition and Markets Authority
+  type: regulator
+  jurisdiction: UK
+  matched_alias: CMA
+case_numbers: []
+cluster_id: cluster-2026-11-30-446cfdb299
+cluster_size: 162
+cluster_role: sibling
+cluster_canonical_slug: review-of-the-mobile-radio-network-services-market-investigation-order
+ranked_at: '2026-12-07T20:32:28+00:00'
+---
+
+# The Brink’s Company / NCR Atleos Corporation merger inquiry
+
+**Source:** [CMA news](https://www.gov.uk/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry)
+**Published:** 2026-11-26T14:00:42Z
+**Matched keywords (1):** CMA
+
+## Summary excerpt
+
+The Competition and Markets Authority (CMA) is investigating the anticipated acquisition by The Brink’s Company of NCR Atleos Corporation.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

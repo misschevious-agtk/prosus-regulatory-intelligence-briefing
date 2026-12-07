@@ -18,9 +18,9 @@ entities:
   matched_alias: AWS
 case_numbers: []
 cluster_id: cluster-2026-12-02-70e5c2d1de
-cluster_size: 14
+cluster_size: 15
 cluster_role: sibling
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 cluster_canonical_slug: amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-pro
 ---
 

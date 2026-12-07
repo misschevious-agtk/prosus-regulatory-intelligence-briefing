@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-11-29-3a1ec30df4
+cluster_id: cluster-2026-11-30-724af8a5a9
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: pay-for-hugging-face-hub-with-your-google-cloud-account
-ranked_at: '2026-12-06T16:11:00+00:00'
+ranked_at: '2026-12-07T20:32:28+00:00'
 ---
 
 # Pay for Hugging Face Hub with your Google Cloud Account

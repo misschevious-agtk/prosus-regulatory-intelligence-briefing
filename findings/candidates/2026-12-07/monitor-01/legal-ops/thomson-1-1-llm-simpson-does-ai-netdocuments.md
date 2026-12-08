@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-05-f4995675f8
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: thomson-1-1-llm-simpson-does-ai-netdocuments
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Thomson 1.1 LLM, Simpson Does AI, Netdocuments +

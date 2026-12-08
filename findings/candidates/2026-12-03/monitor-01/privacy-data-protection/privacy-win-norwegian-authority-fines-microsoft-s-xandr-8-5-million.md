@@ -23,11 +23,11 @@ match_count: 11
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-30-daa0f9212c
+cluster_id: cluster-2026-12-02-a07e7cb4bf
 cluster_size: 21
 cluster_role: sibling
 cluster_canonical_slug: annual-report-2025-out-now
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Privacy win: Norwegian Authority fines Microsoft’s Xandr € 8.5 Million

@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-07-2465f5fe41
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # What Trump, Hegseth, And Vought Said At Reagan, Plus A Check In On VC Funding

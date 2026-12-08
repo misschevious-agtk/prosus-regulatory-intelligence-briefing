@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-04-25987a566e
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: commission-proposes-800-000-from-the-european-globalisation-adjustment
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Commission proposes €800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland

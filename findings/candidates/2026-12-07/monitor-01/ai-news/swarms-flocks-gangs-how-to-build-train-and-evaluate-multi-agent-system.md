@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-30-622f325186
-cluster_size: 161
+cluster_id: cluster-2026-12-02-3cabc6ab39
+cluster_size: 159
 cluster_role: sibling
 cluster_canonical_slug: how-openai-s-performance-factory-keeps-chatgpt-fast
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems

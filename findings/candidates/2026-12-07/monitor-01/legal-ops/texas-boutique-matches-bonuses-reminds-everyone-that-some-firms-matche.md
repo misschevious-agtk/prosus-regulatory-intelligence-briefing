@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-07-3c3a6dcb78
-cluster_size: 2
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: biglaw-s-original-salary-trendsetter-is-back-with-raises-and-bonuses
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Texas Boutique Matches Bonuses, Reminds Everyone That SOME Firms Matched Salaries Over The Summer

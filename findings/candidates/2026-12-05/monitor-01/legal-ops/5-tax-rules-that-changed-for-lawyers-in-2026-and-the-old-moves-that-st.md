@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-b28554afa9
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # 5 Tax Rules That Changed For Lawyers In 2026, And The Old Moves That Still Work

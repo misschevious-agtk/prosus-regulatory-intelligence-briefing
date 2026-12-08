@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-30-74afce07a1
-cluster_size: 3
+cluster_id: cluster-2026-12-02-09bff7e99e
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: pixels-de-suivi-dans-les-courriels-la-cnil-sollicite-un-premier-retour
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation

@@ -17,9 +17,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-02-6855f9bb1e
-cluster_size: 6
+cluster_size: 7
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’

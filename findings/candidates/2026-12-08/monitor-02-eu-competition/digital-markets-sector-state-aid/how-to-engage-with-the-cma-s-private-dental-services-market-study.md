@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-08
+monitor: monitor-02-eu-competition
+domain: digital-markets-sector-state-aid
+source_url: https://www.gov.uk/guidance/how-to-engage-with-the-cmas-private-dental-services-market-study
+source_publisher: CMA news
+source_date: '2026-12-08T14:09:40Z'
+source_method: rss
+title: How to engage with the CMA’s private dental services market study
+matched_keywords:
+- CMA
+- market study
+match_count: 2
+status: candidate
+entities:
+- name: Competition and Markets Authority
+  type: regulator
+  jurisdiction: UK
+  matched_alias: CMA
+case_numbers: []
+cluster_id: cluster-2026-12-08-3635466410
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-08T19:20:52+00:00'
+---
+
+# How to engage with the CMA’s private dental services market study
+
+**Source:** [CMA news](https://www.gov.uk/guidance/how-to-engage-with-the-cmas-private-dental-services-market-study)
+**Published:** 2026-12-08T14:09:40Z
+**Matched keywords (2):** CMA, market study
+
+## Summary excerpt
+
+The Competition and Markets Authority (CMA) is undertaking a market study into the private dental services sector.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

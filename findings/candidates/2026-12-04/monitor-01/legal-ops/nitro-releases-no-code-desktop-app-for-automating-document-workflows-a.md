@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-04-f49f2dbd54
-cluster_size: 4
+cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Nitro Releases No-Code Desktop App for Automating Document Workflows, Along with MCP for Copilot

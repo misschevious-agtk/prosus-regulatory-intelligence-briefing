@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-07-7ccf5f9dc1
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # EU makes progress towards 2030 zero-pollution targets, including continued decline of air pollution

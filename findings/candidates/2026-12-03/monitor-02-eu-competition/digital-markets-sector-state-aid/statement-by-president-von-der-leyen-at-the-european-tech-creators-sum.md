@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-03-e7637d3131
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: statement-by-president-von-der-leyen-at-the-european-tech-creators-sum
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Statement by President von der Leyen at the European Tech Creators Summit

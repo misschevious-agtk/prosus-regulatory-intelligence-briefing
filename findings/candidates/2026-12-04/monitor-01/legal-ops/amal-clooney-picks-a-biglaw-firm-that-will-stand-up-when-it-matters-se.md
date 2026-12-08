@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-99fb03fd56
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: amal-clooney-is-going-back-to-biglaw
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Amal Clooney Picks A Biglaw Firm That ‘Will Stand Up When It Matters’ — See Also

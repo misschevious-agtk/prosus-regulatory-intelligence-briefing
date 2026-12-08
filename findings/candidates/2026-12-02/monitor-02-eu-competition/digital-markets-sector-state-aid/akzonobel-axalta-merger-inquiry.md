@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-30-446cfdb299
-cluster_size: 162
+cluster_id: cluster-2026-12-02-456661bec6
+cluster_size: 117
 cluster_role: sibling
-cluster_canonical_slug: review-of-the-mobile-radio-network-services-market-investigation-order
-ranked_at: '2026-12-07T20:32:28+00:00'
+cluster_canonical_slug: mobile-radio-network-services
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # AkzoNobel / Axalta merger inquiry

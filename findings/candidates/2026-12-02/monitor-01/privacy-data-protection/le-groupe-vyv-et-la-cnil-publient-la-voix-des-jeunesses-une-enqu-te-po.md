@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-30-3809f5ece9
-cluster_size: 10
-cluster_role: sibling
-cluster_canonical_slug: le-groupe-vyv-et-la-cnil-publient-la-voix-des-jeunesses-une-enqu-te-po
-ranked_at: '2026-12-07T20:32:28+00:00'
+cluster_id: cluster-2026-12-02-215e5e4b9a
+cluster_size: 8
+cluster_role: canonical
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle

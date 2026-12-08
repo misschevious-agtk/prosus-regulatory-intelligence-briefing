@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-11-30-88dfedc137
-cluster_size: 128
+cluster_id: cluster-2026-12-02-8f01a49c24
+cluster_size: 153
 cluster_role: sibling
-cluster_canonical_slug: commission-accepts-meta-s-commitments-under-the-dsa-to-simplify-report
-ranked_at: '2026-12-07T20:32:28+00:00'
+cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting

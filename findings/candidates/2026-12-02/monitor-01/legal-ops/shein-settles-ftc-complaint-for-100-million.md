@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: FTC
 case_numbers: []
-cluster_id: cluster-2026-11-30-3a14febb30
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: shein-settles-ftc-complaint-for-100-million
-ranked_at: '2026-12-07T20:32:28+00:00'
+cluster_id: cluster-2026-12-02-2c7c2e51af
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Shein Settles FTC Complaint For $100 Million

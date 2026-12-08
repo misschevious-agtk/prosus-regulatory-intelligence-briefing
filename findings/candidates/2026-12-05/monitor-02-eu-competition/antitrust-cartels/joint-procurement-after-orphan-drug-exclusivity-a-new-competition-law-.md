@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-11-30-643dbbb2e1
-cluster_size: 27
+cluster_id: cluster-2026-12-02-8f01a49c24
+cluster_size: 153
 cluster_role: sibling
 cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Joint Procurement After Orphan Drug Exclusivity: A New Competition Law Concern?

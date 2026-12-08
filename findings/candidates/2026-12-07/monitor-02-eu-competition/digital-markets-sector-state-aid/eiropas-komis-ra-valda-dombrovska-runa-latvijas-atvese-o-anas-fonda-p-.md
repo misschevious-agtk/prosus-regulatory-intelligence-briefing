@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-07-ad7f210868
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: eiropas-komis-ra-valda-dombrovska-runa-latvijas-atvese-o-anas-fonda-p-
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Eiropas komisāra Valda Dombrovska runa Latvijas Atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā

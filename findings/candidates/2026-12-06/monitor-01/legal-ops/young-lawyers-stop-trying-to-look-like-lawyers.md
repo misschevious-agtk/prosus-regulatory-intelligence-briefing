@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-04-c049d02ab7
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: young-lawyers-stop-trying-to-look-like-lawyers
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Young Lawyers, Stop Trying To Look Like Lawyers

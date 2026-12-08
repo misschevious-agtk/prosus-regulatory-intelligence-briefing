@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-11-30-bba544d9c5
-cluster_size: 3
+cluster_id: cluster-2026-12-02-0c38591340
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: shotgun-approach-to-functional-claiming-fatal-to-rna-editing-claims-in
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # "Shotgun approach" to functional claiming fatal to RNA editing claims in Australia

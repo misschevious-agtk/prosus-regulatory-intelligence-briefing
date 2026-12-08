@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: Anthropic
 case_numbers: []
-cluster_id: cluster-2026-11-30-3d36acc5b5
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: anthropic-high-value-ai-demands-organisational-change
-ranked_at: '2026-12-07T20:32:28+00:00'
+cluster_id: cluster-2026-12-03-4b139cadb2
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Anthropic: High-Value AI Demands Organisational Change

@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-ee148a2f24
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Your Contract Has Three Authors Who Have Never Met

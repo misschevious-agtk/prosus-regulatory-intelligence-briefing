@@ -18,11 +18,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-11-30-57e7600659
-cluster_size: 68
+cluster_id: cluster-2026-12-02-d476d8fcf9
+cluster_size: 71
 cluster_role: sibling
 cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques

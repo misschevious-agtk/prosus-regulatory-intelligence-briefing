@@ -1,6 +1,6 @@
 # State of the Monitors — 2026 W50
 
-_Generated 2026-12-07T20:32:32.137954+00:00_
+_Generated 2026-12-08T19:20:57.085537+00:00_
 
 ## Summary
 

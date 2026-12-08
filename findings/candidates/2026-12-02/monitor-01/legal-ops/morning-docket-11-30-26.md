@@ -19,10 +19,10 @@ entities:
   matched_alias: DOJ
 case_numbers: []
 cluster_id: cluster-2026-12-02-c6c6e17600
-cluster_size: 20
+cluster_size: 18
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-12-01-26
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Morning Docket: 11.30.26

@@ -18,10 +18,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-03-54786a5350
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: patent-owner-preliminary-response-statements-as-disclaimer-in-later-ip
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Patent Owner Preliminary Response Statements as Disclaimer in Later IPRs: One “Coordinate” in Honda v. Neo Wireless

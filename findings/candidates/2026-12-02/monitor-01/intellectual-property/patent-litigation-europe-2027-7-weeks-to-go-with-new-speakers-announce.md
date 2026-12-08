@@ -20,9 +20,9 @@ entities:
   matched_alias: UPC
 case_numbers: []
 cluster_id: cluster-2026-12-02-8f59be5e52
-cluster_size: 45
+cluster_size: 41
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Patent Litigation Europe 2027: 7 weeks to go, with new speakers announced and IPKat readers’ discount

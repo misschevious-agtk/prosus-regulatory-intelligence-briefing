@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-02-cac9e8dcc9
-cluster_size: 43
+cluster_size: 42
 cluster_role: canonical
-ranked_at: '2026-12-07T20:32:28+00:00'
+ranked_at: '2026-12-08T19:20:52+00:00'
 ---
 
 # Incoming Biglaw Chair To Ring In The New Year By Combining With Boutique– See Also

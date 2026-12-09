@@ -37,10 +37,10 @@ entities:
   matched_alias: Anthropic
 case_numbers: []
 cluster_id: cluster-2026-12-02-d0a55b88b0
-cluster_size: 7
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: ai-eu-member-states-approve-digital-expropriation-for-ai-companies
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # AI: EU Member States approve “digital expropriation” for AI companies

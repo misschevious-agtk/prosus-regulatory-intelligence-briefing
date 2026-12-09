@@ -1,0 +1,40 @@
+---
+date_found: 2026-12-09
+monitor: monitor-01
+domain: ai-news
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2782
+source_publisher: European Commission press
+source_date: Wed, 09 Dec 2026 10:55:13 GMT
+source_method: rss
+title: Factsheet on DiversifyEU
+matched_keywords:
+- European Commission
+match_count: 1
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+case_numbers: []
+cluster_id: cluster-2026-12-09-f63e3a082b
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-09T22:03:41+00:00'
+---
+
+# Factsheet on DiversifyEU
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2782)
+**Published:** Wed, 09 Dec 2026 10:55:13 GMT
+**Matched keywords (1):** European Commission
+
+## Summary excerpt
+
+European Commission Factsheet Brussels, 09 Dec 2026 Factsheet on DiversifyEU Factsheet on DiversifyEU
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

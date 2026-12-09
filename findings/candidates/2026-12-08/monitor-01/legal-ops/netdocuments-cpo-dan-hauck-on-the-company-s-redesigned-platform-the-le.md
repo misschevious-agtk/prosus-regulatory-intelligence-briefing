@@ -17,10 +17,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-02-f9f38df53e
-cluster_size: 7
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: netdocuments-cpo-dan-hauck-on-the-company-s-redesigned-platform-the-le
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # NetDocuments CPO Dan Hauck on the Company’s Redesigned Platform, the Legal Context Graph, and Building an Agentic DMS

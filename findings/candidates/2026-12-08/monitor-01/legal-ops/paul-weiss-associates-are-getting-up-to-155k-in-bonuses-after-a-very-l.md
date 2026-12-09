@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-9685797512
-cluster_size: 4
+cluster_id: cluster-2026-12-07-3c3a6dcb78
+cluster_size: 19
 cluster_role: sibling
-cluster_canonical_slug: the-boutique-that-walked-out-on-paul-weiss-is-handing-out-another-huge
-ranked_at: '2026-12-08T19:20:52+00:00'
+cluster_canonical_slug: biglaw-s-original-salary-trendsetter-is-back-with-raises-and-bonuses
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Paul, Weiss Associates Are Getting Up To $155K In Bonuses After A Very Long Year

@@ -28,9 +28,9 @@ entities:
   matched_alias: Anthropic
 case_numbers: []
 cluster_id: cluster-2026-12-03-73e8343103
-cluster_size: 11
+cluster_size: 13
 cluster_role: canonical
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Joint statement on transition to post-quantum cryptography

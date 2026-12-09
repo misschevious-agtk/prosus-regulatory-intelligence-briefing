@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-07-af0131bc59
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-ai-summit-different-strokes-for-us-legal-folks
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # The AI Summit: Different Strokes For (Us Legal) Folks

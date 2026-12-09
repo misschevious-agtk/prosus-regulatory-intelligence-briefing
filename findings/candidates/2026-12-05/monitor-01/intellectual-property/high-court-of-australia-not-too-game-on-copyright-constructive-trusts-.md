@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-02-80a1c1c0e0
-cluster_size: 7
+cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: high-court-of-australia-not-too-game-on-copyright-constructive-trusts-
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # High Court of Australia not too game on copyright constructive trusts that suppress information in the public interest

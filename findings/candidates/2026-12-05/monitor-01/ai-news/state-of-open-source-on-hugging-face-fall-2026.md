@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-02-daf56dbefe
-cluster_size: 19
+cluster_size: 21
 cluster_role: sibling
 cluster_canonical_slug: decision-models-in-hugging-face
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # State of Open Source on Hugging Face: Fall 2026

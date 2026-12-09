@@ -1,0 +1,44 @@
+---
+date_found: 2026-12-09
+monitor: monitor-01
+domain: intellectual-property
+source_url: https://www.uspto.gov/subscription-center/2026/uspto-introduce-new-beta-search-site-usptogov
+source_publisher: USPTO news
+source_date: Wed, 11/25/2026 - 11:07
+source_method: rss
+title: USPTO to introduce new beta search site on USPTO.gov
+matched_keywords:
+- Patent
+- patent
+- USPTO
+- trademark
+match_count: 4
+status: candidate
+entities:
+- name: United States Patent and Trademark Office
+  type: regulator
+  jurisdiction: US
+  matched_alias: USPTO
+case_numbers: []
+cluster_id: cluster-2026-12-02-1835b2b714
+cluster_size: 194
+cluster_role: sibling
+cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
+ranked_at: '2026-12-09T22:03:41+00:00'
+---
+
+# USPTO to introduce new beta search site on USPTO.gov
+
+**Source:** [USPTO news](https://www.uspto.gov/subscription-center/2026/uspto-introduce-new-beta-search-site-usptogov)
+**Published:** Wed, 11/25/2026 - 11:07
+**Matched keywords (4):** Patent, patent, USPTO, trademark
+
+## Summary excerpt
+
+[[VIEW_THIS]] USPTO Alert USPTO to introduce new beta search site on USPTO.gov Beginning December 2 , America's Innovation Agency, the U.S. Patent and Trademark Office...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

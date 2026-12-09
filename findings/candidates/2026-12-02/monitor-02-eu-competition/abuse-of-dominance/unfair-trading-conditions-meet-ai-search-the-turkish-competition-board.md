@@ -21,9 +21,9 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-02-8f01a49c24
-cluster_size: 153
+cluster_size: 173
 cluster_role: canonical
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Unfair Trading Conditions Meet AI Search: The Turkish Competition Board's Interim Measures against Google in Comparative Perspective

@@ -18,10 +18,10 @@ entities:
   matched_alias: CNIL
 case_numbers: []
 cluster_id: cluster-2026-12-02-1e4cf93956
-cluster_size: 7
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: contr-les-de-la-cnil-une-charte-pour-tout-comprendre
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Contrôles de la CNIL : une charte pour tout comprendre

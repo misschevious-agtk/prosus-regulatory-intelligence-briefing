@@ -26,7 +26,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-02-c6c6e17600
 cluster_size: 18
 cluster_role: canonical
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Morning Docket: 12.01.26

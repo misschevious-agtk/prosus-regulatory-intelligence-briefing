@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-04-5488a89eb0
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: your-contract-is-ready-to-send-what-is-hiding-in-the-file
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Your Contract Is Ready To Send. What Is Hiding In The File?

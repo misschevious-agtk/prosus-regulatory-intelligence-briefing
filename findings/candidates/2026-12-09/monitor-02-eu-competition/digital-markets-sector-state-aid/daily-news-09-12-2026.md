@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-09
+monitor: monitor-02-eu-competition
+domain: digital-markets-sector-state-aid
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789
+source_publisher: European Commission press
+source_date: Wed, 09 Dec 2026 13:26:01 GMT
+source_method: rss
+title: Daily News 09 / 12 / 2026
+matched_keywords:
+- European Commission
+match_count: 1
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+case_numbers: []
+cluster_id: cluster-2026-12-09-b70dec66bb
+cluster_size: 2
+cluster_role: sibling
+cluster_canonical_slug: daily-news-09-12-2026
+ranked_at: '2026-12-09T22:03:41+00:00'
+---
+
+# Daily News 09 / 12 / 2026
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789)
+**Published:** Wed, 09 Dec 2026 13:26:01 GMT
+**Matched keywords (1):** European Commission
+
+## Summary excerpt
+
+European Commission Daily news Brussels, 09 Dec 2026 EU bans exports of battery black mass to non-OECD countries From 9 December 2026, the export of battery recycling waste – known as black mass – from the Europea...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

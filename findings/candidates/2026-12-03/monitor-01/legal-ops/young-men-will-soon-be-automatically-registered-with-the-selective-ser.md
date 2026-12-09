@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-0c64928886
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Young Men Will Soon Be Automatically Registered With The Selective Service, A Government Agency That Keeps A Database Of Who Can Be Drafted

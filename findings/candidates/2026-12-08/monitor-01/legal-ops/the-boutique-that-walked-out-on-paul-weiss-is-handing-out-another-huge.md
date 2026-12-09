@@ -13,10 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-9685797512
-cluster_size: 4
-cluster_role: canonical
-ranked_at: '2026-12-08T19:20:52+00:00'
+cluster_id: cluster-2026-12-07-3c3a6dcb78
+cluster_size: 19
+cluster_role: sibling
+ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: biglaw-s-original-salary-trendsetter-is-back-with-raises-and-bonuses
 ---
 
 # The Boutique That Walked Out On Paul Weiss Is Handing Out Another Huge Round Bonuses

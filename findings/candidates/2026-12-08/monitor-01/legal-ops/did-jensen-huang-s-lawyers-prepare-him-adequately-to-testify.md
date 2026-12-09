@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-07-4e14c4c680
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: jensen-huang-spent-12-hours-getting-questioned-by-the-kid-from-the-rin
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Did Jensen Huang’s Lawyers Prepare Him Adequately To Testify?

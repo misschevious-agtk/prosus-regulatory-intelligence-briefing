@@ -19,7 +19,7 @@ cluster_id: cluster-2026-12-02-ac7871d73a
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: cellulose-v-sc-marketing-should-a-stranger-s-secret-sale-bar-your-pate
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Cellulose v. SC Marketing: Should a Stranger’s Secret Sale Bar Your Patent?

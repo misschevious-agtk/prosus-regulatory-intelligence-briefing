@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-07-33ba357e3d
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: silicon-valley-powerhouse-raises-salaries-and-announces-bonuses
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Silicon Valley Powerhouse Raises Salaries And Announces Bonuses

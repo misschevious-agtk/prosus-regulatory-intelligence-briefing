@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-02-4a7dc8c32f
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: image-searching-a-powerful-tool-for-finding-similar-trademarks
-ranked_at: '2026-12-08T19:20:52+00:00'
+ranked_at: '2026-12-09T22:03:41+00:00'
 ---
 
 # Image searching: a powerful tool for finding similar trademarks

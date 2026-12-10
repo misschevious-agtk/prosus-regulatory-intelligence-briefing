@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-80a1c1c0e0
-cluster_size: 9
+cluster_id: cluster-2026-12-10-3601416f74
+cluster_size: 10
 cluster_role: sibling
-cluster_canonical_slug: high-court-of-australia-not-too-game-on-copyright-constructive-trusts-
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: a-bitter-pill-to-swallow-high-court-confirms-formulation-patents-ineli
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # High Court of Australia not too game on copyright constructive trusts that suppress information in the public interest

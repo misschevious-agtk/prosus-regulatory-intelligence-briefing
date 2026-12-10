@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-02-8f01a49c24
-cluster_size: 173
-cluster_role: sibling
-cluster_canonical_slug: unfair-trading-conditions-meet-ai-search-the-turkish-competition-board
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-61b62606da
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Commission mobilises European private sector expertise for future Global Gateway investments

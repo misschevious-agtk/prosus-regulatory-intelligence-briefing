@@ -18,11 +18,10 @@ match_count: 6
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-7efe2ac436
-cluster_size: 15
-cluster_role: sibling
-cluster_canonical_slug: lawnext-podcast-netdocs-ceo-josh-baxter-on-why-the-dms-is-becoming-the
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-336f54cd89
+cluster_size: 13
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # LawNext Podcast: NetDocs CEO Josh Baxter on Why the DMS is Becoming the Law Firm’s ‘Intelligence Layer’

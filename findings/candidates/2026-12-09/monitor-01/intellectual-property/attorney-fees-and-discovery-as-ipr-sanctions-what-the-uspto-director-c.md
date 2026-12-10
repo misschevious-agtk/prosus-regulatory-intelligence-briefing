@@ -22,9 +22,9 @@ entities:
   matched_alias: USPTO
 case_numbers: []
 cluster_id: cluster-2026-12-09-218538bb86
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Attorney Fees and Discovery as IPR Sanctions: What the USPTO Director Can Order (OpenSky and PQA v. VLSI)

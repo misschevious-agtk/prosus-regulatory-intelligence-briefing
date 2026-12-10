@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-cac9e8dcc9
-cluster_size: 42
+cluster_id: cluster-2026-12-03-2b1d491bb1
+cluster_size: 37
 cluster_role: sibling
 cluster_canonical_slug: incoming-biglaw-chair-to-ring-in-the-new-year-by-combining-with-boutiq
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Biglaw Firm Follows Up Their Raise Announcement With Even More Cash

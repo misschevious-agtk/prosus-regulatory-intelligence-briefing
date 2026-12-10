@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-e4a9e4a1f8
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: why-is-it-we-still-talk-about-the-cravath-system
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Why Is It We Still Talk About The ‘Cravath System’?

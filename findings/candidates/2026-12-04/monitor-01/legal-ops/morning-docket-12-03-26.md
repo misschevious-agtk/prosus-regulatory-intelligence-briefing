@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-c6c6e17600
-cluster_size: 18
+cluster_id: cluster-2026-12-03-ddb826a116
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-12-01-26
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Morning Docket: 12.03.26

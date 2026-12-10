@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-842c49adfa
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: the-lawyer-holiday-gift-guide-the-best-gifts-for-the-attorney-in-your-
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # The Lawyer Holiday Gift Guide: The Best Gifts For The Attorney In Your Life

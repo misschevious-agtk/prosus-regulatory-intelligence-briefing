@@ -21,11 +21,11 @@ entities:
   jurisdiction: CN
   matched_alias: TikTok
 case_numbers: []
-cluster_id: cluster-2026-12-09-8cb8195d77
-cluster_size: 2
+cluster_id: cluster-2026-12-07-3d4c4f8d21
+cluster_size: 14
 cluster_role: sibling
-cluster_canonical_slug: doj-reassigns-nearly-all-its-antitrust-lawyers-to-immigration-cases-in
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: morning-docket-12-07-26
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Good News, Monopolists: The DOJ’s Antitrust Lawyers Have Been Reassigned To Immigration Cases — See Also

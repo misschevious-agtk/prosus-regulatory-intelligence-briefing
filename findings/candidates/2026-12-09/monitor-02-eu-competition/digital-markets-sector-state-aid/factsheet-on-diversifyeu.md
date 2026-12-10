@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-09-f63e3a082b
-cluster_size: 2
+cluster_id: cluster-2026-12-03-c0005ff248
+cluster_size: 174
 cluster_role: sibling
-cluster_canonical_slug: factsheet-on-diversifyeu
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Factsheet on DiversifyEU

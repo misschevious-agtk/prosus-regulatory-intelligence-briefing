@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-bc08c9c0e4
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: cahill-gordon-is-playing-the-field
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Cahill Gordon Is Playing The Field

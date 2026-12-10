@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-32e3806f4c
+cluster_id: cluster-2026-12-03-d762324d32
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-po
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Clio Wants To Bring AI to the Judiciary, But 50-State Survey Reveals Policies Differ in Whether They Allow It

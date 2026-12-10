@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-8e6795d2ef
+cluster_id: cluster-2026-12-03-fa950dc51b
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: in-naming-its-new-ai-head-litera-turns-to-a-proven-insider-and-shares-
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # In Naming Its New AI Head, Litera Turns To A Proven Insider — and Shares the Metrics to Back It Up

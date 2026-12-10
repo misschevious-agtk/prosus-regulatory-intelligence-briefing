@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-9d6a58f786
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: the-justice-department-wants-to-give-patent-trolls-more-power
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-0aaf5cfd5a
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # The Justice Department Wants To Give Patent Trolls More Power

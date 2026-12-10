@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-4b139cadb2
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Anthropic: High-Value AI Demands Organisational Change

@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-d296ff8a72
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Seeking Submissions For Above The Law’s 18th Annual Holiday Card Contest

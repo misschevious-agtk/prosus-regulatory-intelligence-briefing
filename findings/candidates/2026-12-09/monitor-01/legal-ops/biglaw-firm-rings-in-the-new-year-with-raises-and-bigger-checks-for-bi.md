@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-07-3c3a6dcb78
-cluster_size: 19
+cluster_size: 25
 cluster_role: sibling
 cluster_canonical_slug: biglaw-s-original-salary-trendsetter-is-back-with-raises-and-bonuses
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Biglaw Firm Rings In The New Year With Raises And Bigger Checks For Big Billers

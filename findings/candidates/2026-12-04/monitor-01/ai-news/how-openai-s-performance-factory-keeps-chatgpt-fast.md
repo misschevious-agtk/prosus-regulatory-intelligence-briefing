@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-02-3cabc6ab39
+cluster_id: cluster-2026-12-03-cdd06c08a1
 cluster_size: 186
 cluster_role: sibling
-cluster_canonical_slug: how-openai-s-performance-factory-keeps-chatgpt-fast
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: legora-s-kyle-poe-ai-s-impact-on-the-business-of-law
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # How OpenAI’s Performance Factory keeps ChatGPT fast

@@ -19,9 +19,9 @@ entities:
   matched_alias: CCI
 case_numbers: []
 cluster_id: cluster-2026-12-03-904a16b2bc
-cluster_size: 14
+cluster_size: 16
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Invoked and Interpreted: The CCI and the Reach of the Bharti Airtel Defence

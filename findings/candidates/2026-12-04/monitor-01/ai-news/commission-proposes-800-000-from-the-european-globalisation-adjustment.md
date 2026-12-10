@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-04-25987a566e
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Commission proposes €800,000 from the European Globalisation Adjustment Fund to support 200 dismissed wood industry workers in Finland

@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-05-029b9fcf12
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: expanding-ai-access-for-california-s-public-servants
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Expanding AI access for California’s public servants

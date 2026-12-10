@@ -17,10 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-08-56b3d485cf
-cluster_size: 2
-cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-9833a47109
+cluster_size: 90
+cluster_role: sibling
+ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
 ---
 
 # La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA

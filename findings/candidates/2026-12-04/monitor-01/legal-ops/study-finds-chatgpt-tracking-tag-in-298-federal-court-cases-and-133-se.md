@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-1315392041
+cluster_id: cluster-2026-12-03-195ea84066
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: study-finds-chatgpt-tracking-tag-in-298-federal-court-cases-and-133-se
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Study Finds ChatGPT Tracking Tag in 298 Federal Court Cases and 133 SEC Filings

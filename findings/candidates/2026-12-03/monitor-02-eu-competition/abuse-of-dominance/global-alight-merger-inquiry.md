@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-02-456661bec6
-cluster_size: 117
+cluster_id: cluster-2026-12-03-6682c91bd1
+cluster_size: 3
 cluster_role: sibling
-cluster_canonical_slug: mobile-radio-network-services
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: global-alight-merger-inquiry
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Global / Alight merger inquiry

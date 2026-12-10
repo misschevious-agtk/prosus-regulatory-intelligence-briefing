@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-04-520ef2aa41
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Tech’s Messiest Client Just Called A Century-Old Biglaw Firm

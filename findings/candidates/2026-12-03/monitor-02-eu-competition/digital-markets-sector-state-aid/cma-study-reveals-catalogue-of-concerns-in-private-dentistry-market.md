@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-02-456661bec6
-cluster_size: 117
+cluster_id: cluster-2026-12-03-261d2f160d
+cluster_size: 51
 cluster_role: sibling
-cluster_canonical_slug: mobile-radio-network-services
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: wayfair-consumer-protection-enforcement-case
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # CMA study reveals catalogue of concerns in private dentistry market

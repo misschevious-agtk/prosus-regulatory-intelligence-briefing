@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-9e55913a1b
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: world-s-greatest-investor-lives-just-long-enough-to-see-all-his-wisdom
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # World’s Greatest Investor Lives Just Long Enough To See All His Wisdom Ignored, Disgraced, And Perverted

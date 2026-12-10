@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-19d6102e29
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: here-to-stay-the-eu-fsr-s-third-year-between-simplification-and-enforc
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-a97932fa26
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Here to Stay: The EU FSR's Third Year Between Simplification and Enforcement

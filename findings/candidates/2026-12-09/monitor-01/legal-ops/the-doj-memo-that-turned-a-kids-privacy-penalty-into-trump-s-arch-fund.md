@@ -21,11 +21,11 @@ entities:
   jurisdiction: CN
   matched_alias: TikTok
 case_numbers: []
-cluster_id: cluster-2026-12-09-c6b70ab7a7
-cluster_size: 3
+cluster_id: cluster-2026-12-07-3d4c4f8d21
+cluster_size: 14
 cluster_role: sibling
-cluster_canonical_slug: doj-s-legal-theory-for-funding-trump-s-arch-with-kids-privacy-money-li
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_canonical_slug: morning-docket-12-07-26
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # The DOJ Memo That Turned A Kids’ Privacy Penalty Into Trump’s Arch Fund

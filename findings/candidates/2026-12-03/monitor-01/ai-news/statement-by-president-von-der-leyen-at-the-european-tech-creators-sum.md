@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-03-e7637d3131
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Statement by President von der Leyen at the European Tech Creators Summit

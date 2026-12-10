@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-8f59be5e52
-cluster_size: 44
+cluster_id: cluster-2026-12-03-2f15ef1cc6
+cluster_size: 39
 cluster_role: sibling
 cluster_canonical_slug: patent-litigation-europe-2027-7-weeks-to-go-with-new-speakers-announce
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # [Guest post] The price of protecting a brand: Italy’s Morellato case between IP and competition law

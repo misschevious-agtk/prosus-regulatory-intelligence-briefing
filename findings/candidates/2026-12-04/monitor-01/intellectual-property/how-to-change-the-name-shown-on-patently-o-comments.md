@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-421333bbd1
-cluster_size: 3
+cluster_id: cluster-2026-12-03-4d60b9ee8d
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: how-to-change-the-name-shown-on-patently-o-comments
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # How to Change the Name Shown on Patently-O Comments

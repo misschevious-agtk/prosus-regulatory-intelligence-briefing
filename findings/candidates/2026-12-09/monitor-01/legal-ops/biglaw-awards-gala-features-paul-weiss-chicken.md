@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-08-fbf09048fe
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: biglaw-awards-gala-features-paul-weiss-chicken
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Biglaw Awards Gala Features Paul Weiss Chicken

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-210899da44
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: the-delicate-balance-of-being-an-award-winning-novelist-and-a-biglaw-a
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-a6727a48d4
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # The Delicate Balance Of Being An Award Winning Novelist And A Biglaw Attorney

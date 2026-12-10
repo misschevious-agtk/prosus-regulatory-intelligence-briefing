@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-03-b0f5927dd6
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: the-agreement-layer-is-where-agents-earn-trust
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # The Agreement Layer Is Where Agents Earn Trust

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-1835b2b714
-cluster_size: 194
+cluster_id: cluster-2026-12-03-00721406a1
+cluster_size: 198
 cluster_role: sibling
 cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Trademark Basics Boot Camp, Module 1: Fundamentals

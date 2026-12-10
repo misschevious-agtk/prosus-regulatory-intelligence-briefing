@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-ac7871d73a
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: cellulose-v-sc-marketing-should-a-stranger-s-secret-sale-bar-your-pate
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-6d2f8ebda9
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Cellulose v. SC Marketing: Should a Stranger’s Secret Sale Bar Your Patent?

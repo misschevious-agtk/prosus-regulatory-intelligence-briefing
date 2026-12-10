@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-7d19ea7be7
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: don-t-waste-december-the-lawyer-s-holiday-networking-playbook
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-75d6a3f59d
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Don’t Waste December: The Lawyer’s Holiday Networking Playbook

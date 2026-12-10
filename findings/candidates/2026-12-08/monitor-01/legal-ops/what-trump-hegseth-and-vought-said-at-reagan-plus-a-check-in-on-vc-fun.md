@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-07-2465f5fe41
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-fun
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # What Trump, Hegseth, And Vought Said At Reagan, Plus A Check In On VC Funding

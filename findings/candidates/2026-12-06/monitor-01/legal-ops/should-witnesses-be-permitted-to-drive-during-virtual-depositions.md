@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-ccc8ddedb7
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: should-witnesses-be-permitted-to-drive-during-virtual-depositions
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Should Witnesses Be Permitted To Drive During Virtual Depositions?

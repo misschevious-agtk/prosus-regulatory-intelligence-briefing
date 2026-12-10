@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-04-287dd9bbb1
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: when-you-need-outside-counsel-where-do-you-turn
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # When You Need Outside Counsel, Where Do You Turn?

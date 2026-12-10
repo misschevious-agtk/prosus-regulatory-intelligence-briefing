@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-154838267c
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: health-systems-are-facing-legal-challenges-in-training-ai-models
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-d25e1b8469
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Health Systems Are Facing Legal Challenges In Training AI Models

@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: AWS
 case_numbers: []
-cluster_id: cluster-2026-12-02-70e5c2d1de
-cluster_size: 15
+cluster_id: cluster-2026-12-03-1d5c3e1f62
+cluster_size: 14
 cluster_role: sibling
 cluster_canonical_slug: amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-pro
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # AWS Quick Launches AI Workspace for Legal

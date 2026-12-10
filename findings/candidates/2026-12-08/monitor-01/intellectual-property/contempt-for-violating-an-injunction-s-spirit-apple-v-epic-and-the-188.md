@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-02-4ed0cf95e4
-cluster_size: 7
+cluster_id: cluster-2026-12-03-a8acee9cc5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: contempt-for-violating-an-injunction-s-spirit-apple-v-epic-and-the-188
-ranked_at: '2026-12-09T22:03:41+00:00'
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Contempt for Violating an Injunction’s “Spirit”: Apple v. Epic and the 1885 Molitor Patent Case

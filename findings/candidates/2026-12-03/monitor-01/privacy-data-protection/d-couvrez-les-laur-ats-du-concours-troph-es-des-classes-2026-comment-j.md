@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-02-ca5503bcaf
-cluster_size: 16
-cluster_role: sibling
-cluster_canonical_slug: d-couvrez-les-laur-ats-du-concours-troph-es-des-classes-2026-comment-j
-ranked_at: '2026-12-09T22:03:41+00:00'
+cluster_id: cluster-2026-12-03-372a83b7df
+cluster_size: 15
+cluster_role: canonical
+ranked_at: '2026-12-10T23:48:27+00:00'
 ---
 
 # Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »

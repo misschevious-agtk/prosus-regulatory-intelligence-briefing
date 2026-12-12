@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-6a029c8f8d
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: in-naming-its-new-ai-head-litera-turns-to-a-proven-insider-and-shares-
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # In Naming Its New AI Head, Litera Turns To A Proven Insider — and Shares the Metrics to Back It Up

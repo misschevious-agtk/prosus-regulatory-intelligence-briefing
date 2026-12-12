@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-46828692d5
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: nist-provides-updates-on-national-construction-safety-team-activities
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # NIST Provides Updates on National Construction Safety Team Activities

@@ -27,7 +27,7 @@ cluster_id: cluster-2026-12-05-accf473b8c
 cluster_size: 21
 cluster_role: sibling
 cluster_canonical_slug: annual-report-2025-out-now
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Privacy win: Norwegian Authority fines Microsoft’s Xandr € 8.5 Million

@@ -26,7 +26,7 @@ cluster_id: cluster-2026-12-05-29831309f2
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: digital-omnibus-report-v3-analysis-of-select-gdpr-and-eprivacy-proposa
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Digital Omnibus Report V3: Analysis of Select GDPR and ePrivacy Proposals by the Commission

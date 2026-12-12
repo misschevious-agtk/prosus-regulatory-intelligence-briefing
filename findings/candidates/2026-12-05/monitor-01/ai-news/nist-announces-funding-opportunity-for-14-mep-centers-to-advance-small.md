@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-feb6d32e71
 cluster_size: 7
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # NIST Announces Funding Opportunity for 14 MEP Centers to Advance Small and Medium-Sized U.S. Manufacturers

@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-05-0591909540
 cluster_size: 12
 cluster_role: sibling
 cluster_canonical_slug: the-brink-s-company-ncr-atleos-corporation-merger-inquiry
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # The Brink’s Company / NCR Atleos Corporation merger inquiry

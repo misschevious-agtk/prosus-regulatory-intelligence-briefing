@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-1849440afb
 cluster_size: 24
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Transparency data: CMA: prompt payment data, July to September 2026

@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-0bafbf0908
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Commission will add two ship recycling facilities in India to the European List

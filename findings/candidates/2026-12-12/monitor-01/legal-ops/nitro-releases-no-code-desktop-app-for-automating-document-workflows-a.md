@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-05-5c38df4797
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: nitro-releases-no-code-desktop-app-for-automating-document-workflows-a
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Nitro Releases No-Code Desktop App for Automating Document Workflows, Along with MCP for Copilot

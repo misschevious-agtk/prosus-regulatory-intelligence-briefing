@@ -19,7 +19,7 @@ cluster_id: cluster-2026-12-05-84cdb9f4e4
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: aba-website-goes-down-due-to-ai-powered-attacks
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # ABA Website Goes Down Due to AI-Powered Attacks

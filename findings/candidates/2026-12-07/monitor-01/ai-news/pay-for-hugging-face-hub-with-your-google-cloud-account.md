@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-05-cbc1cf5261
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: pay-for-hugging-face-hub-with-your-google-cloud-account
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Pay for Hugging Face Hub with your Google Cloud Account

@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-05-632eb04761
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: happy-thanksgiving-patents-for-the-turkey-cranberries-and-pie
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Happy Thanksgiving: Patents for the Turkey, Cranberries and Pie

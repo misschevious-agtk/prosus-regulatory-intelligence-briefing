@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-f1c617ec49
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: your-contract-has-three-authors-who-have-never-met
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Your Contract Has Three Authors Who Have Never Met

@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-05-d3172bd208
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: on-lawnext-netdocuments-heath-harris-on-why-your-taxonomy-is-your-ai-s
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # On LawNext: NetDocuments’ Heath Harris on Why Your Taxonomy Is Your AI Strategy and Why, in the End, the Data Wins

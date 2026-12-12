@@ -24,7 +24,7 @@ cluster_id: cluster-2026-12-10-93df2fba78
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Bad day to be a platform? Ohio court clears Google’s Shopping Ads but sends Amazon’s print-on-demand service to the jury

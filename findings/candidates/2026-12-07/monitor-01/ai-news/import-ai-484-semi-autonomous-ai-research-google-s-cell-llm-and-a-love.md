@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-07-1cc0472a81
 cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI

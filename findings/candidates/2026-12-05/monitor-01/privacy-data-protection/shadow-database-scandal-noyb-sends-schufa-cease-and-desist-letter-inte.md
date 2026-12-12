@@ -22,7 +22,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-8784c6d8c2
 cluster_size: 7
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # ‘Shadow database’ scandal: noyb sends SCHUFA cease-and-desist letter; interest list for class action opened

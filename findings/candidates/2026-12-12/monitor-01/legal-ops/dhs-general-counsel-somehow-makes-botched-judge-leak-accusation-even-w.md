@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-ba93116270
-cluster_size: 3
+cluster_id: cluster-2026-12-07-3d4c4f8d21
+cluster_size: 23
 cluster_role: sibling
-cluster_canonical_slug: homeland-security-dumbest-lawyer-blasts-judge-before-getting-thoroughl
-ranked_at: '2026-12-12T00:12:31+00:00'
+cluster_canonical_slug: morning-docket-12-07-26
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # DHS General Counsel Somehow Makes Botched Judge Leak Accusation Even Worse

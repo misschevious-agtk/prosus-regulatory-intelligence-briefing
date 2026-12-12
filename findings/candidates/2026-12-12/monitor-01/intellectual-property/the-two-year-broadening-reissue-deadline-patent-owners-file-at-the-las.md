@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-07-145fed05e3
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: the-two-year-broadening-reissue-deadline-patent-owners-file-at-the-las
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # The Two-Year Broadening Reissue Deadline: Patent Owners File at the Last Minute

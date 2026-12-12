@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-5d82e36983
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Postcode lottery at the pump costing some drivers hundreds a year

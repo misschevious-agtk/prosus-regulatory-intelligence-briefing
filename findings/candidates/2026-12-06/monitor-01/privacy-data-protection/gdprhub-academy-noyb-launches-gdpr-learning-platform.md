@@ -19,7 +19,7 @@ cluster_id: cluster-2026-12-05-02564c6bab
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: gdprhub-academy-noyb-launches-gdpr-learning-platform
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # GDPRhub Academy: noyb launches GDPR learning platform

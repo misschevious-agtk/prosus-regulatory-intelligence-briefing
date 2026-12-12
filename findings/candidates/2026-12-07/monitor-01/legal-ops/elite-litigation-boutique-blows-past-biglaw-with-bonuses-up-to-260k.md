@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-c20811471e
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: elite-litigation-boutique-blows-past-biglaw-with-bonuses-up-to-260k
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Elite Litigation Boutique Blows Past Biglaw With Bonuses Up To $260K

@@ -25,7 +25,7 @@ cluster_id: cluster-2026-12-09-218538bb86
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: attorney-fees-and-discovery-as-ipr-sanctions-what-the-uspto-director-c
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Attorney Fees and Discovery as IPR Sanctions: What the USPTO Director Can Order (OpenSky and PQA v. VLSI)

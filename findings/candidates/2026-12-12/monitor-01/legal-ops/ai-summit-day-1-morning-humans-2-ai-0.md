@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-10-50199f353e
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: ai-summit-day-1-morning-humans-2-ai-0
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # AI Summit Day 1 Morning: Humans 2, AI 0

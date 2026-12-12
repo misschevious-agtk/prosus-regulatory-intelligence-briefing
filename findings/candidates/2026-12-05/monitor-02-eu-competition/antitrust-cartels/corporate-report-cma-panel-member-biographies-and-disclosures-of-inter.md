@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-61dc81d077
 cluster_size: 21
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Corporate report: CMA panel member biographies and disclosures of interest

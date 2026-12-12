@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-2a3cbf5738
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Patent Owner Preliminary Response Statements as Disclaimer in Later IPRs: One “Coordinate” in Honda v. Neo Wireless

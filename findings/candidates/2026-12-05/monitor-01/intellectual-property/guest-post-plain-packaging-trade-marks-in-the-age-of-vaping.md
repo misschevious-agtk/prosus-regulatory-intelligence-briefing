@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-ad926820ca
 cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # [Guest post] Plain packaging: trade marks in the age of vaping

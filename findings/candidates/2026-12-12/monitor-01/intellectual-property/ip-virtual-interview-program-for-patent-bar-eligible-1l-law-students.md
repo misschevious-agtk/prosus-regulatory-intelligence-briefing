@@ -17,7 +17,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-12-8d9036dedd
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # IP Virtual Interview Program for Patent-Bar-Eligible 1L Law Students

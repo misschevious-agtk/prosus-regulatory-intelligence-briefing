@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-67c04924c6
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: simpson-thacher-s-ai-plan-comes-with-a-million-hour-commitment
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment

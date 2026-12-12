@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-05-cb59e6b575
 cluster_size: 129
 cluster_role: sibling
 cluster_canonical_slug: new-paper-emerging-trends-in-ai-agent-evaluation
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # How iFood scales coding agents across 15,000 repositories

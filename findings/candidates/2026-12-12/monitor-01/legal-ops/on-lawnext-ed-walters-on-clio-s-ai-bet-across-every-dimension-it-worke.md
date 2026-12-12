@@ -20,7 +20,7 @@ cluster_id: cluster-2026-12-05-2e0cb849ff
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: on-lawnext-ed-walters-on-clio-s-ai-bet-across-every-dimension-it-worke
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’

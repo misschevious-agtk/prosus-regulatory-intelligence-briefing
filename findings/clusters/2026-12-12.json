@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-12T00:12:31+00:00",
+  "ranked_at": "2026-12-12T22:58:13+00:00",
   "window_days": 7,
   "threshold": 0.72,
   "cluster_window_hours": 48,
@@ -13605,7 +13605,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-05-10e7ddece5",
-      "size": 211,
+      "size": 213,
       "canonical": {
         "title": "Reminder: Patent Public Search to require registration for access",
         "path": "findings/candidates/2026-12-05/monitor-01/intellectual-property/reminder-patent-public-search-to-require-registration-for-access.md",
@@ -13737,6 +13737,13 @@
         {
           "title": "The USPTO is updating its email service",
           "path": "findings/candidates/2026-12-12/monitor-01/intellectual-property/the-uspto-is-updating-its-email-service.md",
+          "monitor": "monitor-01",
+          "domain": "intellectual-property",
+          "source_publisher": "USPTO news"
+        },
+        {
+          "title": "USPTO events for Dec. 10 - Dec. 18",
+          "path": "findings/candidates/2026-12-12/monitor-01/intellectual-property/uspto-events-for-dec-10-dec-18.md",
           "monitor": "monitor-01",
           "domain": "intellectual-property",
           "source_publisher": "USPTO news"
@@ -14041,6 +14048,13 @@
           "monitor": "monitor-01",
           "domain": "intellectual-property",
           "source_publisher": "USPTO news"
+        },
+        {
+          "title": "How Many Patent Attorneys and Patent Agents Are Active at the USPTO? About 18,900 in 2024",
+          "path": "findings/candidates/2026-12-12/monitor-01/intellectual-property/how-many-patent-attorneys-and-patent-agents-are-active-at-the-uspto-ab.md",
+          "monitor": "monitor-01",
+          "domain": "intellectual-property",
+          "source_publisher": "Patently-O"
         },
         {
           "title": "Bring your DAGs to the CAT: good and bad controls in competition litigation",
@@ -15918,7 +15932,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-07-3d4c4f8d21",
-      "size": 18,
+      "size": 23,
       "canonical": {
         "title": "Morning Docket: 12.07.26",
         "path": "findings/candidates/2026-12-07/monitor-01/legal-ops/morning-docket-12-07-26.md",
@@ -16027,6 +16041,20 @@
           "source_publisher": "Above the Law"
         },
         {
+          "title": "Homeland Security Dumbest Lawyer Blasts Judge Before Getting Thoroughly Embarrassed",
+          "path": "findings/candidates/2026-12-10/monitor-01/legal-ops/homeland-security-dumbest-lawyer-blasts-judge-before-getting-thoroughl.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Above the Law"
+        },
+        {
+          "title": "Homeland Security’s Dumbest Lawyer Blasts Judge Before Getting Thoroughly Embarrassed",
+          "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/homeland-security-s-dumbest-lawyer-blasts-judge-before-getting-thoroug.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Above the Law"
+        },
+        {
           "title": "Morning Docket: 12.11.26",
           "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/morning-docket-12-11-26.md",
           "monitor": "monitor-01",
@@ -16041,8 +16069,29 @@
           "source_publisher": "Above the Law"
         },
         {
+          "title": "DHS General Counsel Somehow Makes Botched Judge Leak Accusation Even Worse",
+          "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/dhs-general-counsel-somehow-makes-botched-judge-leak-accusation-even-w.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Above the Law"
+        },
+        {
+          "title": "Missouri Governor Wants To Consider Suing Quinn Emanuel After $100 Million Appeal Implodes",
+          "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/missouri-governor-wants-to-consider-suing-quinn-emanuel-after-100-mill.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Above the Law"
+        },
+        {
           "title": "Arkansas Bar Exam Fiasco Gets So Bad The NCBE Is A Voice Of Reason",
           "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/arkansas-bar-exam-fiasco-gets-so-bad-the-ncbe-is-a-voice-of-reason.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Above the Law"
+        },
+        {
+          "title": "Check The Rules Before You Wreck Yourself — See Also",
+          "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/check-the-rules-before-you-wreck-yourself-see-also.md",
           "monitor": "monitor-01",
           "domain": "legal-ops",
           "source_publisher": "Above the Law"
@@ -18323,36 +18372,6 @@
       "case_numbers": []
     },
     {
-      "cluster_id": "cluster-2026-12-10-ba93116270",
-      "size": 3,
-      "canonical": {
-        "title": "Homeland Security Dumbest Lawyer Blasts Judge Before Getting Thoroughly Embarrassed",
-        "path": "findings/candidates/2026-12-10/monitor-01/legal-ops/homeland-security-dumbest-lawyer-blasts-judge-before-getting-thoroughl.md",
-        "monitor": "monitor-01",
-        "domain": "legal-ops",
-        "match_count": 1,
-        "source_publisher": "Above the Law"
-      },
-      "siblings": [
-        {
-          "title": "Homeland Security’s Dumbest Lawyer Blasts Judge Before Getting Thoroughly Embarrassed",
-          "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/homeland-security-s-dumbest-lawyer-blasts-judge-before-getting-thoroug.md",
-          "monitor": "monitor-01",
-          "domain": "legal-ops",
-          "source_publisher": "Above the Law"
-        },
-        {
-          "title": "DHS General Counsel Somehow Makes Botched Judge Leak Accusation Even Worse",
-          "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/dhs-general-counsel-somehow-makes-botched-judge-leak-accusation-even-w.md",
-          "monitor": "monitor-01",
-          "domain": "legal-ops",
-          "source_publisher": "Above the Law"
-        }
-      ],
-      "entities": [],
-      "case_numbers": []
-    },
-    {
       "cluster_id": "cluster-2026-12-10-50199f353e",
       "size": 2,
       "canonical": {
@@ -18519,21 +18538,6 @@
       "case_numbers": []
     },
     {
-      "cluster_id": "cluster-2026-12-12-28f3d696d9",
-      "size": 1,
-      "canonical": {
-        "title": "Missouri Governor Wants To Consider Suing Quinn Emanuel After $100 Million Appeal Implodes",
-        "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/missouri-governor-wants-to-consider-suing-quinn-emanuel-after-100-mill.md",
-        "monitor": "monitor-01",
-        "domain": "legal-ops",
-        "match_count": 1,
-        "source_publisher": "Above the Law"
-      },
-      "siblings": [],
-      "entities": [],
-      "case_numbers": []
-    },
-    {
       "cluster_id": "cluster-2026-12-12-8d9036dedd",
       "size": 1,
       "canonical": {
@@ -18683,6 +18687,43 @@
       "case_numbers": []
     },
     {
+      "cluster_id": "cluster-2026-12-12-d0e696e1d0",
+      "size": 1,
+      "canonical": {
+        "title": "Saturday Sundries",
+        "path": "findings/candidates/2026-12-12/monitor-01/intellectual-property/saturday-sundries.md",
+        "monitor": "monitor-01",
+        "domain": "intellectual-property",
+        "match_count": 1,
+        "source_publisher": "IPKat blog"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-12-f7022bbec5",
+      "size": 1,
+      "canonical": {
+        "title": "Change USPTO Password at Next Login",
+        "path": "findings/candidates/2026-12-12/monitor-01/intellectual-property/change-uspto-password-at-next-login.md",
+        "monitor": "monitor-01",
+        "domain": "intellectual-property",
+        "match_count": 1,
+        "source_publisher": "USPTO news"
+      },
+      "siblings": [],
+      "entities": [
+        {
+          "name": "United States Patent and Trademark Office",
+          "type": "regulator",
+          "jurisdiction": "US",
+          "matched_alias": "USPTO"
+        }
+      ],
+      "case_numbers": []
+    },
+    {
       "cluster_id": "cluster-2026-12-12-275c980e54",
       "size": 1,
       "canonical": {
@@ -18692,6 +18733,36 @@
         "domain": "legal-ops",
         "match_count": 1,
         "source_publisher": "Above the Law"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-12-de0dec0844",
+      "size": 1,
+      "canonical": {
+        "title": "This Elite Biglaw Firm Lost A Name Partner To The Supreme Court",
+        "path": "findings/candidates/2026-12-12/monitor-01/legal-ops/this-elite-biglaw-firm-lost-a-name-partner-to-the-supreme-court.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "Above the Law"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-12-44ebb1a263",
+      "size": 1,
+      "canonical": {
+        "title": "Game Dev Level-5 Pretends It Can Restrict The Public’s Online Discussion Of Its Game",
+        "path": "findings/candidates/2026-12-12/monitor-01/intellectual-property/game-dev-level-5-pretends-it-can-restrict-the-public-s-online-discussi.md",
+        "monitor": "monitor-01",
+        "domain": "intellectual-property",
+        "match_count": 2,
+        "source_publisher": "TechDirt copyright"
       },
       "siblings": [],
       "entities": [],

@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-05-4e0d02c5eb
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Sidley Opens The Checkbook, As Long As You Hit 2,000+ Hours

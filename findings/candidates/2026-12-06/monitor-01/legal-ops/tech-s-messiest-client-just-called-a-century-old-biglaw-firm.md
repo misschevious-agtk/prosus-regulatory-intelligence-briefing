@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-248668b08f
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: tech-s-messiest-client-just-called-a-century-old-biglaw-firm
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # Tech’s Messiest Client Just Called A Century-Old Biglaw Firm

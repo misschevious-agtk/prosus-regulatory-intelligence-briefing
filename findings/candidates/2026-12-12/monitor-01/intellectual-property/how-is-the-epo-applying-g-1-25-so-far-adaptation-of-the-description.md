@@ -18,10 +18,10 @@ entities:
   matched_alias: EPO
 case_numbers: []
 cluster_id: cluster-2026-12-05-10e7ddece5
-cluster_size: 211
+cluster_size: 213
 cluster_role: sibling
 cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
-ranked_at: '2026-12-12T00:12:31+00:00'
+ranked_at: '2026-12-12T22:58:13+00:00'
 ---
 
 # How is the EPO applying G 1/25 so far (adaptation of the description)

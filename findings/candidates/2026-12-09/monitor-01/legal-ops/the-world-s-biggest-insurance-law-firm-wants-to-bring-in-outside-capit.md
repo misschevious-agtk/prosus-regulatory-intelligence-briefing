@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-0b779b03e2
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # The World’s Biggest Insurance Law Firm Wants To Bring In Outside Capital

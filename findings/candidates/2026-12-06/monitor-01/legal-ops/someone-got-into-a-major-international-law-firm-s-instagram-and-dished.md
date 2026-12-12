@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: Instagram
 case_numbers: []
-cluster_id: cluster-2026-12-03-2b1d491bb1
-cluster_size: 37
+cluster_id: cluster-2026-12-05-4e9a2d2ea3
+cluster_size: 24
 cluster_role: sibling
-cluster_canonical_slug: incoming-biglaw-chair-to-ring-in-the-new-year-by-combining-with-boutiq
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_canonical_slug: big-time-bonus-cash-and-a-potential-merger-on-the-rocks-see-also
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Someone Got Into A Major International Law Firm’s Instagram And Dished About Life Inside The Firm

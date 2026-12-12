@@ -17,7 +17,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-10-3601416f74
 cluster_size: 10
 cluster_role: canonical
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # A bitter pill to swallow: High Court confirms formulation patents ineligible for PTE in Australia

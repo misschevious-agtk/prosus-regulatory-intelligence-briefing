@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-10-b2e4b54c9e
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # What Will You Be Trusted To Do In 2027?

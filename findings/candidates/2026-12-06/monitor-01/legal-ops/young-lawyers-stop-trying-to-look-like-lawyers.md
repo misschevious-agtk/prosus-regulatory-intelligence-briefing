@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-04-c049d02ab7
-cluster_size: 3
+cluster_id: cluster-2026-12-05-a65192f255
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: young-lawyers-stop-trying-to-look-like-lawyers
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Young Lawyers, Stop Trying To Look Like Lawyers

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-d49c2fc48e
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: nist-joins-white-house-effort-to-drive-a-new-golden-age-of-science
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_id: cluster-2026-12-05-0721d5ea50
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # NIST Joins White House Effort to Drive ‘A New Golden Age of Science’

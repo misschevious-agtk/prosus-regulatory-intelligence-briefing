@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-058d72b0f4
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: after-signing-on-with-upstart-legal-research-service-decisis-maine-bar
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_id: cluster-2026-12-05-fabb286a1c
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # After Signing On with Upstart Legal Research Service Decisis, Maine Bar Switches to Clio Library

@@ -18,11 +18,10 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-03-502b9e7efd
-cluster_size: 18
-cluster_role: sibling
-cluster_canonical_slug: the-brink-s-company-ncr-atleos-corporation-merger-inquiry
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_id: cluster-2026-12-05-0591909540
+cluster_size: 12
+cluster_role: canonical
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # The Brink’s Company / NCR Atleos Corporation merger inquiry

@@ -18,9 +18,9 @@ entities:
   matched_alias: DOJ
 case_numbers: []
 cluster_id: cluster-2026-12-07-3d4c4f8d21
-cluster_size: 14
+cluster_size: 18
 cluster_role: sibling
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 cluster_canonical_slug: morning-docket-12-07-26
 ---
 

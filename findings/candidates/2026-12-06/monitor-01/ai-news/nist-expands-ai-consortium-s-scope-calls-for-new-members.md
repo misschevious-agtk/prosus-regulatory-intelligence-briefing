@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-61f02379e8
-cluster_size: 5
+cluster_id: cluster-2026-12-05-8fab4bdf9b
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: nist-expands-ai-consortium-s-scope-calls-for-new-members
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # NIST Expands AI Consortium’s Scope, Calls for New Members

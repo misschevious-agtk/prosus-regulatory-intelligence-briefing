@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-04-287dd9bbb1
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: when-you-need-outside-counsel-where-do-you-turn
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_id: cluster-2026-12-05-0869d01e2d
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # When You Need Outside Counsel, Where Do You Turn?

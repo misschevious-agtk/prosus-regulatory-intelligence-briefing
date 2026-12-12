@@ -20,11 +20,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-03-00721406a1
-cluster_size: 198
+cluster_id: cluster-2026-12-05-10e7ddece5
+cluster_size: 211
 cluster_role: sibling
-cluster_canonical_slug: trademark-manual-of-examining-procedure-update-now-available
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Trademark Manual of Examining Procedure update now available

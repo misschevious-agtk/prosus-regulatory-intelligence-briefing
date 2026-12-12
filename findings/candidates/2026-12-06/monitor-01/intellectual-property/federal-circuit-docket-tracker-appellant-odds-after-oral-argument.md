@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-18ccded7d9
-cluster_size: 5
+cluster_id: cluster-2026-12-05-64807a385a
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: federal-circuit-docket-tracker-appellant-odds-after-oral-argument
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Federal Circuit Docket Tracker: Appellant Odds After Oral Argument

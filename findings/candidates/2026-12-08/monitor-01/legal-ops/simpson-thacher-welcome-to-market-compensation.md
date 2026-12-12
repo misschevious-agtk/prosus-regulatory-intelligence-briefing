@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-07-fde7fe1cfe
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: simpson-thacher-welcome-to-market-compensation
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Simpson Thacher… Welcome To Market Compensation!

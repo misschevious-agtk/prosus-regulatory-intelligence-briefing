@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-03-5e57d7a75d
-cluster_size: 7
+cluster_id: cluster-2026-12-05-03a194d729
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: openai-and-cisco-introduce-shirudo
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # OpenAI and Cisco introduce Shirudo

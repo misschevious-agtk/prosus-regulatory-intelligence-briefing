@@ -1,0 +1,44 @@
+---
+date_found: 2026-12-12
+monitor: monitor-01
+domain: intellectual-property
+source_url: http://ipkitten.blogspot.com/2026/12/bad-day-to-be-platform-ohio-court.html
+source_publisher: IPKat blog
+source_date: '2026-12-10T19:46:00.000+00:00'
+source_method: rss
+title: Bad day to be a platform? Ohio court clears Google’s Shopping Ads but sends Amazon’s print-on-demand service to the jury
+matched_keywords:
+- Google
+- copyright infringement
+- copyright
+- vicarious infringement
+match_count: 4
+status: candidate
+entities:
+- name: Alphabet / Google
+  type: bigtech
+  jurisdiction: US
+  matched_alias: Google
+case_numbers: []
+cluster_id: cluster-2026-12-10-93df2fba78
+cluster_size: 2
+cluster_role: sibling
+cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
+ranked_at: '2026-12-12T00:12:31+00:00'
+---
+
+# Bad day to be a platform? Ohio court clears Google’s Shopping Ads but sends Amazon’s print-on-demand service to the jury
+
+**Source:** [IPKat blog](http://ipkitten.blogspot.com/2026/12/bad-day-to-be-platform-ohio-court.html)
+**Published:** 2026-12-10T19:46:00.000+00:00
+**Matched keywords (4):** Google, copyright infringement, copyright, vicarious infringement
+
+## Summary excerpt
+
+Platforms come in many shapes and sizes and, it seems, so does their copyright liability. In two decisions of 14 October 2026, Judge Douglas R. Cole of the US District Court for the Southern District of Ohio dismissed the direct and contributory copyright infringement claims against Google over its Shopping Ads (here), while the direct and vicarious infringement claims against Amazon survived (
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

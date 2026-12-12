@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-04-763a7bb549
+cluster_id: cluster-2026-12-05-efe14d01d1
 cluster_size: 42
 cluster_role: sibling
 cluster_canonical_slug: correspondence-cma-response-to-lord-president-of-the-court-of-session-
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Correspondence: CMA response to Lord President of the Court of Session’s Draft Regulatory Statement

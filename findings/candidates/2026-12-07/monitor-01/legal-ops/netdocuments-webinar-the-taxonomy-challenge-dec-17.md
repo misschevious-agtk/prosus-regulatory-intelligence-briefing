@@ -19,7 +19,7 @@ cluster_id: cluster-2026-12-05-74289a1a76
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: netdocuments-webinar-the-taxonomy-challenge-dec-17
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Netdocuments Webinar: The Taxonomy Challenge – Dec 17

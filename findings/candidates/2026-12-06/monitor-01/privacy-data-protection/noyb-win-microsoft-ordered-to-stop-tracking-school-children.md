@@ -23,11 +23,11 @@ match_count: 11
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-6421a365b8
-cluster_size: 8
+cluster_id: cluster-2026-12-05-5d3d6da593
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: noyb-win-microsoft-ordered-to-stop-tracking-school-children
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # noyb win: Microsoft ordered to stop tracking school children

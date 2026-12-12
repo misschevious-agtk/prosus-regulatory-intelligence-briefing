@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-05-f4995675f8
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: thomson-1-1-llm-simpson-does-ai-netdocuments
-ranked_at: '2026-12-10T23:48:27+00:00'
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Thomson 1.1 LLM, Simpson Does AI, Netdocuments +

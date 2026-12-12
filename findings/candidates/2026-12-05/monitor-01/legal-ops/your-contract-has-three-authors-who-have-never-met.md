@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-03-ee148a2f24
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: your-contract-has-three-authors-who-have-never-met
-ranked_at: '2026-12-10T23:48:27+00:00'
+cluster_id: cluster-2026-12-05-f1c617ec49
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-12T00:12:31+00:00'
 ---
 
 # Your Contract Has Three Authors Who Have Never Met

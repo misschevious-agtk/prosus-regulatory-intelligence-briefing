@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-ff79fb2030
+cluster_id: cluster-2026-12-06-7f3cfd8c7d
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: nist-expands-its-library-of-chemical-fingerprints-to-identify-unknown-
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # NIST Expands Its Library of ‘Chemical Fingerprints’ to Identify Unknown Substances

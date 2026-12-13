@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-dd85d612c8
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: rule-36-hits-an-18-year-low-at-the-federal-circuit
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-17f8ea44e3
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Rule 36 Hits an 18-Year Low at the Federal Circuit

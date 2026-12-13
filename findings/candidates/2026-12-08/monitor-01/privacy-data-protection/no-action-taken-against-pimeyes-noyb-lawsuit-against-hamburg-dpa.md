@@ -18,11 +18,11 @@ match_count: 6
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-1b35b07304
+cluster_id: cluster-2026-12-06-7a0bcb2d64
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: no-action-taken-against-pimeyes-noyb-lawsuit-against-hamburg-dpa
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # No action taken against PimEyes: noyb lawsuit against Hamburg DPA

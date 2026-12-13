@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-12ca02a71c
-cluster_size: 5
+cluster_id: cluster-2026-12-06-424b78e9be
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: legora-s-kyle-poe-ai-s-impact-on-the-business-of-law
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Legora’s Kyle Poe: AI’s Impact on the Business of Law

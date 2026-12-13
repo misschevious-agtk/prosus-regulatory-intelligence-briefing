@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-05-cb59e6b575
-cluster_size: 129
+cluster_id: cluster-2026-12-06-1361a9ce5f
+cluster_size: 136
 cluster_role: sibling
 cluster_canonical_slug: new-paper-emerging-trends-in-ai-agent-evaluation
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Netomi unlocks the agentic web for the enterprise

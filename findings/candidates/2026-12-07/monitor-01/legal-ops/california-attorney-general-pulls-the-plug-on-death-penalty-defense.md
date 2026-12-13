@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-e1f5a05800
-cluster_size: 3
+cluster_id: cluster-2026-12-06-b44517edf8
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: california-attorney-general-pulls-the-plug-on-death-penalty-defense
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # California Attorney General Pulls The Plug On Death Penalty Defense

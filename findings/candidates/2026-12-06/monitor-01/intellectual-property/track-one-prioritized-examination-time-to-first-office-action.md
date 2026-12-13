@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-cd1d097859
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: track-one-prioritized-examination-time-to-first-office-action
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-81547e3d39
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Track One Prioritized Examination: Time to First Office Action

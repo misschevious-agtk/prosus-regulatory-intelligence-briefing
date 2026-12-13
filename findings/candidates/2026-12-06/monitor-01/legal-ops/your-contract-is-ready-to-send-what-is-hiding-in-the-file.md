@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-d04c8dd00f
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: your-contract-is-ready-to-send-what-is-hiding-in-the-file
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-90b036eea9
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Your Contract Is Ready To Send. What Is Hiding In The File?

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-bc08c9c0e4
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: cahill-gordon-is-playing-the-field
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-7e8f7bd6ba
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Cahill Gordon Is Playing The Field

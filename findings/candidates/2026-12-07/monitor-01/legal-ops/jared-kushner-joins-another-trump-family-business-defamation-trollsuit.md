@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-809f77a5fe
-cluster_size: 3
+cluster_id: cluster-2026-12-06-56878919bf
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: jared-kushner-joins-another-trump-family-business-defamation-trollsuit
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Jared Kushner Joins Another Trump Family Business: Defamation Trollsuits

@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-61897b2cf0
-cluster_size: 9
-cluster_role: sibling
-cluster_canonical_slug: question-are-nvidia-s-lawyers-the-dumbest-people-on-the-planet
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-f7c734a388
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Question: Are Nvidia’s Lawyers The Dumbest People On The Planet?

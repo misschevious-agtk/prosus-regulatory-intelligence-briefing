@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-0016ac60e4
+cluster_id: cluster-2026-12-06-bb0820e5f3
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: the-central-netherlands-district-court-on-abba-s-take-a-chance-on-me-a
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # The Central Netherlands District Court on ABBA’s  Take a Chance on Me and  Dikke Pens

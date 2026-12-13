@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-983393afa0
-cluster_size: 3
+cluster_id: cluster-2026-12-06-36980ea39f
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: uk-eu-reset-deal-to-bring-unity-for-plant-variety-rights
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # UK-EU reset deal to bring unity for plant variety rights

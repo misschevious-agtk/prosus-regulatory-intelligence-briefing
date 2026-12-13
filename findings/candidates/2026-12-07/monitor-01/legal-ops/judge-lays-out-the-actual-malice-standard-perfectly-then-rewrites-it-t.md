@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-61897b2cf0
-cluster_size: 9
+cluster_id: cluster-2026-12-06-31fa676401
+cluster_size: 2
 cluster_role: sibling
-cluster_canonical_slug: question-are-nvidia-s-lawyers-the-dumbest-people-on-the-planet
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_canonical_slug: judge-lays-out-the-actual-malice-standard-perfectly-then-rewrites-it-t
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Judge Lays Out The Actual Malice Standard Perfectly, Then Rewrites It To Keep Trump’s NYT Suit Alive

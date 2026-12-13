@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-10-eebcae53c5
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # House, Senate Lawmakers Propose Restricting T-7 Training Over Pressing Concerns

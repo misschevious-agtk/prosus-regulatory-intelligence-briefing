@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-4e0d02c5eb
-cluster_size: 3
+cluster_id: cluster-2026-12-06-24290cae71
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: sidley-opens-the-checkbook-as-long-as-you-hit-2-000-hours
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Sidley Opens The Checkbook, As Long As You Hit 2,000+ Hours

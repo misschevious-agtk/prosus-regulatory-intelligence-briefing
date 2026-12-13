@@ -24,9 +24,9 @@ entities:
   matched_alias: WhatsApp
 case_numbers: []
 cluster_id: cluster-2026-12-09-92995eaaab
-cluster_size: 63
+cluster_size: 85
 cluster_role: sibling
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
 ---
 

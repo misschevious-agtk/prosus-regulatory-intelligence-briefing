@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-6a2a565f5d
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: stat-s-of-the-week-in-the-line-of-fire
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-07b1c9e132
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Stat(s) Of The Week: In The Line Of Fire

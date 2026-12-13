@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-d3172bd208
+cluster_id: cluster-2026-12-06-a2eb2febdf
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: on-lawnext-netdocuments-heath-harris-on-why-your-taxonomy-is-your-ai-s
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # On LawNext: NetDocuments’ Heath Harris on Why Your Taxonomy Is Your AI Strategy and Why, in the End, the Data Wins

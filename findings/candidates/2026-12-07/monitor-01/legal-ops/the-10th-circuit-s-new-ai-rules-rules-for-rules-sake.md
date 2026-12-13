@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-e18cd65c45
-cluster_size: 3
+cluster_id: cluster-2026-12-06-381170f523
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-10th-circuit-s-new-ai-rules-rules-for-rules-sake
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?

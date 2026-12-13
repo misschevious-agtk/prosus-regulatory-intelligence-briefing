@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-a1d5aaf85d
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: ritter-sport-prevails-in-dispute-over-square-packaging
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_id: cluster-2026-12-06-525878bdb3
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Ritter Sport prevails in dispute over square packaging

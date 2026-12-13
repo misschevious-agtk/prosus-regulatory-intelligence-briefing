@@ -1,0 +1,37 @@
+---
+date_found: 2026-12-13
+monitor: monitor-01
+domain: intellectual-property
+source_url: https://www.uspto.gov/about-us/events/trademark-basics-boot-camp-module-8-question-and-answer-panel-23
+source_publisher: USPTO news
+source_date: Wed, 12/02/2026 - 17:33
+source_method: rss
+title: 'Trademark Basics Boot Camp, Module 8: Question-and-answer panel'
+matched_keywords:
+- trademark
+match_count: 1
+status: candidate
+entities: []
+case_numbers: []
+cluster_id: cluster-2026-12-06-cae01fec6d
+cluster_size: 207
+cluster_role: sibling
+cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
+ranked_at: '2026-12-13T22:37:31+00:00'
+---
+
+# Trademark Basics Boot Camp, Module 8: Question-and-answer panel
+
+**Source:** [USPTO news](https://www.uspto.gov/about-us/events/trademark-basics-boot-camp-module-8-question-and-answer-panel-23)
+**Published:** Wed, 12/02/2026 - 17:33
+**Matched keywords (1):** trademark
+
+## Summary excerpt
+
+In this module, we'll provide a unique opportunity for you to “meet the trademark experts” and ask all your trademark questions.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

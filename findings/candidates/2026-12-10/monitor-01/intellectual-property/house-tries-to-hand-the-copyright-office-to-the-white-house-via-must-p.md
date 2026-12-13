@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-09-01823471d4
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: house-tries-to-hand-the-copyright-office-to-the-white-house-via-must-p
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # House Tries To Hand The Copyright Office To The White House Via Must-Pass Funding Bill

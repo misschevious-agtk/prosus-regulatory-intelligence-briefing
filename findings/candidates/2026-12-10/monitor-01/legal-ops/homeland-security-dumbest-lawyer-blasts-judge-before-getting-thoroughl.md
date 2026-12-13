@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-07-3d4c4f8d21
-cluster_size: 23
+cluster_size: 31
 cluster_role: sibling
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 cluster_canonical_slug: morning-docket-12-07-26
 ---
 

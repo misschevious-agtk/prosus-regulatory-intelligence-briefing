@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-05-e94310685c
-cluster_size: 85
+cluster_id: cluster-2026-12-06-546feb3e92
+cluster_size: 21
 cluster_role: sibling
-cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_canonical_slug: journ-e-rgpd-poitiers-des-changes-au-c-ur-des-enjeux-num-riques
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # [Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes

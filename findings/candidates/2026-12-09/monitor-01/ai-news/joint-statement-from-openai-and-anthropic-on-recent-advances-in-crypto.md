@@ -23,11 +23,11 @@ entities:
   jurisdiction: US
   matched_alias: Anthropic
 case_numbers: []
-cluster_id: cluster-2026-12-05-13ee8ad712
+cluster_id: cluster-2026-12-06-e1208d6491
 cluster_size: 15
 cluster_role: sibling
-cluster_canonical_slug: joint-statement-on-transition-to-post-quantum-cryptography
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Joint statement from OpenAI and Anthropic on recent advances in cryptography

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-72be296df1
+cluster_id: cluster-2026-12-06-5f1a36cf26
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: why-your-fine-tuning-job-takes-longer-than-the-flops-say
-ranked_at: '2026-12-12T22:58:13+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Why your fine-tuning job takes longer than the FLOPs say

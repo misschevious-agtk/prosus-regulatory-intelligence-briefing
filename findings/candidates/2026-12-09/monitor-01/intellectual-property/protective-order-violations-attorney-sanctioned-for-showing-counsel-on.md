@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-3d1ceecb7a
-cluster_size: 5
+cluster_id: cluster-2026-12-06-3b919cb2bf
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: protective-order-violations-attorney-sanctioned-for-showing-counsel-on
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Protective Order Violations: Attorney Sanctioned for Showing Counsel-Only Discovery to His Client

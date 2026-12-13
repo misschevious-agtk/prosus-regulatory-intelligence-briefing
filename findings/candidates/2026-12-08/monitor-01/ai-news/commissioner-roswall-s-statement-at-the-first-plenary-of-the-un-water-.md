@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-05-ac300c905b
-cluster_size: 152
+cluster_id: cluster-2026-12-06-fb5ba9a1ed
+cluster_size: 145
 cluster_role: sibling
 cluster_canonical_slug: call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Commissioner Roswall's Statement at the First Plenary of the UN Water Conference 2026

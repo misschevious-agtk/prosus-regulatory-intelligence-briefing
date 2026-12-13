@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-05-4e9a2d2ea3
-cluster_size: 24
+cluster_id: cluster-2026-12-06-cbcd410425
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: big-time-bonus-cash-and-a-potential-merger-on-the-rocks-see-also
-ranked_at: '2026-12-12T22:58:13+00:00'
+ranked_at: '2026-12-13T22:37:31+00:00'
 ---
 
 # Cahill Beats Cravath On Special Bonuses, Offers $200K ‘Super Bonuses’ On Top

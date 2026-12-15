@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-4cd4f41fbe
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: this-law-student-won-882k-on-jeopardy-and-his-sweaters-stole-the-show
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # This Law Student Won $882K On ‘Jeopardy!’ — And His Sweaters Stole The Show

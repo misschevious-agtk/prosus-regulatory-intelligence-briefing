@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-06-d9d32c6987
-cluster_size: 81
+cluster_id: cluster-2026-12-08-aea29401b8
+cluster_size: 45
 cluster_role: sibling
 cluster_canonical_slug: proposed-decision-sms-investigation-into-microsoft-s-business-software
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Proposed decision: SMS investigation into Microsoft’s business software ecosystem

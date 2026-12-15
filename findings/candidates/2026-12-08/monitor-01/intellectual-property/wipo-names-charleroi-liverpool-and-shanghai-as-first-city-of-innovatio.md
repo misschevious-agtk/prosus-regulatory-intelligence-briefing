@@ -18,11 +18,10 @@ entities:
   jurisdiction: INT
   matched_alias: WIPO
 case_numbers: []
-cluster_id: cluster-2026-12-06-fb9b01ba0c
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: wipo-names-charleroi-liverpool-and-shanghai-as-first-city-of-innovatio
-ranked_at: '2026-12-13T22:37:31+00:00'
+cluster_id: cluster-2026-12-08-4976b3ef0e
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # WIPO Names Charleroi, Liverpool and Shanghai as First “City of Innovation” Award Winners

@@ -16,9 +16,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-10-a2bfe43c70
-cluster_size: 3
+cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Is the ITC Constitutional After Jarkesy? NJOY’s Challenge to Section 337 Patent Cases

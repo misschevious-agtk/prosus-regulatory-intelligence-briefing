@@ -26,11 +26,10 @@ match_count: 14
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-429bc9ca49
-cluster_size: 21
-cluster_role: sibling
-cluster_canonical_slug: annual-report-2025-out-now
-ranked_at: '2026-12-13T22:37:31+00:00'
+cluster_id: cluster-2026-12-08-8f1551a8e9
+cluster_size: 18
+cluster_role: canonical
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Annual Report 2025 out now!

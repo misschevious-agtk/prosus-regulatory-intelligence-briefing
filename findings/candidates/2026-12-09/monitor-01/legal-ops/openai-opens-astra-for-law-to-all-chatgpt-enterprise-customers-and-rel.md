@@ -28,11 +28,11 @@ entities:
   jurisdiction: US
   matched_alias: Anthropic
 case_numbers: []
-cluster_id: cluster-2026-12-06-e96b13e8b2
-cluster_size: 7
+cluster_id: cluster-2026-12-08-59f107737f
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: openai-opens-astra-for-law-to-all-chatgpt-enterprise-customers-and-rel
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # OpenAI Opens Astra for Law to All ChatGPT Enterprise Customers and Releases New Benchmark Results

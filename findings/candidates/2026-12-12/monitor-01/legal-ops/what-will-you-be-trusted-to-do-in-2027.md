@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-10-b2e4b54c9e
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: what-will-you-be-trusted-to-do-in-2027
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # What Will You Be Trusted To Do In 2027?

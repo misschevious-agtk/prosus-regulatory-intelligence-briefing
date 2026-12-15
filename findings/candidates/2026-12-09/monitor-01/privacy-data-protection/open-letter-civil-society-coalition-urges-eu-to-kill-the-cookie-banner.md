@@ -18,11 +18,11 @@ match_count: 6
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-5b88fae04a
-cluster_size: 7
+cluster_id: cluster-2026-12-08-ca02ab0771
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: open-letter-civil-society-coalition-urges-eu-to-kill-the-cookie-banner
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Open Letter: Civil society coalition urges EU to kill the cookie banner!

@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-15
+monitor: monitor-01
+domain: ai-news
+source_url: https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830
+source_publisher: European Commission press
+source_date: Mon, 14 Dec 2026 17:28:31 GMT
+source_method: rss
+title: 'Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation'
+matched_keywords:
+- European Commission
+match_count: 1
+status: candidate
+entities:
+- name: European Commission
+  type: regulator
+  jurisdiction: EU
+  matched_alias: European Commission
+case_numbers: []
+cluster_id: cluster-2026-12-08-5655f44981
+cluster_size: 121
+cluster_role: sibling
+cluster_canonical_slug: call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen
+ranked_at: '2026-12-15T03:10:52+00:00'
+---
+
+# Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation
+
+**Source:** [European Commission press](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830)
+**Published:** Mon, 14 Dec 2026 17:28:31 GMT
+**Matched keywords (1):** European Commission
+
+## Summary excerpt
+
+European Commission Statement Miami, 14 Dec 2026 Thank you very much, Donald, for hosting us in Miami, in the year America marks 250 years of independence. And thank you for putting growth at the top of the ag...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-967ab77120
-cluster_size: 4
+cluster_id: cluster-2026-12-08-006d0df1a8
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: guest-post-plain-packaging-trade-marks-in-the-age-of-vaping
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # [Guest post] Plain packaging: trade marks in the age of vaping

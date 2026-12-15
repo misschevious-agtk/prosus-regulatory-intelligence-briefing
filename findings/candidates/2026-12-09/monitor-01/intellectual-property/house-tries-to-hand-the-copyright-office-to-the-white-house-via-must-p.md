@@ -17,7 +17,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-01823471d4
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # House Tries To Hand The Copyright Office To The White House Via Must-Pass Funding Bill

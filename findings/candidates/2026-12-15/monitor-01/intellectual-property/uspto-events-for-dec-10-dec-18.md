@@ -1,0 +1,44 @@
+---
+date_found: 2026-12-15
+monitor: monitor-01
+domain: intellectual-property
+source_url: https://www.uspto.gov/subscription-center/2026/uspto-events-dec-10-dec-18
+source_publisher: USPTO news
+source_date: Thu, 12/10/2026 - 09:15
+source_method: rss
+title: USPTO events for Dec. 10 - Dec. 18
+matched_keywords:
+- Patent
+- trademark
+- patent
+- USPTO
+match_count: 4
+status: candidate
+entities:
+- name: United States Patent and Trademark Office
+  type: regulator
+  jurisdiction: US
+  matched_alias: USPTO
+case_numbers: []
+cluster_id: cluster-2026-12-08-2d92c61dc0
+cluster_size: 169
+cluster_role: sibling
+cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
+ranked_at: '2026-12-15T03:10:52+00:00'
+---
+
+# USPTO events for Dec. 10 - Dec. 18
+
+**Source:** [USPTO news](https://www.uspto.gov/subscription-center/2026/uspto-events-dec-10-dec-18)
+**Published:** Thu, 12/10/2026 - 09:15
+**Matched keywords (4):** Patent, trademark, patent, USPTO
+
+## Summary excerpt
+
+View as a Webpage This week December 10 Outreach Getting started with Patent Public Search 2 p.m. ET Librarians from the Patent and Trademark Resource...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

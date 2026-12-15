@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-89345d1147
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: the-definitive-fine-tuning-guide-for-3d-generation-models
-ranked_at: '2026-12-13T22:37:31+00:00'
+cluster_id: cluster-2026-12-08-cb14143516
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # The Definitive Fine-Tuning Guide for 3D Generation Models

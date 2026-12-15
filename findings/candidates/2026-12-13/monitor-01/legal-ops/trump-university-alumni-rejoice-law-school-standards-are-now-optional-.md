@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-07-3d4c4f8d21
-cluster_size: 31
+cluster_id: cluster-2026-12-08-ae5335bbf9
+cluster_size: 34
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-12-07-26
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Trump University Alumni Rejoice! Law School Standards Are Now Optional — See Also

@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-ee885c899f
-cluster_size: 4
+cluster_id: cluster-2026-12-08-f7b8471d72
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: netdocuments-webinar-the-taxonomy-challenge-dec-17
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Netdocuments Webinar: The Taxonomy Challenge – Dec 17

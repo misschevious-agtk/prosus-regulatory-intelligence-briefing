@@ -16,10 +16,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-09-f6d927a8ab
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: check-the-chain-of-title-before-filing-suit
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Check the Chain of Title Before Filing Suit

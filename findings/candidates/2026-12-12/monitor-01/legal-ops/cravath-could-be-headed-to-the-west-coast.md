@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-10-c8a461cecb
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: cravath-could-be-headed-to-the-west-coast
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Cravath Could Be Headed To The West Coast

@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-06-cae01fec6d
-cluster_size: 207
+cluster_id: cluster-2026-12-08-2d92c61dc0
+cluster_size: 169
 cluster_role: sibling
 cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # USPTO events for the weeks of Dec. 7 - Dec. 18

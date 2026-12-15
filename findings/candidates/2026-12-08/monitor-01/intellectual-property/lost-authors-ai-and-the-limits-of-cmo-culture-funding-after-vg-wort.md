@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: CJEU
 case_numbers: []
-cluster_id: cluster-2026-12-06-b67048c618
-cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: lost-authors-ai-and-the-limits-of-cmo-culture-funding-after-vg-wort
-ranked_at: '2026-12-13T22:37:31+00:00'
+cluster_id: cluster-2026-12-08-1efd84dfe9
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Lost authors, AI and the limits of CMO culture funding after VG Wort

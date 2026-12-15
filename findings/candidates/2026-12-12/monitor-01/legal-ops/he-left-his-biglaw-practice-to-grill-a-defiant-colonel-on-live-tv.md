@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-10-1c2c332f03
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: he-left-his-biglaw-practice-to-grill-a-defiant-colonel-on-live-tv
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # He Left His Biglaw Practice To Grill A Defiant Colonel On Live TV

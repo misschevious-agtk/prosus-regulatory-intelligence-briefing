@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-10-3601416f74
 cluster_size: 11
 cluster_role: sibling
 cluster_canonical_slug: a-bitter-pill-to-swallow-high-court-confirms-formulation-patents-ineli
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # A bitter pill to swallow: High Court confirms formulation patents ineligible for PTE in Australia

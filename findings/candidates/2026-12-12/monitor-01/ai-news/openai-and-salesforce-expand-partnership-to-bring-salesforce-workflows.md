@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-06-da60c06999
-cluster_size: 29
+cluster_id: cluster-2026-12-08-db0cf97b5f
+cluster_size: 24
 cluster_role: sibling
-cluster_canonical_slug: how-openai-s-performance-factory-keeps-chatgpt-fast
-ranked_at: '2026-12-13T22:37:31+00:00'
+cluster_canonical_slug: millennium-expands-access-to-openai-models-and-expertise
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots

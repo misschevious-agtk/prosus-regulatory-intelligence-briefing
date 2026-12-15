@@ -1,0 +1,41 @@
+---
+date_found: 2026-12-15
+monitor: monitor-01
+domain: privacy-data-protection
+source_url: https://cnil.fr/fr/mise-en-demeure-dgfip
+source_publisher: CNIL actualités [FR]
+source_date: Thu, 10 Dec 2026 13:00:00 +0100
+source_method: rss
+title: 'Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)'
+matched_keywords:
+- CNIL
+match_count: 1
+status: candidate
+entities:
+- name: Commission Nationale de l'Informatique et des Libertés
+  type: regulator
+  jurisdiction: FR
+  matched_alias: CNIL
+case_numbers: []
+cluster_id: cluster-2026-12-08-3a5a54d32d
+cluster_size: 62
+cluster_role: sibling
+cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
+ranked_at: '2026-12-15T03:10:52+00:00'
+---
+
+# Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)
+
+**Source:** [CNIL actualités [FR]](https://cnil.fr/fr/mise-en-demeure-dgfip)
+**Published:** Thu, 10 Dec 2026 13:00:00 +0100
+**Matched keywords (1):** CNIL
+
+## Summary excerpt
+
+Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

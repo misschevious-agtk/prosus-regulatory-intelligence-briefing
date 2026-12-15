@@ -18,9 +18,9 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-12-5d82e36983
-cluster_size: 6
+cluster_size: 9
 cluster_role: canonical
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Postcode lottery at the pump costing some drivers hundreds a year

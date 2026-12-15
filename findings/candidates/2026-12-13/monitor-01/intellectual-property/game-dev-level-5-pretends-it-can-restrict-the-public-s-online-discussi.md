@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-44ebb1a263
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: game-dev-level-5-pretends-it-can-restrict-the-public-s-online-discussi
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Game Dev Level-5 Pretends It Can Restrict The Public’s Online Discussion Of Its Game

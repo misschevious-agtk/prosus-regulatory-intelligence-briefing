@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-1361a9ce5f
-cluster_size: 136
+cluster_id: cluster-2026-12-08-6d9f381d9d
+cluster_size: 137
 cluster_role: sibling
-cluster_canonical_slug: new-paper-emerging-trends-in-ai-agent-evaluation
-ranked_at: '2026-12-13T22:37:31+00:00'
+cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Legal AI Has Won the Inhouse Battle – Survey

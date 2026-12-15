@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-08-882ee5ee78
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # Growth Planning Season: Where Second Chairs Shape Strategy

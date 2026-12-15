@@ -18,11 +18,11 @@ match_count: 6
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-06-19f65f8404
-cluster_size: 7
+cluster_id: cluster-2026-12-08-2e7e22acea
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: linkedin-locks-your-gdpr-rights-behind-a-paywall
-ranked_at: '2026-12-13T22:37:31+00:00'
+ranked_at: '2026-12-15T03:10:52+00:00'
 ---
 
 # LinkedIn locks your GDPR rights behind a paywall

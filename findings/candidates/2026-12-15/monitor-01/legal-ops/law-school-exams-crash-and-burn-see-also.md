@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-15-77f69125eb
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Law School Exams Crash And Burn — See Also

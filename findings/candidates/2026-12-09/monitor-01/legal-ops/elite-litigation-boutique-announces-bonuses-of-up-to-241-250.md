@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-9907a6233e
-cluster_size: 31
+cluster_id: cluster-2026-12-09-fb8a33f969
+cluster_size: 20
 cluster_role: sibling
-cluster_canonical_slug: biglaw-s-original-salary-trendsetter-is-back-with-raises-and-bonuses
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_canonical_slug: litigation-boutique-beats-biglaw-on-salaries-and-hands-out-bonuses-up-
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Elite Litigation Boutique Announces Bonuses Of Up To $241,250

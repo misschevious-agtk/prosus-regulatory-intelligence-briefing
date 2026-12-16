@@ -17,11 +17,10 @@ match_count: 5
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-fd246bb8a8
+cluster_id: cluster-2026-12-09-d20b188b2d
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: noyb-win-german-dpa-finds-microtargeting-by-major-political-parties-il
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # noyb win: German DPA finds microtargeting by major political parties illegal

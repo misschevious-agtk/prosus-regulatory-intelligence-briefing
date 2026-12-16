@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-12-06d4d03a63
 cluster_size: 8
 cluster_role: canonical
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # NextGenerationEU Green Bonds continue to support sustainable investments across Europe

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-8f5f1381dc
+cluster_id: cluster-2026-12-09-1e8acb63af
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: nist-national-construction-safety-team-advisory-committee-meeting-sche
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # NIST National Construction Safety Team Advisory Committee Meeting Scheduled for Sept. 23 and 24, 2026

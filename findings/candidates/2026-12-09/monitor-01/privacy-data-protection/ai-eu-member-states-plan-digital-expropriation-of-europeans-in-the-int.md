@@ -35,11 +35,10 @@ entities:
   jurisdiction: US
   matched_alias: Anthropic
 case_numbers: []
-cluster_id: cluster-2026-12-08-9f21615ddf
+cluster_id: cluster-2026-12-09-d96cca6dc3
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: ai-eu-member-states-plan-digital-expropriation-of-europeans-in-the-int
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # AI: EU Member States plan “digital expropriation” of Europeans in the interest of AI companies

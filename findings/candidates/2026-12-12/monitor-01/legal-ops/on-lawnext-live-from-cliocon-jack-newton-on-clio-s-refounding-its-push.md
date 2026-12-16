@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-7482ed9eef
+cluster_id: cluster-2026-12-09-e04d19e960
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: on-lawnext-live-from-cliocon-jack-newton-on-clio-s-refounding-its-push
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # On LawNext: Live from ClioCon, Jack Newton on Clio’s ‘Refounding,’ Its Push into the Courts, and Why Data Is the Only Durable Moat

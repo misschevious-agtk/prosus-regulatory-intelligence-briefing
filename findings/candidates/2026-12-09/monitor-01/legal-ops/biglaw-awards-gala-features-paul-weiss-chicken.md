@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-fbf09048fe
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: biglaw-awards-gala-features-paul-weiss-chicken
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_id: cluster-2026-12-09-cace0ba9fe
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Biglaw Awards Gala Features Paul Weiss Chicken

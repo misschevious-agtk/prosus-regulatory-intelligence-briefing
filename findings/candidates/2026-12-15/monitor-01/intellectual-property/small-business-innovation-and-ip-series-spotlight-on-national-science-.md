@@ -20,10 +20,10 @@ entities:
   matched_alias: USPTO
 case_numbers: []
 cluster_id: cluster-2026-12-10-9c4fae91e8
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: small-business-innovation-and-ip-series-spotlight-on-national-science-
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Small business innovation and IP series: Spotlight on National Science Foundation (NSF) funding for innovators

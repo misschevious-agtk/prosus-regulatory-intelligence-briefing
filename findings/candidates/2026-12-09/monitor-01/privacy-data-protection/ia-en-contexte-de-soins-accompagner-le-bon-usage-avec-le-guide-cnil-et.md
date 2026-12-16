@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-08-7614985925
+cluster_id: cluster-2026-12-09-aecce5f23b
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: ia-en-contexte-de-soins-accompagner-le-bon-usage-avec-le-guide-cnil-et
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS

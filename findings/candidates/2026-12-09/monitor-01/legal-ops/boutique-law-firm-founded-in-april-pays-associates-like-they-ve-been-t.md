@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-9907a6233e
-cluster_size: 31
-cluster_role: sibling
-cluster_canonical_slug: biglaw-s-original-salary-trendsetter-is-back-with-raises-and-bonuses
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_id: cluster-2026-12-09-0ec7b87833
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Boutique Law Firm Founded In April Pays Associates Like They’ve Been There All Year

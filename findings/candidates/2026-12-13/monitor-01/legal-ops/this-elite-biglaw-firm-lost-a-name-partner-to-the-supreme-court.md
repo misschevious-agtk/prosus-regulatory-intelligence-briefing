@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-12-de0dec0844
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: this-elite-biglaw-firm-lost-a-name-partner-to-the-supreme-court
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # This Elite Biglaw Firm Lost A Name Partner To The Supreme Court

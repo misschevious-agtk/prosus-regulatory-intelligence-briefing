@@ -20,11 +20,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-10-93df2fba78
-cluster_size: 4
+cluster_id: cluster-2026-12-16-9e13836f9b
+cluster_size: 6
 cluster_role: sibling
-cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Bad day to be a platform? Ohio court clears Google’s Shopping Ads but sends Amazon’s print-on-demand service to the jury

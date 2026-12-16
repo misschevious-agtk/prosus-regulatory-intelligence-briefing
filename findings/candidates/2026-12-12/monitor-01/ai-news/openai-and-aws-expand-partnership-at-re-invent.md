@@ -22,11 +22,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-08-db0cf97b5f
-cluster_size: 24
+cluster_id: cluster-2026-12-09-ed3e5e7782
+cluster_size: 22
 cluster_role: sibling
 cluster_canonical_slug: millennium-expands-access-to-openai-models-and-expertise
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # OpenAI and AWS expand partnership at re:Invent

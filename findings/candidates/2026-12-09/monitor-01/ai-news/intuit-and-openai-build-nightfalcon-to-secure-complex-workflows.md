@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-08-3b68e3d8e6
+cluster_id: cluster-2026-12-09-a11184dab6
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: intuit-and-openai-build-nightfalcon-to-secure-complex-workflows
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Intuit and OpenAI build NightFalcon to secure complex workflows

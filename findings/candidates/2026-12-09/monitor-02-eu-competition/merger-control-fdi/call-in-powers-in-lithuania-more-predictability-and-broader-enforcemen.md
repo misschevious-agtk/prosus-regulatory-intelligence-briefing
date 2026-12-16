@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-5655f44981
-cluster_size: 121
-cluster_role: sibling
-cluster_canonical_slug: call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_id: cluster-2026-12-09-ce7b765e2b
+cluster_size: 110
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Call-In Powers in Lithuania: More Predictability and Broader Enforcement?

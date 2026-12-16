@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-57137532c7
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: hugging-face-and-openrouter-join-forces-to-make-open-weight-models-eas
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_id: cluster-2026-12-09-8d0f567271
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Hugging Face and OpenRouter join forces to make open-weight models easy to run

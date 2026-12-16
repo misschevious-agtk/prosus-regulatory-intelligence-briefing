@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-12-275c980e54
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: stat-s-of-the-week-the-blue-wave-hits-texas
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Stat(s) Of The Week: The Blue Wave Hits Texas

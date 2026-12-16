@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-08-6d9f381d9d
-cluster_size: 137
+cluster_id: cluster-2026-12-09-6b932ade65
+cluster_size: 6
 cluster_role: sibling
-cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_canonical_slug: perplexity-builds-and-secures-ai-search-with-codex-and-daybreak
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Perplexity builds and secures AI search with Codex and Daybreak

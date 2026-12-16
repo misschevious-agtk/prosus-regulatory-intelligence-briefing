@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-d0e696e1d0
-cluster_size: 3
+cluster_id: cluster-2026-12-09-23ea490e3a
+cluster_size: 179
 cluster_role: sibling
-cluster_canonical_slug: saturday-sundries
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Saturday Sundries

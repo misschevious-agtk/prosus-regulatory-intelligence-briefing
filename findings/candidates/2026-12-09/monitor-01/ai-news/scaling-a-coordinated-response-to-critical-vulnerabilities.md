@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-08-85b3f3c016
+cluster_id: cluster-2026-12-09-0e1934708f
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: combatting-adversarial-distillation
-ranked_at: '2026-12-15T03:10:52+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # Scaling a coordinated response to critical vulnerabilities

@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-8d9036dedd
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: ip-virtual-interview-program-for-patent-bar-eligible-1l-law-students
-ranked_at: '2026-12-15T03:10:52+00:00'
+ranked_at: '2026-12-16T02:48:05+00:00'
 ---
 
 # IP Virtual Interview Program for Patent-Bar-Eligible 1L Law Students

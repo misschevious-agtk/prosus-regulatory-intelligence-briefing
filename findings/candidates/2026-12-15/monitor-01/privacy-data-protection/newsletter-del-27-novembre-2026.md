@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-09-86f602e9cb
 cluster_size: 63
 cluster_role: sibling
 cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # NEWSLETTER del 27 novembre 2026

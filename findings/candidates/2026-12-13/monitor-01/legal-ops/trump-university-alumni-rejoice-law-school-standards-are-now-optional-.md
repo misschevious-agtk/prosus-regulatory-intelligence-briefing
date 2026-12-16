@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-09-1029e1cb33
 cluster_size: 32
 cluster_role: sibling
 cluster_canonical_slug: morning-docket-12-09-26
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Trump University Alumni Rejoice! Law School Standards Are Now Optional — See Also

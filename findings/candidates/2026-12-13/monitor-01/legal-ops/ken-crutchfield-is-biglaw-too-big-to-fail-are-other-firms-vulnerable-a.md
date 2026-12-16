@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-407c558619
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: ken-crutchfield-is-biglaw-too-big-to-fail-are-other-firms-vulnerable-a
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Ken Crutchfield: Is BigLaw Too Big To Fail? Are Other Firms Vulnerable After the Weil Wind-Down?

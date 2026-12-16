@@ -29,7 +29,7 @@ cluster_id: cluster-2026-12-09-2add57f27e
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: gdpr-omnibus-eu-simplification-far-removed-from-real-business-needs
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # GDPR Omnibus: EU “simplification” far removed from real business needs

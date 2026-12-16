@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-06d4d03a63
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: nextgenerationeu-green-bonds-continue-to-support-sustainable-investmen
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Questions and answers on the NGEU Green Bond Allocation and Impact Report

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-12-01909b6ca1
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: last-call-send-in-submissions-for-above-the-law-s-18th-annual-holiday-
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Last Call: Send In Submissions For Above The Law’s 18th Annual Holiday Card Contest

@@ -18,7 +18,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-21d38025e3
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Supply Contracts, Arbitration Clauses and Patent Suits: Taylor Made v. Costco

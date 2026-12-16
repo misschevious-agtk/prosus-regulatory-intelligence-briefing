@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-fb8a33f969
 cluster_size: 20
 cluster_role: sibling
 cluster_canonical_slug: litigation-boutique-beats-biglaw-on-salaries-and-hands-out-bonuses-up-
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # This Litigation Powerhouse Is Keeping It ‘Kool’ With $180K Bonuses For Big Billers

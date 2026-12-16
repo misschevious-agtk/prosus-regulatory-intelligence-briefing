@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-a69011dfb8
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Tax Research Platform Blue J Raises $176M to Expand Its Agentic AI and Reach New Markets

@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-09-fb64811583
 cluster_size: 27
 cluster_role: sibling
 cluster_canonical_slug: proposed-decision-sms-investigation-into-microsoft-s-business-software
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Microsoft’s business software ecosystem

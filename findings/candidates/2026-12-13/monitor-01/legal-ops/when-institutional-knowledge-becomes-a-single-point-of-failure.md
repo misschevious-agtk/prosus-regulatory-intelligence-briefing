@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-10-850d2bd542
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: when-institutional-knowledge-becomes-a-single-point-of-failure
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # When Institutional Knowledge Becomes a Single Point of Failure

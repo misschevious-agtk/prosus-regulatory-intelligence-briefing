@@ -23,7 +23,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-13379e73b8
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # World Intellectual Property Day 2026: New WIPO Data Show IP Use Booming in Sports Industry

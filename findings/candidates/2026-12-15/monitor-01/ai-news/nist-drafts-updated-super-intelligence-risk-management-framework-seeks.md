@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-5e8f73ef2f
 cluster_size: 12
 cluster_role: sibling
 cluster_canonical_slug: nist-finalizes-update-to-privacy-framework-releases-version-1-1
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment

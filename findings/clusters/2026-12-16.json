@@ -1,5 +1,5 @@
 {
-  "ranked_at": "2026-12-16T02:48:05+00:00",
+  "ranked_at": "2026-12-16T17:47:12+00:00",
   "window_days": 7,
   "threshold": 0.72,
   "cluster_window_hours": 48,
@@ -7343,7 +7343,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-09-4458205e12",
-      "size": 136,
+      "size": 160,
       "canonical": {
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
         "path": "findings/candidates/2026-12-09/monitor-01/ai-news/joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto.md",
@@ -7431,11 +7431,39 @@
           "source_publisher": "OpenAI blog"
         },
         {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "New paper: Emerging trends in AI agent evaluation",
           "path": "findings/candidates/2026-12-09/monitor-01/ai-news/new-paper-emerging-trends-in-ai-agent-evaluation.md",
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "AI Snake Oil"
+        },
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
         },
         {
           "title": "Jason Boehmig on Building AGI for Law at OpenAI",
@@ -7487,6 +7515,13 @@
           "source_publisher": "OpenAI blog"
         },
         {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "New paper: Emerging trends in AI agent evaluation",
           "path": "findings/candidates/2026-12-10/monitor-01/ai-news/new-paper-emerging-trends-in-ai-agent-evaluation.md",
           "monitor": "monitor-01",
@@ -7494,8 +7529,36 @@
           "source_publisher": "AI Snake Oil"
         },
         {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "path": "findings/candidates/2026-12-12/monitor-01/ai-news/how-mazda-and-openai-are-rethinking-automotive-design-with-astra.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "OpenAI blog"
@@ -7508,8 +7571,36 @@
           "source_publisher": "AI Snake Oil"
         },
         {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "path": "findings/candidates/2026-12-13/monitor-01/ai-news/how-mazda-and-openai-are-rethinking-automotive-design-with-astra.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "OpenAI blog"
@@ -7522,8 +7613,36 @@
           "source_publisher": "AI Snake Oil"
         },
         {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "path": "findings/candidates/2026-12-15/monitor-01/ai-news/how-mazda-and-openai-are-rethinking-automotive-design-with-astra.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "OpenAI blog"
@@ -7536,8 +7655,29 @@
           "source_publisher": "AI Snake Oil"
         },
         {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "path": "findings/candidates/2026-12-16/monitor-01/ai-news/how-mazda-and-openai-are-rethinking-automotive-design-with-astra.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "OpenAI blog"
@@ -7548,6 +7688,13 @@
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "AI Snake Oil"
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
         },
         {
           "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
@@ -7597,6 +7744,13 @@
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "AI Snake Oil"
+        },
+        {
+          "title": "Clay helps sales teams win with Codex and ChatGPT",
+          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/clay-helps-sales-teams-win-with-codex-and-chatgpt.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
         },
         {
           "title": "Connected intelligence for in-house legal",
@@ -8229,6 +8383,13 @@
           "source_publisher": "Hugging Face blog"
         },
         {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/how-deutsche-telekom-turns-conversation-into-connection.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "OpenAI blog"
+        },
+        {
           "title": "Is insurance the answer?",
           "path": "findings/candidates/2026-12-16/monitor-01/ai-news/is-insurance-the-answer.md",
           "monitor": "monitor-01",
@@ -8297,6 +8458,13 @@
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "Hugging Face blog"
+        },
+        {
+          "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+          "path": "findings/candidates/2026-12-16/monitor-01/privacy-data-protection/fantomapp-f-te-son-premier-anniversaire-un-an-pour-accompagner-les-jeu.md",
+          "monitor": "monitor-01",
+          "domain": "privacy-data-protection",
+          "source_publisher": "CNIL actualités [FR]"
         }
       ],
       "entities": [
@@ -9776,7 +9944,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-09-ce7b765e2b",
-      "size": 110,
+      "size": 134,
       "canonical": {
         "title": "Call-In Powers in Lithuania: More Predictability and Broader Enforcement?",
         "path": "findings/candidates/2026-12-09/monitor-02-eu-competition/merger-control-fdi/call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen.md",
@@ -10144,6 +10312,20 @@
           "source_publisher": "European Commission press"
         },
         {
+          "title": "Commission will add two ship recycling facilities in India to the European List",
+          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission will add two ship recycling facilities in India to the European List",
+          "path": "findings/candidates/2026-12-12/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
           "title": "Daily News 10 / 12 / 2026",
           "path": "findings/candidates/2026-12-12/monitor-01/ai-news/daily-news-10-12-2026.md",
           "monitor": "monitor-01",
@@ -10256,6 +10438,20 @@
           "source_publisher": "European Commission press"
         },
         {
+          "title": "Commission will add two ship recycling facilities in India to the European List",
+          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission will add two ship recycling facilities in India to the European List",
+          "path": "findings/candidates/2026-12-13/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
           "title": "Daily News 10 / 12 / 2026",
           "path": "findings/candidates/2026-12-13/monitor-01/ai-news/daily-news-10-12-2026.md",
           "monitor": "monitor-01",
@@ -10349,6 +10545,20 @@
         {
           "title": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
           "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-welcomes-new-sanctions-regime-to-fight-migrant-smuggling-hu.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission will add two ship recycling facilities in India to the European List",
+          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission will add two ship recycling facilities in India to the European List",
+          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
           "monitor": "monitor-02-eu-competition",
           "domain": "digital-markets-sector-state-aid",
           "source_publisher": "European Commission press"
@@ -10466,6 +10676,48 @@
           "source_publisher": "European Commission press"
         },
         {
+          "title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/commission-adopts-first-list-of-non-oecd-countries-that-can-receive-ce.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-adopts-first-list-of-non-oecd-countries-that-can-receive-ce.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/commission-decides-to-refer-portugal-to-the-court-of-justice-of-the-eu.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-decides-to-refer-portugal-to-the-court-of-justice-of-the-eu.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/commission-decides-to-refer-spain-to-the-court-of-justice-of-the-europ.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-decides-to-refer-spain-to-the-court-of-justice-of-the-europ.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
           "title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
           "path": "findings/candidates/2026-12-16/monitor-01/ai-news/commission-proposes-quality-jobs-act-to-strengthen-workers-rights-and-.md",
           "monitor": "monitor-01",
@@ -10494,6 +10746,48 @@
           "source_publisher": "European Commission press"
         },
         {
+          "title": "Daily News 16 / 12 / 2026",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/daily-news-16-12-2026.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Daily News 16 / 12 / 2026",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/daily-news-16-12-2026.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/european-commission-transfers-in-the-interest-of-the-service-paula-abr.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/european-commission-transfers-in-the-interest-of-the-service-paula-abr.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/european-commission-welcomes-switzerland-s-vote-to-rejoin-erasmus-prog.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/european-commission-welcomes-switzerland-s-vote-to-rejoin-erasmus-prog.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
           "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
           "path": "findings/candidates/2026-12-16/monitor-01/ai-news/opening-statement-by-commissioner-kubilius-at-the-esa-intermediate-min.md",
           "monitor": "monitor-01",
@@ -10508,6 +10802,20 @@
           "source_publisher": "European Commission press"
         },
         {
+          "title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/president-von-der-leyen-participates-in-the-g20-summit-in-miami-streng.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/president-von-der-leyen-participates-in-the-g20-summit-in-miami-streng.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
           "title": "Questions and answers on the Circular Economy Act",
           "path": "findings/candidates/2026-12-16/monitor-01/ai-news/questions-and-answers-on-the-circular-economy-act.md",
           "monitor": "monitor-01",
@@ -10517,6 +10825,20 @@
         {
           "title": "Questions and answers on the Circular Economy Act",
           "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/questions-and-answers-on-the-circular-economy-act.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Remarks by Commissioner Serafin during the European Parliament debate 'Preparation of the upcoming European Council meetings' in Strasbourg",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/remarks-by-commissioner-serafin-during-the-european-parliament-debate-.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Remarks by Commissioner Serafin during the European Parliament debate 'Preparation of the upcoming European Council meetings' in Strasbourg",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/remarks-by-commissioner-serafin-during-the-european-parliament-debate-.md",
           "monitor": "monitor-02-eu-competition",
           "domain": "digital-markets-sector-state-aid",
           "source_publisher": "European Commission press"
@@ -10548,179 +10870,23 @@
           "monitor": "monitor-02-eu-competition",
           "domain": "digital-markets-sector-state-aid",
           "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/statement-by-president-von-der-leyen-with-president-costa-and-indian-p.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        },
+        {
+          "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/statement-by-president-von-der-leyen-with-president-costa-and-indian-p.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "European Commission press"
         }
       ],
       "entities": [],
-      "case_numbers": []
-    },
-    {
-      "cluster_id": "cluster-2026-12-09-ed3e5e7782",
-      "size": 22,
-      "canonical": {
-        "title": "Millennium expands access to OpenAI models and expertise",
-        "path": "findings/candidates/2026-12-09/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
-        "monitor": "monitor-01",
-        "domain": "ai-news",
-        "match_count": 2,
-        "source_publisher": "OpenAI blog"
-      },
-      "siblings": [
-        {
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "path": "findings/candidates/2026-12-10/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "path": "findings/candidates/2026-12-12/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/openai-and-aws-expand-partnership-at-re-invent.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/openai-and-salesforce-expand-partnership-to-bring-salesforce-workflows.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/millennium-expands-access-to-openai-models-and-expertise.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        },
-        {
-          "title": "Clay helps sales teams win with Codex and ChatGPT",
-          "path": "findings/candidates/2026-12-09/monitor-01/ai-news/clay-helps-sales-teams-win-with-codex-and-chatgpt.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "OpenAI blog"
-        }
-      ],
-      "entities": [
-        {
-          "name": "OpenAI",
-          "type": "company",
-          "jurisdiction": "US",
-          "matched_alias": "OpenAI"
-        }
-      ],
       "case_numbers": []
     },
     {
@@ -10856,7 +11022,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-09-8d0f567271",
-      "size": 7,
+      "size": 8,
       "canonical": {
         "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
         "path": "findings/candidates/2026-12-09/monitor-01/ai-news/hugging-face-and-openrouter-join-forces-to-make-open-weight-models-eas.md",
@@ -10897,6 +11063,13 @@
         {
           "title": "State of Open Source on Hugging Face: Fall 2026",
           "path": "findings/candidates/2026-12-15/monitor-01/ai-news/state-of-open-source-on-hugging-face-fall-2026.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "Hugging Face blog"
+        },
+        {
+          "title": "Hugging Face Memo Series",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/hugging-face-memo-series.md",
           "monitor": "monitor-01",
           "domain": "ai-news",
           "source_publisher": "Hugging Face blog"
@@ -11228,7 +11401,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-09-23ea490e3a",
-      "size": 179,
+      "size": 183,
       "canonical": {
         "title": "Reminder: Patent Public Search to require registration for access",
         "path": "findings/candidates/2026-12-09/monitor-01/intellectual-property/reminder-patent-public-search-to-require-registration-for-access.md",
@@ -11596,6 +11769,13 @@
           "source_publisher": "IPKat blog"
         },
         {
+          "title": "Patent Center Experiencing Intermittent Service Interruptions",
+          "path": "findings/candidates/2026-12-16/monitor-01/intellectual-property/patent-center-experiencing-intermittent-service-interruptions.md",
+          "monitor": "monitor-01",
+          "domain": "intellectual-property",
+          "source_publisher": "USPTO news"
+        },
+        {
           "title": "Patent Litigation Europe 2027: 7 weeks to go, with new speakers announced and IPKat readers’ discount",
           "path": "findings/candidates/2026-12-16/monitor-01/intellectual-property/patent-litigation-europe-2027-7-weeks-to-go-with-new-speakers-announce.md",
           "monitor": "monitor-01",
@@ -11610,11 +11790,25 @@
           "source_publisher": "USPTO news"
         },
         {
+          "title": "Patent Trial and Appeal Case Tracking System (PTACTS) Maintenance",
+          "path": "findings/candidates/2026-12-16/monitor-01/intellectual-property/patent-trial-and-appeal-case-tracking-system-ptacts-maintenance.md",
+          "monitor": "monitor-01",
+          "domain": "intellectual-property",
+          "source_publisher": "USPTO news"
+        },
+        {
           "title": "USPTO events for Dec. 14 - Dec. 25",
           "path": "findings/candidates/2026-12-16/monitor-01/intellectual-property/uspto-events-for-dec-14-dec-25.md",
           "monitor": "monitor-01",
           "domain": "intellectual-property",
           "source_publisher": "USPTO news"
+        },
+        {
+          "title": "Morning Docket: 12.16.26",
+          "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/morning-docket-12-16-26.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Above the Law"
         },
         {
           "title": "[Guest post] Can AI-generated works be subject to copyright in Italy?",
@@ -11797,6 +11991,13 @@
           "monitor": "monitor-01",
           "domain": "intellectual-property",
           "source_publisher": "USPTO news"
+        },
+        {
+          "title": "Section 271(e)(2) and Off-Label Evidence: Supreme Court Wants Teva’s Response in Corcept",
+          "path": "findings/candidates/2026-12-16/monitor-01/intellectual-property/section-271-e-2-and-off-label-evidence-supreme-court-wants-teva-s-resp.md",
+          "monitor": "monitor-01",
+          "domain": "intellectual-property",
+          "source_publisher": "Patently-O"
         },
         {
           "title": "A FOI request, a disclaimer and a copyright claim walk into the High Court",
@@ -13472,7 +13673,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-16-9e13836f9b",
-      "size": 6,
+      "size": 7,
       "canonical": {
         "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
         "path": "findings/candidates/2026-12-16/monitor-01/privacy-data-protection/noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz.md",
@@ -13516,6 +13717,13 @@
           "monitor": "monitor-01",
           "domain": "intellectual-property",
           "source_publisher": "IPKat blog"
+        },
+        {
+          "title": "One platform, eight million stories: the similarity analysis in the Dutch collective action of SOMI against X",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/one-platform-eight-million-stories-the-similarity-analysis-in-the-dutc.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "Kluwer Competition Law Blog"
         }
       ],
       "entities": [],
@@ -14389,64 +14597,6 @@
       "case_numbers": []
     },
     {
-      "cluster_id": "cluster-2026-12-12-0bafbf0908",
-      "size": 6,
-      "canonical": {
-        "title": "Commission will add two ship recycling facilities in India to the European List",
-        "path": "findings/candidates/2026-12-12/monitor-01/ai-news/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
-        "monitor": "monitor-01",
-        "domain": "ai-news",
-        "match_count": 1,
-        "source_publisher": "European Commission press"
-      },
-      "siblings": [
-        {
-          "title": "Commission will add two ship recycling facilities in India to the European List",
-          "path": "findings/candidates/2026-12-12/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "digital-markets-sector-state-aid",
-          "source_publisher": "European Commission press"
-        },
-        {
-          "title": "Commission will add two ship recycling facilities in India to the European List",
-          "path": "findings/candidates/2026-12-13/monitor-01/ai-news/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "European Commission press"
-        },
-        {
-          "title": "Commission will add two ship recycling facilities in India to the European List",
-          "path": "findings/candidates/2026-12-13/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "digital-markets-sector-state-aid",
-          "source_publisher": "European Commission press"
-        },
-        {
-          "title": "Commission will add two ship recycling facilities in India to the European List",
-          "path": "findings/candidates/2026-12-15/monitor-01/ai-news/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
-          "monitor": "monitor-01",
-          "domain": "ai-news",
-          "source_publisher": "European Commission press"
-        },
-        {
-          "title": "Commission will add two ship recycling facilities in India to the European List",
-          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-will-add-two-ship-recycling-facilities-in-india-to-the-euro.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "digital-markets-sector-state-aid",
-          "source_publisher": "European Commission press"
-        }
-      ],
-      "entities": [
-        {
-          "name": "European Commission",
-          "type": "regulator",
-          "jurisdiction": "EU",
-          "matched_alias": "European Commission"
-        }
-      ],
-      "case_numbers": []
-    },
-    {
       "cluster_id": "cluster-2026-12-12-f7022bbec5",
       "size": 4,
       "canonical": {
@@ -14596,20 +14746,69 @@
       "case_numbers": []
     },
     {
-      "cluster_id": "cluster-2026-12-15-0c8d931eeb",
-      "size": 12,
+      "cluster_id": "cluster-2026-12-15-66305c8890",
+      "size": 27,
       "canonical": {
-        "title": "nexfibre / Substantial merger inquiry",
-        "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/antitrust-cartels/nexfibre-substantial-merger-inquiry.md",
+        "title": "AkzoNobel / Axalta merger inquiry",
+        "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/abuse-of-dominance/akzonobel-axalta-merger-inquiry.md",
         "monitor": "monitor-02-eu-competition",
-        "domain": "antitrust-cartels",
+        "domain": "abuse-of-dominance",
         "match_count": 2,
         "source_publisher": "CMA news"
       },
       "siblings": [
         {
+          "title": "AkzoNobel / Axalta merger inquiry",
+          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/antitrust-cartels/akzonobel-axalta-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "AkzoNobel / Axalta merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/abuse-of-dominance/akzonobel-axalta-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "abuse-of-dominance",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "AkzoNobel / Axalta merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/akzonobel-axalta-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "nexfibre / Substantial merger inquiry",
+          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/antitrust-cartels/nexfibre-substantial-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "CMA news"
+        },
+        {
           "title": "nexfibre / Substantial merger inquiry",
           "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/nexfibre-substantial-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "McCormick / Unilever merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/mccormick-unilever-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "BT / TalkTalk merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/bt-talktalk-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "antitrust-cartels",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "Intersurgical / Teleflex (acute care and interventional urology businesses) merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/intersurgical-teleflex-acute-care-and-interventional-urology-businesse.md",
           "monitor": "monitor-02-eu-competition",
           "domain": "antitrust-cartels",
           "source_publisher": "CMA news"
@@ -14657,6 +14856,20 @@
           "source_publisher": "CMA news"
         },
         {
+          "title": "AkzoNobel / Axalta merger inquiry",
+          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/digital-markets-sector-state-aid/akzonobel-axalta-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "AkzoNobel / Axalta merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/akzonobel-axalta-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "CMA news"
+        },
+        {
           "title": "nexfibre / Substantial merger inquiry",
           "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/abuse-of-dominance/nexfibre-substantial-merger-inquiry.md",
           "monitor": "monitor-02-eu-competition",
@@ -14683,71 +14896,6 @@
           "monitor": "monitor-02-eu-competition",
           "domain": "digital-markets-sector-state-aid",
           "source_publisher": "CMA news"
-        }
-      ],
-      "entities": [
-        {
-          "name": "Competition and Markets Authority",
-          "type": "regulator",
-          "jurisdiction": "UK",
-          "matched_alias": "CMA"
-        }
-      ],
-      "case_numbers": []
-    },
-    {
-      "cluster_id": "cluster-2026-12-15-66305c8890",
-      "size": 9,
-      "canonical": {
-        "title": "AkzoNobel / Axalta merger inquiry",
-        "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/abuse-of-dominance/akzonobel-axalta-merger-inquiry.md",
-        "monitor": "monitor-02-eu-competition",
-        "domain": "abuse-of-dominance",
-        "match_count": 2,
-        "source_publisher": "CMA news"
-      },
-      "siblings": [
-        {
-          "title": "AkzoNobel / Axalta merger inquiry",
-          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/antitrust-cartels/akzonobel-axalta-merger-inquiry.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "antitrust-cartels",
-          "source_publisher": "CMA news"
-        },
-        {
-          "title": "AkzoNobel / Axalta merger inquiry",
-          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/abuse-of-dominance/akzonobel-axalta-merger-inquiry.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "abuse-of-dominance",
-          "source_publisher": "CMA news"
-        },
-        {
-          "title": "AkzoNobel / Axalta merger inquiry",
-          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/akzonobel-axalta-merger-inquiry.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "antitrust-cartels",
-          "source_publisher": "CMA news"
-        },
-        {
-          "title": "McCormick / Unilever merger inquiry",
-          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/antitrust-cartels/mccormick-unilever-merger-inquiry.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "antitrust-cartels",
-          "source_publisher": "CMA news"
-        },
-        {
-          "title": "AkzoNobel / Axalta merger inquiry",
-          "path": "findings/candidates/2026-12-15/monitor-02-eu-competition/digital-markets-sector-state-aid/akzonobel-axalta-merger-inquiry.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "digital-markets-sector-state-aid",
-          "source_publisher": "CMA news"
-        },
-        {
-          "title": "AkzoNobel / Axalta merger inquiry",
-          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/akzonobel-axalta-merger-inquiry.md",
-          "monitor": "monitor-02-eu-competition",
-          "domain": "digital-markets-sector-state-aid",
-          "source_publisher": "CMA news"
         },
         {
           "title": "McCormick / Unilever merger inquiry",
@@ -14759,6 +14907,34 @@
         {
           "title": "McCormick / Unilever merger inquiry",
           "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/mccormick-unilever-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "BT / TalkTalk merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/abuse-of-dominance/bt-talktalk-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "abuse-of-dominance",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "BT / TalkTalk merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/bt-talktalk-merger-inquiry.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "digital-markets-sector-state-aid",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "Intersurgical / Teleflex (acute care and interventional urology businesses) merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/abuse-of-dominance/intersurgical-teleflex-acute-care-and-interventional-urology-businesse.md",
+          "monitor": "monitor-02-eu-competition",
+          "domain": "abuse-of-dominance",
+          "source_publisher": "CMA news"
+        },
+        {
+          "title": "Intersurgical / Teleflex (acute care and interventional urology businesses) merger inquiry",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/intersurgical-teleflex-acute-care-and-interventional-urology-businesse.md",
           "monitor": "monitor-02-eu-competition",
           "domain": "digital-markets-sector-state-aid",
           "source_publisher": "CMA news"
@@ -14791,7 +14967,7 @@
     },
     {
       "cluster_id": "cluster-2026-12-15-963f491cf4",
-      "size": 11,
+      "size": 12,
       "canonical": {
         "title": "Biglaw Firm Sweetens The Deal For Senior Associates With $465K Salaries",
         "path": "findings/candidates/2026-12-15/monitor-01/legal-ops/biglaw-firm-sweetens-the-deal-for-senior-associates-with-465k-salaries.md",
@@ -14870,6 +15046,13 @@
           "monitor": "monitor-01",
           "domain": "intellectual-property",
           "source_publisher": "TechDirt copyright"
+        },
+        {
+          "title": "Artificial Lawyer Predictions 2027 – Part Two",
+          "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/artificial-lawyer-predictions-2027-part-two.md",
+          "monitor": "monitor-01",
+          "domain": "legal-ops",
+          "source_publisher": "Artificial Lawyer"
         }
       ],
       "entities": [],
@@ -15947,11 +16130,41 @@
       "case_numbers": []
     },
     {
-      "cluster_id": "cluster-2026-12-16-3b868df4a3",
+      "cluster_id": "cluster-2026-12-16-c79ecc4a41",
       "size": 2,
       "canonical": {
-        "title": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
-        "path": "findings/candidates/2026-12-16/monitor-01/ai-news/european-commission-transfers-in-the-interest-of-the-service-paula-abr.md",
+        "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+        "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/commission-publishes-guidelines-on-trusted-flaggers-under-digital-serv.md",
+        "monitor": "monitor-02-eu-competition",
+        "domain": "digital-markets-sector-state-aid",
+        "match_count": 4,
+        "source_publisher": "European Commission press"
+      },
+      "siblings": [
+        {
+          "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+          "path": "findings/candidates/2026-12-16/monitor-01/ai-news/commission-publishes-guidelines-on-trusted-flaggers-under-digital-serv.md",
+          "monitor": "monitor-01",
+          "domain": "ai-news",
+          "source_publisher": "European Commission press"
+        }
+      ],
+      "entities": [
+        {
+          "name": "European Commission",
+          "type": "regulator",
+          "jurisdiction": "EU",
+          "matched_alias": "European Commission"
+        }
+      ],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-1372c5394d",
+      "size": 2,
+      "canonical": {
+        "title": "EU and India sign landmark Free Trade Agreement",
+        "path": "findings/candidates/2026-12-16/monitor-01/ai-news/eu-and-india-sign-landmark-free-trade-agreement.md",
         "monitor": "monitor-01",
         "domain": "ai-news",
         "match_count": 1,
@@ -15959,8 +16172,8 @@
       },
       "siblings": [
         {
-          "title": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
-          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/european-commission-transfers-in-the-interest-of-the-service-paula-abr.md",
+          "title": "EU and India sign landmark Free Trade Agreement",
+          "path": "findings/candidates/2026-12-16/monitor-02-eu-competition/digital-markets-sector-state-aid/eu-and-india-sign-landmark-free-trade-agreement.md",
           "monitor": "monitor-02-eu-competition",
           "domain": "digital-markets-sector-state-aid",
           "source_publisher": "European Commission press"
@@ -16048,6 +16261,161 @@
           "source_publisher": "USPTO news"
         }
       ],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-22da79fbe1",
+      "size": 1,
+      "canonical": {
+        "title": "District court stay and petitioner’s stipulation prompt USPTO precedential decision on institution as AIA litigation alternative",
+        "path": "findings/candidates/2026-12-16/monitor-01/intellectual-property/district-court-stay-and-petitioner-s-stipulation-prompt-uspto-preceden.md",
+        "monitor": "monitor-01",
+        "domain": "intellectual-property",
+        "match_count": 2,
+        "source_publisher": "USPTO news"
+      },
+      "siblings": [],
+      "entities": [
+        {
+          "name": "United States Patent and Trademark Office",
+          "type": "regulator",
+          "jurisdiction": "US",
+          "matched_alias": "USPTO"
+        },
+        {
+          "name": "Alphabet / Google",
+          "type": "bigtech",
+          "jurisdiction": "US",
+          "matched_alias": "Google"
+        }
+      ],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-c9f873a6e0",
+      "size": 1,
+      "canonical": {
+        "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/al-interview-jason-boehmig-openai-astra-for-law.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 2,
+        "source_publisher": "Artificial Lawyer"
+      },
+      "siblings": [],
+      "entities": [
+        {
+          "name": "OpenAI",
+          "type": "company",
+          "jurisdiction": "US",
+          "matched_alias": "OpenAI"
+        }
+      ],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-28892bde16",
+      "size": 1,
+      "canonical": {
+        "title": "Buying Legal AI Starts Before the Demo",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/buying-legal-ai-starts-before-the-demo.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "Artificial Lawyer"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-2e3e311eb3",
+      "size": 1,
+      "canonical": {
+        "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-f.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 2,
+        "source_publisher": "LawSites (Bob Ambrogi)"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-9f2b0aa37d",
+      "size": 1,
+      "canonical": {
+        "title": "What The No Surprises Act’s Arbitration Surge Reveals About Out-Of-Network Payments",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/what-the-no-surprises-act-s-arbitration-surge-reveals-about-out-of-net.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "Above the Law"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-5336d30ed8",
+      "size": 1,
+      "canonical": {
+        "title": "IP Powerhouse Rings In 2027 With Associate Salaries Up To $455K",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/ip-powerhouse-rings-in-2027-with-associate-salaries-up-to-455k.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "Above the Law"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-17607b9ca3",
+      "size": 1,
+      "canonical": {
+        "title": "Legora’s Holiday Gift to Pro Bono: $750,000",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/legora-s-holiday-gift-to-pro-bono-750-000.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "LawSites (Bob Ambrogi)"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-f1dd199d85",
+      "size": 1,
+      "canonical": {
+        "title": "The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/the-in-house-view-750-law-dep-t-leaders-talk-billing-tech-and-insourci.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "Above the Law"
+      },
+      "siblings": [],
+      "entities": [],
+      "case_numbers": []
+    },
+    {
+      "cluster_id": "cluster-2026-12-16-bb90d87a46",
+      "size": 1,
+      "canonical": {
+        "title": "Above The Law’s 2026 Lawyer Of The Year Contest: Nominations Needed",
+        "path": "findings/candidates/2026-12-16/monitor-01/legal-ops/above-the-law-s-2026-lawyer-of-the-year-contest-nominations-needed.md",
+        "monitor": "monitor-01",
+        "domain": "legal-ops",
+        "match_count": 1,
+        "source_publisher": "Above the Law"
+      },
+      "siblings": [],
       "entities": [],
       "case_numbers": []
     }

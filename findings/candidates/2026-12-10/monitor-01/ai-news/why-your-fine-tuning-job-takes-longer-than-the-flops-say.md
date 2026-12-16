@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-a5c31e557d
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: why-your-fine-tuning-job-takes-longer-than-the-flops-say
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Why your fine-tuning job takes longer than the FLOPs say

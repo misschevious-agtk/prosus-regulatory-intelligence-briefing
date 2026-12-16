@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-09-7ed6938906
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: secret-scoring-join-the-crif-class-action-now
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Secret scoring: Join the CRIF class action now!

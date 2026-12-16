@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-49081987fb
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Judge Reyes Tees Off On Trump Again

@@ -18,10 +18,10 @@ entities:
   matched_alias: iFood
 case_numbers: []
 cluster_id: cluster-2026-12-09-4458205e12
-cluster_size: 136
+cluster_size: 160
 cluster_role: sibling
 cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # How iFood scales coding agents across 15,000 repositories

@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-09-0e1934708f
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: scaling-a-coordinated-response-to-critical-vulnerabilities
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Scaling a coordinated response to critical vulnerabilities

@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-f7022bbec5
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: change-uspto-password-at-next-login
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Change USPTO Password at Next Login

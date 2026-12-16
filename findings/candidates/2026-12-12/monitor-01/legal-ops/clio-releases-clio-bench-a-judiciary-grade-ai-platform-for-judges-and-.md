@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-b0809956a2
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Clio Releases Clio Bench, A ‘Judiciary-Grade AI’ Platform for Judges and Court Staff

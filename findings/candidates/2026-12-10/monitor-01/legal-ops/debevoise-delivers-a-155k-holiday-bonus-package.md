@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-912f7ec8bf
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: debevoise-delivers-a-155k-holiday-bonus-package
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Debevoise Delivers A $155K Holiday Bonus Package

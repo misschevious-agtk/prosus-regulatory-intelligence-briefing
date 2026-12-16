@@ -21,9 +21,9 @@ entities:
   matched_alias: USPTO
 case_numbers: []
 cluster_id: cluster-2026-12-09-23ea490e3a
-cluster_size: 179
+cluster_size: 183
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Reminder: Patent Public Search to require registration for access

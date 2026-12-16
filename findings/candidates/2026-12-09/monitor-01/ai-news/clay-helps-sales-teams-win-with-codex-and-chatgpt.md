@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-ed3e5e7782
-cluster_size: 22
+cluster_id: cluster-2026-12-09-4458205e12
+cluster_size: 160
 cluster_role: sibling
-cluster_canonical_slug: millennium-expands-access-to-openai-models-and-expertise
-ranked_at: '2026-12-16T02:48:05+00:00'
+cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Clay helps sales teams win with Codex and ChatGPT

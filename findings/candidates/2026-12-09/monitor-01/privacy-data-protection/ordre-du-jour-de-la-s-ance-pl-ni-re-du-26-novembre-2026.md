@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-cec8758e9b
 cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 26 novembre 2026

@@ -27,7 +27,7 @@ cluster_id: cluster-2026-12-09-4307a06149
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: conseil-d-tat-upholds-criteo-s-40m-gdpr-fine
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Conseil d'État upholds Criteo's €40M GDPR fine

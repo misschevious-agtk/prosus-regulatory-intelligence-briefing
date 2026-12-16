@@ -36,7 +36,7 @@ cluster_id: cluster-2026-12-09-25e47d22f6
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: digital-omnibus-eu-dpas-reject-many-proposed-changes-to-the-gdpr
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Digital Omnibus: EU DPAs reject many proposed changes to the GDPR

@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-38fbfa7e96
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # WIPO 2026 Global Awards Winners: Eleven Companies Recognized for Using IP to Build and Scale Their Businesses

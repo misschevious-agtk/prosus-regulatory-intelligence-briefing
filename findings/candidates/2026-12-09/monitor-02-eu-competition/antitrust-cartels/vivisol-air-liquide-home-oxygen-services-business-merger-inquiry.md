@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-1daac1de43
 cluster_size: 33
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Vivisol / Air Liquide (home oxygen services business) merger inquiry

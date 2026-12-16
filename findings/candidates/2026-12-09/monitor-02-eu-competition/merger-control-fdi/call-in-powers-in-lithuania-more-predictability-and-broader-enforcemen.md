@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-09-ce7b765e2b
-cluster_size: 110
+cluster_size: 134
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Call-In Powers in Lithuania: More Predictability and Broader Enforcement?

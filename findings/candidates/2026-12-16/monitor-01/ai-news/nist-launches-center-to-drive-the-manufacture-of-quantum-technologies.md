@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-09-1db16846c1
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: nist-launches-center-to-drive-the-manufacture-of-quantum-technologies
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # NIST Launches Center to Drive the Manufacture of Quantum Technologies

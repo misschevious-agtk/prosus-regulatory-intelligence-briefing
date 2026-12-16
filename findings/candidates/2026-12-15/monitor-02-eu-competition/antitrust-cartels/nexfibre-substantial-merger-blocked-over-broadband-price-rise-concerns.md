@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-15-0c8d931eeb
-cluster_size: 12
+cluster_id: cluster-2026-12-15-66305c8890
+cluster_size: 27
 cluster_role: sibling
-cluster_canonical_slug: nexfibre-substantial-merger-inquiry
-ranked_at: '2026-12-16T02:48:05+00:00'
+cluster_canonical_slug: akzonobel-axalta-merger-inquiry
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # nexfibre / Substantial merger blocked over broadband price rise concerns

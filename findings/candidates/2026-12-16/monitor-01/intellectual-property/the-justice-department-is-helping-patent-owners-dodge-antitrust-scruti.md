@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-15-74f64922bb
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-justice-department-is-helping-patent-owners-dodge-antitrust-scruti
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny

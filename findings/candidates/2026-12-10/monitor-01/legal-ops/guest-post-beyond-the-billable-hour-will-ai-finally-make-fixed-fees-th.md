@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-09-11ac2f32f4
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: guest-post-beyond-the-billable-hour-will-ai-finally-make-fixed-fees-th
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Guest Post: Beyond the Billable Hour — Will AI Finally Make Fixed Fees the Norm?

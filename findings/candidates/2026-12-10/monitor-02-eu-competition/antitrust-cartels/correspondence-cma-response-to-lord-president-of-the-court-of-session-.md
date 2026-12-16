@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-09-9bcd834185
 cluster_size: 30
 cluster_role: sibling
 cluster_canonical_slug: correspondence-cma-response-to-lord-president-of-the-court-of-session-
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Correspondence: CMA response to Lord President of the Court of Session’s Draft Regulatory Statement

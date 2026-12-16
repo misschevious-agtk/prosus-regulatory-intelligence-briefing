@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-10-c5fbfd7e92
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: supervision-and-allowance-how-promotion-to-primary-examiner-changes-pa
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Supervision and Allowance: How Promotion to Primary Examiner Changes Patent Grant Rates

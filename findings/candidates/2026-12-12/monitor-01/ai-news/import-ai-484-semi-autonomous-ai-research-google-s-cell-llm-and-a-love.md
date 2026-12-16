@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-09-1fd5e2e601
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: import-ai-484-semi-autonomous-ai-research-google-s-cell-llm-and-a-love
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI

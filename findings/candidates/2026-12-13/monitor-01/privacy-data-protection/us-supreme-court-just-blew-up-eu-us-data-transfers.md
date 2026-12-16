@@ -35,7 +35,7 @@ cluster_id: cluster-2026-12-09-1fb32c5e70
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: us-supreme-court-just-blew-up-eu-us-data-transfers
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # US Supreme Court just blew up EU-US Data Transfers

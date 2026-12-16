@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-16-3b868df4a3
-cluster_size: 2
+cluster_id: cluster-2026-12-09-ce7b765e2b
+cluster_size: 134
 cluster_role: sibling
-cluster_canonical_slug: european-commission-transfers-in-the-interest-of-the-service-paula-abr
-ranked_at: '2026-12-16T02:48:05+00:00'
+cluster_canonical_slug: call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon

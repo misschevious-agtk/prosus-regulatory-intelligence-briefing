@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-16-1cf362f271
 cluster_size: 17
 cluster_role: sibling
 cluster_canonical_slug: google-s-mobile-platform
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # The CMA's programme of work across mobile platforms

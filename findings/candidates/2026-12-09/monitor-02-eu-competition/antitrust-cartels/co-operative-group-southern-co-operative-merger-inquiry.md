@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-09-1daac1de43
 cluster_size: 33
 cluster_role: sibling
 cluster_canonical_slug: vivisol-air-liquide-home-oxygen-services-business-merger-inquiry
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Co-operative Group / Southern Co-operative merger inquiry

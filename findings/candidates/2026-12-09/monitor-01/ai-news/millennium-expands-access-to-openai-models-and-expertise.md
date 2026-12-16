@@ -18,10 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-09-ed3e5e7782
-cluster_size: 22
-cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+cluster_id: cluster-2026-12-09-4458205e12
+cluster_size: 160
+cluster_role: sibling
+ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
 ---
 
 # Millennium expands access to OpenAI models and expertise

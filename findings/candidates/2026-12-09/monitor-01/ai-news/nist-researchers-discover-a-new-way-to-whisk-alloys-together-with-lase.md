@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-82338bf7a2
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # NIST Researchers Discover a New Way to Whisk Alloys Together With Lasers

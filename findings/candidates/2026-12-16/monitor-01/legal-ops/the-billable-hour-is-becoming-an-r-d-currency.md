@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-c10e1ab5b3
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: the-billable-hour-is-becoming-an-r-d-currency
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # The Billable Hour Is Becoming An R&D Currency

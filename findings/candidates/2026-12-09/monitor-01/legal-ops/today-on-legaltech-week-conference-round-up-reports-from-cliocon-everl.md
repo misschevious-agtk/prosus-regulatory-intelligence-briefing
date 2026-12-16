@@ -19,7 +19,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-09-e39d1903ad
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-16T02:48:05+00:00'
+ranked_at: '2026-12-16T17:47:12+00:00'
 ---
 
 # Today on Legaltech Week: Conference Round-Up – Reports from ClioCon, Everlaw and NetDocs – Plus Law360’s Rachel Rippetoe Sits In

@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-09-b42e8c7df5
-cluster_size: 15
+cluster_id: cluster-2026-12-10-36d518de58
+cluster_size: 12
 cluster_role: sibling
 cluster_canonical_slug: stubhub-uk-consumer-protection-enforcement-case
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # StubHub UK: consumer protection enforcement case

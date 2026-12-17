@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-c2638dde14
+cluster_id: cluster-2026-12-10-99622cecef
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: nist-provides-updates-on-national-construction-safety-team-activities
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # NIST Provides Updates on National Construction Safety Team Activities

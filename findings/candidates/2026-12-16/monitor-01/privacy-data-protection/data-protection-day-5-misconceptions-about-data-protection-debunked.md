@@ -27,11 +27,11 @@ match_count: 16
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-01f542e973
+cluster_id: cluster-2026-12-10-ff3d5dbe03
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: data-protection-day-5-misconceptions-about-data-protection-debunked
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Data Protection Day: 5 misconceptions about data protection, debunked

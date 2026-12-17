@@ -1,0 +1,42 @@
+---
+date_found: 2026-12-17
+monitor: monitor-02-eu-competition
+domain: abuse-of-dominance
+source_url: https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry
+source_publisher: CMA news
+source_date: '2026-12-14T13:00:20Z'
+source_method: rss
+title: AkzoNobel / Axalta merger inquiry
+matched_keywords:
+- AKZO
+- CMA
+match_count: 2
+status: candidate
+entities:
+- name: Competition and Markets Authority
+  type: regulator
+  jurisdiction: UK
+  matched_alias: CMA
+case_numbers: []
+cluster_id: cluster-2026-12-15-66305c8890
+cluster_size: 51
+cluster_role: sibling
+cluster_canonical_slug: akzonobel-axalta-merger-inquiry
+ranked_at: '2026-12-17T13:59:32+00:00'
+---
+
+# AkzoNobel / Axalta merger inquiry
+
+**Source:** [CMA news](https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry)
+**Published:** 2026-12-14T13:00:20Z
+**Matched keywords (2):** AKZO, CMA
+
+## Summary excerpt
+
+The Competition and Markets Authority (CMA) is investigating the anticipated merger between Akzo Nobel N.V. and Axalta Coating Systems Ltd.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

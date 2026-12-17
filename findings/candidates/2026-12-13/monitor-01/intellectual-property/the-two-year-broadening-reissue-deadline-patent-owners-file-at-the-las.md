@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-f4d903a0e6
-cluster_size: 4
+cluster_id: cluster-2026-12-10-aaeb6a8233
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: the-two-year-broadening-reissue-deadline-patent-owners-file-at-the-las
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # The Two-Year Broadening Reissue Deadline: Patent Owners File at the Last Minute

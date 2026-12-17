@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-09-92995eaaab
-cluster_size: 100
+cluster_id: cluster-2026-12-10-64d94a89f4
+cluster_size: 84
 cluster_role: sibling
 cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Transparency data: Merger investigation outcomes

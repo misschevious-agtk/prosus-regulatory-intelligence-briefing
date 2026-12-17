@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-09-1029e1cb33
-cluster_size: 32
+cluster_id: cluster-2026-12-12-0dcf946578
+cluster_size: 23
 cluster_role: sibling
-cluster_canonical_slug: morning-docket-12-09-26
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_canonical_slug: trump-university-alumni-rejoice-law-school-standards-are-now-optional-
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Morning Docket: 12.11.26

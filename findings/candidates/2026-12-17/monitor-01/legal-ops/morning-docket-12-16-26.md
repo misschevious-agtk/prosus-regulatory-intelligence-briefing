@@ -1,0 +1,43 @@
+---
+date_found: 2026-12-17
+monitor: monitor-01
+domain: legal-ops
+source_url: https://abovethelaw.com/2026/12/morning-docket-12-16-26/
+source_publisher: Above the Law
+source_date: Wed, 16 Dec 2026 14:33:03 +0000
+source_method: rss
+title: 'Morning Docket: 12.16.26'
+matched_keywords:
+- NVIDIA
+- ABA
+- Above the Law
+match_count: 3
+status: candidate
+entities:
+- name: Department of Justice
+  type: regulator
+  jurisdiction: US
+  matched_alias: DOJ
+case_numbers: []
+cluster_id: cluster-2026-12-10-d42c0a40b7
+cluster_size: 165
+cluster_role: sibling
+cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
+ranked_at: '2026-12-17T13:59:32+00:00'
+---
+
+# Morning Docket: 12.16.26
+
+**Source:** [Above the Law](https://abovethelaw.com/2026/12/morning-docket-12-16-26/)
+**Published:** Wed, 16 Dec 2026 14:33:03 +0000
+**Matched keywords (3):** NVIDIA, ABA, Above the Law
+
+## Summary excerpt
+
+* Grand jury refused to indict James Comey last week... the DOJ just declined to tell the court about it. [ CNN ] * Minnesota charges ICE agent for murder of Alex Pretti. [ Guardian ] * Trump's assumes total authority over the copyright office. [ Reuters ] * Taking a baseball bat to Malcolm Gladwell's new book about gun control. [ Slate ] * California Supreme Court likely to overturn governor's death sentence commutations. [ Politico ] * Jensen Huang acknowledges more affairs with foreign nationals. [ LA Times ] * Law school enrollment is up. [ ABA Journal ] The post Morning Docket: 12.16.26 appeared first on Above the Law .
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

@@ -16,9 +16,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-10-0dd9491994
-cluster_size: 5
+cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Neuschwansteiner – Invalidly ever after

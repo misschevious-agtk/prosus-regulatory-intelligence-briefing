@@ -21,9 +21,9 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 7
+cluster_size: 10
 cluster_role: sibling
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
 ---
 

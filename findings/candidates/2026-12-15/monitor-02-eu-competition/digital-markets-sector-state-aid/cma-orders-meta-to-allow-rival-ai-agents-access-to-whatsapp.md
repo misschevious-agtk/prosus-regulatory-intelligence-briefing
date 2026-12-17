@@ -23,10 +23,10 @@ entities:
   matched_alias: WhatsApp
 case_numbers: []
 cluster_id: cluster-2026-12-15-821c9254a0
-cluster_size: 14
+cluster_size: 21
 cluster_role: sibling
 cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # CMA orders Meta to allow rival AI agents access to WhatsApp

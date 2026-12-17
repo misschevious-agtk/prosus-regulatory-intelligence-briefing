@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-73420c5f60
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: ipr-petitioner-motive-and-sanctions-federal-circuit-protects-a-meritor
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_id: cluster-2026-12-10-093f910d7a
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # IPR Petitioner Motive and Sanctions: Federal Circuit Protects a Meritorious Petition Filed for Money (VLSI v. OpenSky)

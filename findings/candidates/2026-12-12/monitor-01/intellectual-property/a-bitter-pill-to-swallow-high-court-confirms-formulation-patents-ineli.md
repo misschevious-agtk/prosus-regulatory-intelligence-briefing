@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-23ea490e3a
-cluster_size: 183
+cluster_id: cluster-2026-12-10-3601416f74
+cluster_size: 8
 cluster_role: sibling
-cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_canonical_slug: a-bitter-pill-to-swallow-high-court-confirms-formulation-patents-ineli
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # A bitter pill to swallow: High Court confirms formulation patents ineligible for PTE in Australia

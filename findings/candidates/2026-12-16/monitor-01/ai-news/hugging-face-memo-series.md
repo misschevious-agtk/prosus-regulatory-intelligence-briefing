@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-8d0f567271
+cluster_id: cluster-2026-12-10-4479e32279
 cluster_size: 8
 cluster_role: sibling
-cluster_canonical_slug: hugging-face-and-openrouter-join-forces-to-make-open-weight-models-eas
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_canonical_slug: state-of-open-source-on-hugging-face-fall-2026
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Hugging Face Memo Series

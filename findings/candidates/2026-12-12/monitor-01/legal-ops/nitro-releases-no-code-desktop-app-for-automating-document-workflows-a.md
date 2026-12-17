@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-b48322355b
+cluster_id: cluster-2026-12-10-43c508c32f
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: nitro-releases-no-code-desktop-app-for-automating-document-workflows-a
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Nitro Releases No-Code Desktop App for Automating Document Workflows, Along with MCP for Copilot

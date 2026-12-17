@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-d02c14ad02
-cluster_size: 4
+cluster_id: cluster-2026-12-10-f99f16938a
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: bringing-dots-to-more-people-in-chatgpt
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Bringing dots to more people in ChatGPT

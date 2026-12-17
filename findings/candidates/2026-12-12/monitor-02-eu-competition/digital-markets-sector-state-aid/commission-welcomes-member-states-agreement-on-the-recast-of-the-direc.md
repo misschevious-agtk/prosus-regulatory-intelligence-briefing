@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-09-ce7b765e2b
-cluster_size: 134
+cluster_id: cluster-2026-12-17-bd3603fd5b
+cluster_size: 130
 cluster_role: sibling
-cluster_canonical_slug: call-in-powers-in-lithuania-more-predictability-and-broader-enforcemen
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_canonical_slug: daily-news-17-12-2026
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation

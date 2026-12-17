@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-130b09ba4e
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Kirkland Warns Companies To Beware Anyone ‘Claiming To Be From Kirkland & Ellis’… Good Advice!

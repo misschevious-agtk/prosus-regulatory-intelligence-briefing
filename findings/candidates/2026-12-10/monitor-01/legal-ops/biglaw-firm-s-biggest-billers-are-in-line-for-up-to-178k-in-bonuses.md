@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-fb8a33f969
-cluster_size: 20
+cluster_id: cluster-2026-12-10-46d466204d
+cluster_size: 15
 cluster_role: sibling
-cluster_canonical_slug: litigation-boutique-beats-biglaw-on-salaries-and-hands-out-bonuses-up-
-ranked_at: '2026-12-16T17:47:12+00:00'
+cluster_canonical_slug: boutique-litigation-firm-hands-out-bonuses-worth-up-to-three-times-mar
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Biglaw Firm’s Biggest Billers Are In Line For Up To $178K In Bonuses

@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-10-f5eae3bfde
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Cahill Gordon Was Playing The Field; Hogan Lovells Cadwalader Put A Ring On It

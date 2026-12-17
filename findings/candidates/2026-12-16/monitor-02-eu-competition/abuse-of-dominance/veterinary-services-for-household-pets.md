@@ -18,10 +18,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-16-0593902a9a
-cluster_size: 12
+cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: out-of-hours-veterinary-businesses-tell-the-cma-you-re-complying-with-
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Veterinary services for household pets

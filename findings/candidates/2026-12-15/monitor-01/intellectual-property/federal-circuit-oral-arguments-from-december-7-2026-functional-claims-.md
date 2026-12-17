@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-09-d64877de14
-cluster_size: 5
+cluster_id: cluster-2026-12-10-4766d5e27b
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: federal-circuit-oral-arguments-from-december-7-2026-functional-claims-
-ranked_at: '2026-12-16T17:47:12+00:00'
+ranked_at: '2026-12-17T13:59:32+00:00'
 ---
 
 # Federal Circuit Oral Arguments from December 7, 2026: Functional Claims, Indefiniteness and an Injunction Before a Bond

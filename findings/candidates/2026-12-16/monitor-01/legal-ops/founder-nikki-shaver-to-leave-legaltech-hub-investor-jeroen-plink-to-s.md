@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-fc12915e1d
-cluster_size: 5
+cluster_id: cluster-2026-12-12-c384a1b454
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: founder-nikki-shaver-to-leave-legaltech-hub-investor-jeroen-plink-to-s
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Founder Nikki Shaver to Leave Legaltech Hub, Investor Jeroen Plink to Step In, Announces Strategic Partnership with Baretz+Brunelle

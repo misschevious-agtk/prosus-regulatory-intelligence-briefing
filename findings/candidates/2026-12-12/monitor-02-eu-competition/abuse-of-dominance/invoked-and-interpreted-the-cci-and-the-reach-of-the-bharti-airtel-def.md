@@ -17,11 +17,11 @@ entities:
   jurisdiction: IN
   matched_alias: CCI
 case_numbers: []
-cluster_id: cluster-2026-12-10-83218327e9
-cluster_size: 4
+cluster_id: cluster-2026-12-12-3fb8b83cc3
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: invoked-and-interpreted-the-cci-and-the-reach-of-the-bharti-airtel-def
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Invoked and Interpreted: The CCI and the Reach of the Bharti Airtel Defence

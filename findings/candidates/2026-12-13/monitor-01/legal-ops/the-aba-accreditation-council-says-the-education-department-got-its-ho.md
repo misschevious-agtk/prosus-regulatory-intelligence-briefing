@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-4cabdddc88
-cluster_size: 4
+cluster_id: cluster-2026-12-12-e4af1440b5
+cluster_size: 3
 cluster_role: sibling
-cluster_canonical_slug: trump-kills-aba-accreditation-makes-diploma-mills-great-again
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_canonical_slug: the-aba-accreditation-council-says-the-education-department-got-its-ho
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # The ABA Accreditation Council Says The Education Department Got Its Homework Wrong

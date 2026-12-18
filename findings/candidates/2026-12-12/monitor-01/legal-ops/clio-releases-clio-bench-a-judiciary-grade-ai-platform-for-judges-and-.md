@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-440d2f1e65
+cluster_id: cluster-2026-12-12-8d18f66c5a
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Clio Releases Clio Bench, A ‘Judiciary-Grade AI’ Platform for Judges and Court Staff

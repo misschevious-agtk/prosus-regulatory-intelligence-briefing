@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-46d466204d
-cluster_size: 15
-cluster_role: sibling
-cluster_canonical_slug: boutique-litigation-firm-hands-out-bonuses-worth-up-to-three-times-mar
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_id: cluster-2026-12-12-22ebb1b237
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Sullivan & Cromwell Matches The Market On Bonuses, But High Billers Are Still Waiting On Those ‘Enhanced’ Bonuses

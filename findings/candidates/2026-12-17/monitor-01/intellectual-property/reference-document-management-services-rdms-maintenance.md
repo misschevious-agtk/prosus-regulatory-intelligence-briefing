@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-10-d42c0a40b7
-cluster_size: 165
+cluster_id: cluster-2026-12-17-a7898e9216
+cluster_size: 171
 cluster_role: sibling
-cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Reference Document Management Services (RDMS) Maintenance

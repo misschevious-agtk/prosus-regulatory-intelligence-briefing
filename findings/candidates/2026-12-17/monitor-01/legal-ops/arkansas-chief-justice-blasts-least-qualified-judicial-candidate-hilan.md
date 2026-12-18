@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-16-a7a80f2c91
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: arkansas-chief-justice-blasts-least-qualified-judicial-candidate-hilan
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Arkansas Chief Justice Blasts ‘Least Qualified Judicial Candidate’ Hiland. Senate Confirms Him Anyway.

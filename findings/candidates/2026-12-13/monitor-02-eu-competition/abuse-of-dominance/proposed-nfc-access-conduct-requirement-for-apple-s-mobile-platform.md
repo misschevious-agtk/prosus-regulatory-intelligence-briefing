@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-10-12d0f8ac70
-cluster_size: 12
+cluster_id: cluster-2026-12-12-42141a4e89
+cluster_size: 6
 cluster_role: sibling
-cluster_canonical_slug: apple-s-mobile-platform
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_canonical_slug: proposed-nfc-access-conduct-requirement-for-apple-s-mobile-platform
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Proposed NFC access conduct requirement for Apple’s mobile platform

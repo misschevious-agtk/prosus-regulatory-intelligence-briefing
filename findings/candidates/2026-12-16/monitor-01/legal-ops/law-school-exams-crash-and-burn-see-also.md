@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-15-77f69125eb
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: law-school-exams-crash-and-burn-see-also
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Law School Exams Crash And Burn — See Also

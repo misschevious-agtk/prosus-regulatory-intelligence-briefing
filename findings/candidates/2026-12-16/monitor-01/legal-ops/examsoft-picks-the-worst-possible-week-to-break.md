@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-db31c4843a
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: examsoft-picks-the-worst-possible-week-to-break
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # ExamSoft Picks The Worst Possible Week To Break

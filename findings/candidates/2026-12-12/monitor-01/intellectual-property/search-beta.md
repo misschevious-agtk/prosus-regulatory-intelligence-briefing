@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-10-76994a93ce
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: search-beta
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_id: cluster-2026-12-12-71f9a691e5
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Search Beta

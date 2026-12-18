@@ -22,11 +22,11 @@ entities:
   jurisdiction: US
   matched_alias: WhatsApp
 case_numbers: []
-cluster_id: cluster-2026-12-15-821c9254a0
-cluster_size: 21
+cluster_id: cluster-2026-12-15-5f4448b6cb
+cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK

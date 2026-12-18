@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-ada296420c
+cluster_id: cluster-2026-12-12-70954f45f6
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: aderant-says-it-milana-docketing-product-launched-in-2022-is-now-in-ne
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Aderant Says It Milana Docketing Product, Launched In 2022, Is Now In Nearly 40% of Am Law 200 Firms

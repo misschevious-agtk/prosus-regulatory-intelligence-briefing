@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-10-870f230568
-cluster_size: 149
+cluster_id: cluster-2026-12-12-df79cda6e6
+cluster_size: 153
 cluster_role: sibling
 cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Dynamic Weird Machine Programming

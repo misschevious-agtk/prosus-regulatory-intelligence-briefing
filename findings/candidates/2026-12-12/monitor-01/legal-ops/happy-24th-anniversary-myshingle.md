@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-d58f71798e
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: happy-24th-anniversary-myshingle
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_id: cluster-2026-12-12-527b200d0c
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Happy 24th Anniversary, MyShingle

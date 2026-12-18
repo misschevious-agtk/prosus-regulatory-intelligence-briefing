@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-0dcf946578
-cluster_size: 23
+cluster_size: 18
 cluster_role: canonical
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Trump University Alumni Rejoice! Law School Standards Are Now Optional — See Also

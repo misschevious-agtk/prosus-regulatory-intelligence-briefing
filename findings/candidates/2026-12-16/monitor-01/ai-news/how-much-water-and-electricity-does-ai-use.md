@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-10-224f3c2094
+cluster_id: cluster-2026-12-12-675dbf2529
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: how-much-water-and-electricity-does-ai-use
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # How much water and electricity does AI use?

@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-15-66305c8890
-cluster_size: 51
+cluster_id: cluster-2026-12-15-bfdb5f31e7
+cluster_size: 72
 cluster_role: sibling
 cluster_canonical_slug: akzonobel-axalta-merger-inquiry
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # BT / TalkTalk merger inquiry

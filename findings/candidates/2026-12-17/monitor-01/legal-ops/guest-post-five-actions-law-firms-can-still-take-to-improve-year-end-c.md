@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-16-7c33984503
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-c
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Guest Post: Five Actions Law Firms Can Still Take to Improve Year-End Cash Flow

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-bb90d87a46
-cluster_size: 2
+cluster_id: cluster-2026-12-17-a7898e9216
+cluster_size: 171
 cluster_role: sibling
-cluster_canonical_slug: above-the-law-s-2026-lawyer-of-the-year-contest-nominations-needed
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Above The Law’s 2026 Lawyer Of The Year Contest: Nominations Needed

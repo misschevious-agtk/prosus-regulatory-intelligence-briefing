@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-15-49081987fb
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: judge-reyes-tees-off-on-trump-again
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Better To Be Thought A Fool Than Open Your Twitter And Remove All Doubt

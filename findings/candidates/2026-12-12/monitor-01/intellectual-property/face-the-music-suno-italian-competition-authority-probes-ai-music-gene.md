@@ -17,11 +17,10 @@ entities:
   jurisdiction: IT
   matched_alias: Italian Competition Authority
 case_numbers: []
-cluster_id: cluster-2026-12-10-d42c0a40b7
-cluster_size: 165
-cluster_role: sibling
-cluster_canonical_slug: reminder-patent-public-search-to-require-registration-for-access
-ranked_at: '2026-12-17T13:59:32+00:00'
+cluster_id: cluster-2026-12-12-0870244775
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Face the music, Suno: Italian Competition Authority probes AI music generator’s terms of service

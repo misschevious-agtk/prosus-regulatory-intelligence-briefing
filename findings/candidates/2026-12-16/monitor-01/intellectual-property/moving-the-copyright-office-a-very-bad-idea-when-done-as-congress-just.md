@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-15-6231d0f010
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: moving-the-copyright-office-a-very-bad-idea-when-done-as-congress-just
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Moving The Copyright Office: A Very Bad Idea When Done As Congress Just Did

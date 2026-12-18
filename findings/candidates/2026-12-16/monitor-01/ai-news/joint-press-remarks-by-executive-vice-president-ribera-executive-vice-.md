@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-16-4e6c2a3ff2
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-17T13:59:32+00:00'
+ranked_at: '2026-12-18T13:39:30+00:00'
 ---
 
 # Joint Press remarks by Executive Vice-President Ribera, Executive Vice-President Séjourné and Commissioner Roswall on the Circular Economy Act

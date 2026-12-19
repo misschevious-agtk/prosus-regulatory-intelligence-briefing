@@ -19,10 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-12-cee0af1c23
-cluster_size: 6
-cluster_role: canonical
-ranked_at: '2026-12-18T13:39:30+00:00'
+cluster_id: cluster-2026-12-17-a7898e9216
+cluster_size: 209
+cluster_role: sibling
+ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
 ---
 
 # Small business innovation and IP series: Spotlight on National Science Foundation (NSF) funding for innovators

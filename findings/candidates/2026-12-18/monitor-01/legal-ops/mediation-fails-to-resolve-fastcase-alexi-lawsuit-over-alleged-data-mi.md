@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-1959081463
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: mediation-fails-to-resolve-fastcase-alexi-lawsuit-over-alleged-data-mi
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Mediation Fails to Resolve Fastcase-Alexi Lawsuit Over Alleged Data Misuse

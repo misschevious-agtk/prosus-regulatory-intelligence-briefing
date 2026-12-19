@@ -18,7 +18,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-12-da7ff7dbaf
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # The Central Netherlands District Court on ABBA’s  Take a Chance on Me and  Dikke Pens

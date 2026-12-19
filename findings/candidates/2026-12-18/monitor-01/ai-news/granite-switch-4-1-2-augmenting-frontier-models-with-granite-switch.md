@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-8917815600
-cluster_size: 12
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: granite-docling-v2-compact-vision-language-models-for-end-to-end-docum
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch

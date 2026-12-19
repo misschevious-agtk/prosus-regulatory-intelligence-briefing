@@ -34,9 +34,9 @@ entities:
   matched_alias: OpenAI
 case_numbers: []
 cluster_id: cluster-2026-12-12-d11c207f6d
-cluster_size: 6
+cluster_size: 7
 cluster_role: canonical
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # AI training platform Outlier illegally surveils European platform workers

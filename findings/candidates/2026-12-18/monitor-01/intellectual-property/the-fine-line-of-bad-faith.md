@@ -26,10 +26,10 @@ case_numbers:
 - scheme: EU General Court
   citation: T-877/25
 cluster_id: cluster-2026-12-12-302cc56b36
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: the-fine-line-of-bad-faith
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # The fine line of bad faith

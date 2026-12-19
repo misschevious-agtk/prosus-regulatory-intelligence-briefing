@@ -27,10 +27,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-4d7b6fa023
-cluster_size: 18
+cluster_size: 21
 cluster_role: sibling
 cluster_canonical_slug: annual-report-2025-out-now
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Annual Report 2025 out now!

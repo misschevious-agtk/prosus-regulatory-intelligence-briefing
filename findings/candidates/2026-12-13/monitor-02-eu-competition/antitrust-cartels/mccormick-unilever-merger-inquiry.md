@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-12-28c039a4b6
 cluster_size: 12
 cluster_role: sibling
 cluster_canonical_slug: co-operative-group-southern-co-operative-merger-inquiry
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # McCormick / Unilever merger inquiry

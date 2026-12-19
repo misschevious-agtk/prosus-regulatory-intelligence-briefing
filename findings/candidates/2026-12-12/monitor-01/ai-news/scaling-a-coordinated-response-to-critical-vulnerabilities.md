@@ -17,10 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-12-b86057e70f
-cluster_size: 6
-cluster_role: canonical
-ranked_at: '2026-12-18T13:39:30+00:00'
+cluster_id: cluster-2026-12-12-df79cda6e6
+cluster_size: 184
+cluster_role: sibling
+ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
 ---
 
 # Scaling a coordinated response to critical vulnerabilities

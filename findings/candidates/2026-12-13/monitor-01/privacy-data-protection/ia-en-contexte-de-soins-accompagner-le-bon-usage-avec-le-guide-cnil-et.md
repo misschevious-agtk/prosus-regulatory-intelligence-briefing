@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-2c1fa00487
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: ia-en-contexte-de-soins-accompagner-le-bon-usage-avec-le-guide-cnil-et
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS

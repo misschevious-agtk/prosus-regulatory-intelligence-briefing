@@ -19,7 +19,7 @@ cluster_id: cluster-2026-12-12-fcd5971f25
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: supply-contracts-arbitration-clauses-and-patent-suits-taylor-made-v-co
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Supply Contracts, Arbitration Clauses and Patent Suits: Taylor Made v. Costco

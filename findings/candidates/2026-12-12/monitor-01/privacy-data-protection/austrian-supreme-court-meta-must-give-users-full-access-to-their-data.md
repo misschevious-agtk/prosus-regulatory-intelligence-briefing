@@ -25,7 +25,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-12-f6a9b22100
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Austrian Supreme Court: Meta must give users full access to their data

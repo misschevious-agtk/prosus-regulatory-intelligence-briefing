@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-dc46e7f7ce
 cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: journ-e-rgpd-poitiers-des-changes-au-c-ur-des-enjeux-num-riques
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 3 décembre 2026

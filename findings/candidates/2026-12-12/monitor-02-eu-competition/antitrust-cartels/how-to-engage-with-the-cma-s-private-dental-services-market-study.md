@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-12-565b34fcba
 cluster_size: 62
 cluster_role: sibling
 cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # How to engage with the CMA’s private dental services market study

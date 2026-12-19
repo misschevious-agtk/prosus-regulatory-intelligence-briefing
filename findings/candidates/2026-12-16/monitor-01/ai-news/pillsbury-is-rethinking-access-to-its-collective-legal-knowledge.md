@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-12-3ed98072df
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: pillsbury-is-rethinking-access-to-its-collective-legal-knowledge
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Pillsbury is rethinking access to its collective legal knowledge

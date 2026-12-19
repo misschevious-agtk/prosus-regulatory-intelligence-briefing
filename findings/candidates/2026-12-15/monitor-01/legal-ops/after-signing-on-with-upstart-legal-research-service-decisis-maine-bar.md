@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-12-f4fb395373
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: after-signing-on-with-upstart-legal-research-service-decisis-maine-bar
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # After Signing On with Upstart Legal Research Service Decisis, Maine Bar Switches to Clio Library

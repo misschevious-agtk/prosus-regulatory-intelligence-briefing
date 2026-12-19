@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-12-e96cd7dc30
-cluster_size: 9
+cluster_size: 11
 cluster_role: sibling
 cluster_canonical_slug: state-of-open-source-on-hugging-face-fall-2026
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # State of Open Source on Hugging Face: Fall 2026

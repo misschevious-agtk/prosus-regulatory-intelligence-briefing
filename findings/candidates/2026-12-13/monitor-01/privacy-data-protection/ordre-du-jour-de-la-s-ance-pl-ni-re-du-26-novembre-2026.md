@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-ef3408b368
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: ordre-du-jour-de-la-s-ance-pl-ni-re-du-26-novembre-2026
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 26 novembre 2026

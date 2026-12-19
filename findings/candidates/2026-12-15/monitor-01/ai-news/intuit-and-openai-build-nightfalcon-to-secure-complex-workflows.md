@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-12-c005162b0a
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: intuit-and-openai-build-nightfalcon-to-secure-complex-workflows
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Intuit and OpenAI build NightFalcon to secure complex workflows

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-12-96af4258cc
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: elite-litigation-boutique-beats-biglaw-bonuses-with-up-to-165k-for-ass
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Elite Litigation Boutique Beats Biglaw Bonuses With Up To $165K For Associates

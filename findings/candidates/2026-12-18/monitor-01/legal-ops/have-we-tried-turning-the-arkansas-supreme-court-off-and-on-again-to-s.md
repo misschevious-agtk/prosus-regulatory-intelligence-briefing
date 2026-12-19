@@ -13,10 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-78fa762e31
-cluster_size: 1
-cluster_role: canonical
-ranked_at: '2026-12-18T13:39:30+00:00'
+cluster_id: cluster-2026-12-17-a7898e9216
+cluster_size: 209
+cluster_role: sibling
+ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
 ---
 
 # Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works?

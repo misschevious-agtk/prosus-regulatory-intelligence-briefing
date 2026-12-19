@@ -18,10 +18,10 @@ entities:
   matched_alias: OpenAI
 case_numbers: []
 cluster_id: cluster-2026-12-12-6bc0c85578
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: investing-in-san-francisco
-ranked_at: '2026-12-18T13:39:30+00:00'
+ranked_at: '2026-12-19T12:57:32+00:00'
 ---
 
 # Investing in San Francisco

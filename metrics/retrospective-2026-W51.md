@@ -1,9 +1,9 @@
 ---
 window: 2026-W51
-window_start: 2026-12-07
-window_end: 2026-12-14
-runs_observed: 6
-total_candidates_window: 1892
+window_start: 2026-12-13
+window_end: 2026-12-20
+runs_observed: 7
+total_candidates_window: 2241
 curated_new_window: 0
 tier_a_new: 0
 tier_b_new: 0
@@ -12,7 +12,7 @@ tier_c_new: 0
 
 # Weekly retrospective -- 2026-W51
 
-Window: **2026-12-07** -> **2026-12-14**. Runs observed: **6**. Total raw candidates produced: **1892**. New curated items added this week: **0** (A: 0, B: 0, C: 0).
+Window: **2026-12-13** -> **2026-12-20**. Runs observed: **7**. Total raw candidates produced: **2241**. New curated items added this week: **0** (A: 0, B: 0, C: 0).
 
 ## What got into the curated library (Tier A) this week
 
@@ -20,41 +20,41 @@ _No Tier A items this week. Either signal was thin or the match_count >= 5 thres
 
 ## Most productive feeds (total candidates this week)
 
-- **CMA news** -- 317 candidate(s)
-- **LawSites (Bob Ambrogi)** -- 180 candidate(s)
-- **noyb news** -- 180 candidate(s)
-- **Above the Law** -- 177 candidate(s)
-- **NIST news (filtered for AI in script)** -- 156 candidate(s)
-- **USPTO news** -- 147 candidate(s)
-- **OpenAI blog** -- 131 candidate(s)
-- **European Commission press** -- 123 candidate(s)
-- **IPKat blog** -- 78 candidate(s)
-- **Patently-O** -- 61 candidate(s)
+- **CMA news** -- 408 candidate(s)
+- **LawSites (Bob Ambrogi)** -- 212 candidate(s)
+- **Above the Law** -- 211 candidate(s)
+- **noyb news** -- 210 candidate(s)
+- **NIST news (filtered for AI in script)** -- 182 candidate(s)
+- **European Commission press** -- 162 candidate(s)
+- **USPTO news** -- 152 candidate(s)
+- **OpenAI blog** -- 151 candidate(s)
+- **IPKat blog** -- 88 candidate(s)
+- **Hugging Face blog** -- 71 candidate(s)
 
 ## Per-monitor / domain volume
 
-- `monitor-01/ai-news` -- 438
-- `monitor-01/intellectual-property` -- 347
-- `monitor-01/legal-ops` -- 382
-- `monitor-01/privacy-data-protection` -- 285
-- `monitor-02-eu-competition/abuse-of-dominance` -- 140
-- `monitor-02-eu-competition/antitrust-cartels` -- 128
-- `monitor-02-eu-competition/digital-markets-sector-state-aid` -- 164
-- `monitor-02-eu-competition/merger-control-fdi` -- 8
+- `monitor-01/ai-news` -- 526
+- `monitor-01/intellectual-property` -- 386
+- `monitor-01/legal-ops` -- 464
+- `monitor-01/privacy-data-protection` -- 324
+- `monitor-02-eu-competition/abuse-of-dominance` -- 159
+- `monitor-02-eu-competition/antitrust-cartels` -- 152
+- `monitor-02-eu-competition/digital-markets-sector-state-aid` -- 210
+- `monitor-02-eu-competition/merger-control-fdi` -- 20
 
 ## Top entities surfaced
 
-- **Competition and Markets Authority** -- 329 mention(s)
-- **European Commission** -- 165 mention(s)
-- **OpenAI** -- 125 mention(s)
-- **United States Patent and Trademark Office** -- 101 mention(s)
-- **Alphabet / Google** -- 70 mention(s)
-- **Commission Nationale de l'Informatique et des Libertés** -- 63 mention(s)
-- **World Intellectual Property Organization** -- 60 mention(s)
-- **Garante per la protezione dei dati personali** -- 48 mention(s)
-- **Court of Justice of the European Union** -- 37 mention(s)
-- **Meta Platforms** -- 35 mention(s)
-- **Anthropic** -- 5 mention(s)
+- **Competition and Markets Authority** -- 362 mention(s)
+- **European Commission** -- 211 mention(s)
+- **OpenAI** -- 148 mention(s)
+- **Alphabet / Google** -- 134 mention(s)
+- **United States Patent and Trademark Office** -- 121 mention(s)
+- **Commission Nationale de l'Informatique et des Libertés** -- 71 mention(s)
+- **World Intellectual Property Organization** -- 69 mention(s)
+- **Garante per la protezione dei dati personali** -- 50 mention(s)
+- **Court of Justice of the European Union** -- 47 mention(s)
+- **Meta Platforms** -- 31 mention(s)
+- **Anthropic** -- 11 mention(s)
 
 ---
 

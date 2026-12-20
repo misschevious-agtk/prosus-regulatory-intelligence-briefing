@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-8d076f8df4
+cluster_id: cluster-2026-12-13-afba2713ab
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: how-ai-is-changing-case-research-for-corporate-restructuring
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # How AI is Changing Case Research for Corporate Restructuring

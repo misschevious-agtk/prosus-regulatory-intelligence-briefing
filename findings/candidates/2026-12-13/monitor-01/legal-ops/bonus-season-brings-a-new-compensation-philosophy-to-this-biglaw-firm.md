@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-96af4258cc
-cluster_size: 7
+cluster_id: cluster-2026-12-13-b4083bd67b
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: elite-litigation-boutique-beats-biglaw-bonuses-with-up-to-165k-for-ass
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Bonus Season Brings A New ‘Compensation Philosophy’ To This Biglaw Firm

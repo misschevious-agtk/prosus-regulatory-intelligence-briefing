@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-8917815600
-cluster_size: 15
-cluster_role: sibling
-cluster_canonical_slug: granite-docling-v2-compact-vision-language-models-for-end-to-end-docum
-ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_id: cluster-2026-12-13-3b454f19dc
+cluster_size: 17
+cluster_role: canonical
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion

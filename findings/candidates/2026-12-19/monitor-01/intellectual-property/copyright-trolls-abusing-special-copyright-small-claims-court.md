@@ -19,9 +19,9 @@ entities:
   matched_alias: YouTube
 case_numbers: []
 cluster_id: cluster-2026-12-19-d49a9bd67f
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Copyright Trolls Abusing Special Copyright Small Claims Court

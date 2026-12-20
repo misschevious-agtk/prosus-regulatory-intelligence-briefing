@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-9971ed97ee
+cluster_id: cluster-2026-12-13-6d39e83789
 cluster_size: 7
-cluster_role: sibling
-cluster_canonical_slug: nist-awards-more-than-1-7-million-to-support-cybersecurity-workforce-d
-ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # NIST Awards More Than $1.7 Million to Support Cybersecurity Workforce Development Across 8 States

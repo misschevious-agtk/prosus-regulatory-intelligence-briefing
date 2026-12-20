@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-ef5d5a5961
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: mariah-carey-wins-attorney-s-fees-after-winning-silly-all-i-want-for-c
-ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_id: cluster-2026-12-13-497a1547ee
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Mariah Carey Wins Attorney’s Fees After Winning Silly ‘All I Want For Christmas’ Copyright Suit

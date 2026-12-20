@@ -20,11 +20,11 @@ match_count: 8
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-23f0e6b8d4
+cluster_id: cluster-2026-12-13-ad50b4bae7
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: digital-omnibus-reality-check-83-5-of-access-requests-not-properly-ans
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Digital Omnibus reality check: 83.5% of access requests not properly answered

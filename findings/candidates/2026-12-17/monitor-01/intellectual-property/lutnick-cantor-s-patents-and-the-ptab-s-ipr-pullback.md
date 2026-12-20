@@ -16,11 +16,11 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-949f95764c
-cluster_size: 5
+cluster_id: cluster-2026-12-13-e72c8b858d
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: lutnick-cantor-s-patents-and-the-ptab-s-ipr-pullback
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Lutnick, Cantor’s Patents, and the PTAB’s IPR Pullback

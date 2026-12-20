@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-16-e6a19ac72b
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: donald-trump-may-have-just-dictated-the-worst-written-doj-brief-of-all
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Donald Trump May Have Just Dictated The Worst Written DOJ Brief Of All Time

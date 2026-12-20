@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-3ed98072df
-cluster_size: 4
+cluster_id: cluster-2026-12-13-ed951bf10d
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: pillsbury-is-rethinking-access-to-its-collective-legal-knowledge
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Pillsbury is rethinking access to its collective legal knowledge

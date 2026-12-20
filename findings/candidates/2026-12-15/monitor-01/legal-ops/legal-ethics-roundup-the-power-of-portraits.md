@@ -17,7 +17,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-96c2c51166
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Legal Ethics Roundup: The Power Of Portraits

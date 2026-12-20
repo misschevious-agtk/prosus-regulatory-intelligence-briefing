@@ -22,11 +22,11 @@ entities:
   jurisdiction: US
   matched_alias: WhatsApp
 case_numbers: []
-cluster_id: cluster-2026-12-12-565b34fcba
-cluster_size: 62
+cluster_id: cluster-2026-12-13-e8e3a556c0
+cluster_size: 40
 cluster_role: sibling
 cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp

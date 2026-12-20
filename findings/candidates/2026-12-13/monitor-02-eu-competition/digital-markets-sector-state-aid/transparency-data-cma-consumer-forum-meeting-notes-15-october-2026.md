@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-12-6188a36b0f
-cluster_size: 6
+cluster_id: cluster-2026-12-13-8b7fe0d64b
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: transparency-data-cma-consumer-forum-meeting-notes-15-october-2026
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Transparency data: CMA Consumer Forum meeting notes: 15 October 2026

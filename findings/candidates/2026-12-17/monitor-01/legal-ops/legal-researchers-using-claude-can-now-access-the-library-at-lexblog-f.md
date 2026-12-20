@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-16-2e3e311eb3
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: legal-researchers-using-claude-can-now-access-the-library-at-lexblog-f
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-6c78de6aef
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: when-institutional-knowledge-becomes-a-single-point-of-failure
-ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_id: cluster-2026-12-13-c2175a8dee
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # When Institutional Knowledge Becomes a Single Point of Failure

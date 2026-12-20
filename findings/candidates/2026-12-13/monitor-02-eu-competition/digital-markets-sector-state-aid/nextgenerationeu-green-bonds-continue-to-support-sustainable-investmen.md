@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-12-06d4d03a63
-cluster_size: 8
+cluster_id: cluster-2026-12-13-c3e28af652
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: nextgenerationeu-green-bonds-continue-to-support-sustainable-investmen
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # NextGenerationEU Green Bonds continue to support sustainable investments across Europe

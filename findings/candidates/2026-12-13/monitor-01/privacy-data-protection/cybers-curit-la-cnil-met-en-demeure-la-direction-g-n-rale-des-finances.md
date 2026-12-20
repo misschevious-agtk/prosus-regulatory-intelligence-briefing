@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-12-3333667a84
-cluster_size: 79
+cluster_id: cluster-2026-12-13-576bc22039
+cluster_size: 21
 cluster_role: sibling
-cluster_canonical_slug: newsletter-del-17-giugno-2026-passeggeri-a-mobilit-ridotta-il-garante-
-ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_canonical_slug: la-cnil-inria-le-peren-et-l-anssi-publient-paname-la-librairie-en-sour
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)

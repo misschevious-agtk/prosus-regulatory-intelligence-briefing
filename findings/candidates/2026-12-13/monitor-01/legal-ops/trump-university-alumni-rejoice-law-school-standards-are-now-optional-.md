@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-12-0dcf946578
-cluster_size: 18
-cluster_role: sibling
-cluster_canonical_slug: trump-university-alumni-rejoice-law-school-standards-are-now-optional-
-ranked_at: '2026-12-19T12:57:32+00:00'
+cluster_id: cluster-2026-12-13-f8e3a51bd9
+cluster_size: 11
+cluster_role: canonical
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Trump University Alumni Rejoice! Law School Standards Are Now Optional — See Also

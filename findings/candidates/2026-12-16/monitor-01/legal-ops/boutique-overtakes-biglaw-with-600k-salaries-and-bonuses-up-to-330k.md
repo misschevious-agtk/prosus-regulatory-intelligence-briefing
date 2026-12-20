@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-963f491cf4
 cluster_size: 23
 cluster_role: sibling
 cluster_canonical_slug: biglaw-firm-sweetens-the-deal-for-senior-associates-with-465k-salaries
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # Boutique Overtakes Biglaw With $600K Salaries And Bonuses Up To $330K

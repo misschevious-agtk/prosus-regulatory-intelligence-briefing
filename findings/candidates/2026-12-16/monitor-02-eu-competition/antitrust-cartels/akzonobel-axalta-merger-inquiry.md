@@ -19,10 +19,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-15-bfdb5f31e7
-cluster_size: 96
+cluster_size: 120
 cluster_role: sibling
 cluster_canonical_slug: akzonobel-axalta-merger-inquiry
-ranked_at: '2026-12-19T12:57:32+00:00'
+ranked_at: '2026-12-20T13:03:04+00:00'
 ---
 
 # AkzoNobel / Axalta merger inquiry

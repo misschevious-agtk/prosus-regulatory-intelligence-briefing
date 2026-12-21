@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-13-e8e3a556c0
-cluster_size: 40
+cluster_id: cluster-2026-12-15-f1416dac95
+cluster_size: 18
 cluster_role: sibling
-cluster_canonical_slug: suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-trea
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_canonical_slug: how-to-engage-with-the-cma-s-private-dental-services-market-study
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # BT / TalkTalk merger inquiry

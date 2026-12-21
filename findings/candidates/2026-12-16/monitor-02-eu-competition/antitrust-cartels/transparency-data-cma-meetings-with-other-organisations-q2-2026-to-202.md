@@ -18,9 +18,9 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-16-8a5aa70131
-cluster_size: 15
+cluster_size: 18
 cluster_role: canonical
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Transparency data: CMA: meetings with other organisations, Q2 2026 to 2027

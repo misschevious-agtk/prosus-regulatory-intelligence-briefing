@@ -18,10 +18,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 17
+cluster_size: 221
 cluster_role: sibling
 cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon

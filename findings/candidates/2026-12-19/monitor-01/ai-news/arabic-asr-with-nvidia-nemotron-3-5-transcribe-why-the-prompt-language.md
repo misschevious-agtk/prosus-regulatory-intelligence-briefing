@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-18-872fe11f8f
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters

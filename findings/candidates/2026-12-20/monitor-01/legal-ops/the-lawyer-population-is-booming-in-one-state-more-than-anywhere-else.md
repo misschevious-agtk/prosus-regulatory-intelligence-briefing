@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-f4da752a00
-cluster_size: 5
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: when-the-aba-first-counted-lawyers-there-weren-t-many
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # The Lawyer Population Is Booming In One State More Than Anywhere Else

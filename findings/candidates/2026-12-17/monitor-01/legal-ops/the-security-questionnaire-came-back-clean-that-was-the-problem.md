@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-16-e739ac2007
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-security-questionnaire-came-back-clean-that-was-the-problem
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # The Security Questionnaire Came Back Clean. That Was The Problem.

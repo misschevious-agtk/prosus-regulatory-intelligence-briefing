@@ -24,10 +24,10 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-16-1cf362f271
-cluster_size: 85
+cluster_size: 102
 cluster_role: sibling
 cluster_canonical_slug: google-s-mobile-platform
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Google’s mobile platform

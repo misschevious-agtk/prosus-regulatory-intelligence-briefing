@@ -1,0 +1,42 @@
+---
+date_found: 2026-12-21
+monitor: monitor-01
+domain: ai-news
+source_url: https://openai.com/business/customer-stories/perfectted
+source_publisher: OpenAI blog
+source_date: Thu, 17 Dec 2026 00:00:00 GMT
+source_method: rss
+title: PerfectTed is making AI everyone’s advantage
+matched_keywords:
+- ChatGPT
+- OpenAI
+match_count: 2
+status: candidate
+entities:
+- name: OpenAI
+  type: company
+  jurisdiction: US
+  matched_alias: OpenAI
+case_numbers: []
+cluster_id: cluster-2026-12-15-9477c7ca84
+cluster_size: 156
+cluster_role: sibling
+cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
+ranked_at: '2026-12-21T16:37:24+00:00'
+---
+
+# PerfectTed is making AI everyone’s advantage
+
+**Source:** [OpenAI blog](https://openai.com/business/customer-stories/perfectted)
+**Published:** Thu, 17 Dec 2026 00:00:00 GMT
+**Matched keywords (2):** ChatGPT, OpenAI
+
+## Summary excerpt
+
+Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

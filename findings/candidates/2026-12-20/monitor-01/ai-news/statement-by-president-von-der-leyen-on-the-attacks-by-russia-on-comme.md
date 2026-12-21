@@ -17,10 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-20-1f0e00e990
-cluster_size: 2
-cluster_role: canonical
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_id: cluster-2026-12-17-bd3603fd5b
+cluster_size: 137
+cluster_role: sibling
+ranked_at: '2026-12-21T16:37:24+00:00'
+cluster_canonical_slug: daily-news-17-12-2026
 ---
 
 # Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea

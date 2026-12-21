@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-12-20-3bd42716d7
-cluster_size: 2
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: jordan-joint-statement-by-hr-vp-kallas-and-commissioners-suica-and-lah
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions

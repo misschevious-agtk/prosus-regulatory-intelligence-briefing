@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-53d239a02e
-cluster_size: 4
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: boutique-firm-is-making-spirits-bright-with-bonuses-of-up-to-190k
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Elite Litigation Boutique Makes The Holidays Even Happier With Six-Figure Bonuses

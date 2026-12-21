@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-49081987fb
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: judge-reyes-tees-off-on-trump-again
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Is Trump Bluffing, Or Is It Ignorance? (Or Both?)

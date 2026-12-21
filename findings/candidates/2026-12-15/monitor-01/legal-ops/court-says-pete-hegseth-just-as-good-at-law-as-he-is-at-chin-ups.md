@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-8481a052be
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: court-says-pete-hegseth-just-as-good-at-law-as-he-is-at-chin-ups
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_id: cluster-2026-12-15-e4db311517
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Court Says Pete Hegseth Just As Good At Law As He Is At Chin Ups

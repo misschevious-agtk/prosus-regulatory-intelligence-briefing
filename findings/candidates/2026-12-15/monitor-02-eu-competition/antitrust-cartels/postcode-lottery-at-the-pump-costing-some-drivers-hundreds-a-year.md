@@ -17,11 +17,10 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-13-5ea50c6f7f
-cluster_size: 9
-cluster_role: sibling
-cluster_canonical_slug: postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_id: cluster-2026-12-15-95902e7e53
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Postcode lottery at the pump costing some drivers hundreds a year

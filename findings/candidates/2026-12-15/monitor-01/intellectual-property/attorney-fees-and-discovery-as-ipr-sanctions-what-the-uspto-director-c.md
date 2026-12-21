@@ -21,11 +21,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-13-70d1b9500e
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: attorney-fees-and-discovery-as-ipr-sanctions-what-the-uspto-director-c
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_id: cluster-2026-12-15-34ca17a1d3
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Attorney Fees and Discovery as IPR Sanctions: What the USPTO Director Can Order (OpenSky and PQA v. VLSI)

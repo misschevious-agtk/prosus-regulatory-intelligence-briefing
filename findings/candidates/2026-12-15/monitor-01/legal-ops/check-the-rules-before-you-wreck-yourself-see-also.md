@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-f8e3a51bd9
-cluster_size: 11
+cluster_id: cluster-2026-12-15-12abcffd08
+cluster_size: 2
 cluster_role: sibling
-cluster_canonical_slug: trump-university-alumni-rejoice-law-school-standards-are-now-optional-
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_canonical_slug: missouri-governor-wants-to-consider-suing-quinn-emanuel-after-100-mill
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Check The Rules Before You Wreck Yourself — See Also

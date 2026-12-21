@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-13-3815d309d9
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: uspto-introduces-new-improved-beta-search-site-on-homepage
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_id: cluster-2026-12-15-47d00a1b50
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # USPTO introduces new, improved beta search site on homepage

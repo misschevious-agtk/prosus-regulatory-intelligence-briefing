@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-a339881cd7
-cluster_size: 180
+cluster_id: cluster-2026-12-15-508443df7a
+cluster_size: 20
 cluster_role: sibling
-cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_canonical_slug: jason-boehmig-on-building-agi-for-law-at-openai
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI

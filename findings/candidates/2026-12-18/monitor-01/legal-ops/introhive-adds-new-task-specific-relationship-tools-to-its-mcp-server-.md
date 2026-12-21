@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-611a1bc51d
+cluster_id: cluster-2026-12-15-f582eaab8d
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot

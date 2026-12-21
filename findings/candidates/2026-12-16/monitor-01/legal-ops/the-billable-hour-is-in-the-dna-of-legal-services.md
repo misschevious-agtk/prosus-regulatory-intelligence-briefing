@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-c10e1ab5b3
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: the-billable-hour-is-becoming-an-r-d-currency
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # The Billable Hour Is In The DNA Of Legal Services

@@ -18,9 +18,9 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-12-17-bd3603fd5b
-cluster_size: 142
+cluster_size: 137
 cluster_role: sibling
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 cluster_canonical_slug: daily-news-17-12-2026
 ---
 

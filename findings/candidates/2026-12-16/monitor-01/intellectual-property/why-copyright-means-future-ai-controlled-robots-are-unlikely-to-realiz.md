@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-15-963f491cf4
-cluster_size: 23
+cluster_size: 26
 cluster_role: sibling
 cluster_canonical_slug: biglaw-firm-sweetens-the-deal-for-senior-associates-with-465k-salaries
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Why Copyright Means Future AI-Controlled Robots Are Unlikely To Realize Their Full Potential

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-17-56e597b4ea
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: ex-proskauer-partner-calls-his-firing-a-bait-and-switch
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Ex-Proskauer Partner Calls His Firing A ‘Bait And Switch’

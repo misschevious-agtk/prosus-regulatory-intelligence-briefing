@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-d3dbd3e132
-cluster_size: 5
+cluster_id: cluster-2026-12-15-e02e83f8fc
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: is-the-itc-constitutional-after-jarkesy-njoy-s-challenge-to-section-33
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Is the ITC Constitutional After Jarkesy? NJOY’s Challenge to Section 337 Patent Cases

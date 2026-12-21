@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-336011e563
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Qodo reviews code 1.5x as fast with 50% fewer tokens

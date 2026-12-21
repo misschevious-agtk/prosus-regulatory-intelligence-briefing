@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-17-a7898e9216
-cluster_size: 209
+cluster_id: cluster-2026-12-15-6e9e446a84
+cluster_size: 6
 cluster_role: sibling
-cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_canonical_slug: how-many-patent-attorneys-and-patent-agents-are-active-at-the-uspto-ab
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # How Many Patent Attorneys and Patent Agents Are Active at the USPTO? About 18,900 in 2024

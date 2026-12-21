@@ -20,10 +20,10 @@ entities:
   matched_alias: AWS
 case_numbers: []
 cluster_id: cluster-2026-12-18-790cacd2b4
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: damages-experts-must-explain-the-floor-of-a-bargaining-split-kove-v-aw
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Damages Experts Must Explain the Floor of a Bargaining Split: Kove v. AWS

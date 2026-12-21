@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-16-b771f7bf40
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: everyday-i-m-hustlin-harvard-law-professor-edition
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Everyday I’m Hustlin’: Harvard Law Professor Edition

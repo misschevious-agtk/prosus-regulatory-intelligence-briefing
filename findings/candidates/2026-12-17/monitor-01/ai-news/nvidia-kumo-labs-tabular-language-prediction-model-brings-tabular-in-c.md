@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-3b454f19dc
-cluster_size: 17
+cluster_id: cluster-2026-12-15-ca2aa39747
+cluster_size: 19
 cluster_role: sibling
 cluster_canonical_slug: granite-docling-v2-compact-vision-language-models-for-end-to-end-docum
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs

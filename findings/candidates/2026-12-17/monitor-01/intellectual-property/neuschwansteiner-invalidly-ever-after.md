@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-13-640b79e44c
+cluster_id: cluster-2026-12-15-a4609023e7
 cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: neuschwansteiner-invalidly-ever-after
-ranked_at: '2026-12-20T13:03:04+00:00'
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # Neuschwansteiner – Invalidly ever after

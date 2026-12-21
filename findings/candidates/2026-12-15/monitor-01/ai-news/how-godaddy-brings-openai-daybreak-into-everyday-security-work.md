@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-13-6079fb5180
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: how-godaddy-brings-openai-daybreak-into-everyday-security-work
-ranked_at: '2026-12-20T13:03:04+00:00'
+cluster_id: cluster-2026-12-15-e3499a190f
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-21T16:37:24+00:00'
 ---
 
 # How GoDaddy brings OpenAI Daybreak into everyday security work

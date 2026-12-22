@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-367d56e9e2
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: how-appealing-weekly-roundup
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # How Appealing Weekly Roundup

@@ -32,9 +32,9 @@ entities:
   matched_alias: FTC
 case_numbers: []
 cluster_id: cluster-2026-12-15-feac604ca6
-cluster_size: 7
+cluster_size: 8
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # US Supreme Court just blew up EU-US Data Transfers

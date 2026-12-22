@@ -18,9 +18,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 221
+cluster_size: 254
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon

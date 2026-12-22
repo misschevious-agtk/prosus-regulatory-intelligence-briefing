@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-16-0593902a9a
 cluster_size: 60
 cluster_role: sibling
 cluster_canonical_slug: out-of-hours-veterinary-businesses-tell-the-cma-you-re-complying-with-
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Out-of-hours veterinary businesses: tell the CMA you're complying with the Veterinary Services Market Investigation Order 2026

@@ -28,9 +28,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-15-57dfa267d7
-cluster_size: 7
+cluster_size: 8
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Data Protection Day: 5 misconceptions about data protection, debunked

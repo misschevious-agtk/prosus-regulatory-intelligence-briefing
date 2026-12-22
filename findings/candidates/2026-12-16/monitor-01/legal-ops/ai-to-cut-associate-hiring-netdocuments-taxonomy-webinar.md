@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-16-426d8ea6e7
-cluster_size: 4
+cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +

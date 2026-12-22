@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-15-8871a3a260
-cluster_size: 13
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: state-of-open-source-on-hugging-face-fall-2026
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Hugging Face Memo Series

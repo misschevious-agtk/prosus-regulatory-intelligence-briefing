@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-17-0f8e7bfbc8
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: putting-james-comey-in-prison-the-doj-s-select-your-own-misadventure
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure

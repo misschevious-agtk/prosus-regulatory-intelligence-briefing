@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-130b09ba4e
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: kirkland-warns-companies-to-beware-anyone-claiming-to-be-from-kirkland
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Kirkland Warns Companies To Beware Anyone ‘Claiming To Be From Kirkland & Ellis’… Good Advice!

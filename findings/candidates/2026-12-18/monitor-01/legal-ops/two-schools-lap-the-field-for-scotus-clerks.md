@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-17-7fa0308b15
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: two-schools-lap-the-field-for-scotus-clerks
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Two Schools Lap The Field For SCOTUS Clerks

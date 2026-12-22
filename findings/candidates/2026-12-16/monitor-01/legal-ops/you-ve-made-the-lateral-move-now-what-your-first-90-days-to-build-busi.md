@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-55a170fed7
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: you-ve-made-the-lateral-move-now-what-your-first-90-days-to-build-busi
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # You’ve Made The Lateral Move. Now What? Your First 90 Days To Build Business At Your New Firm

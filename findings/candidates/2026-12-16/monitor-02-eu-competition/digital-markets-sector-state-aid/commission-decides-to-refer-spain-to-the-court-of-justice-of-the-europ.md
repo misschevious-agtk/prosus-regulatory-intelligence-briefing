@@ -22,10 +22,10 @@ entities:
   matched_alias: Court of Justice
 case_numbers: []
 cluster_id: cluster-2026-12-17-bd3603fd5b
-cluster_size: 137
+cluster_size: 154
 cluster_role: sibling
 cluster_canonical_slug: daily-news-17-12-2026
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions

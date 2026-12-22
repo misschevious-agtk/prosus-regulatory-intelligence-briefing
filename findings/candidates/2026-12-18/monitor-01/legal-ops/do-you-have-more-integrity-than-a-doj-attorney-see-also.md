@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-17-9d8d0de893
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: do-you-have-more-integrity-than-a-doj-attorney-see-also
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Do You Have More Integrity Than A DOJ Attorney? — See Also

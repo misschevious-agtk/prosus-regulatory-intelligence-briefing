@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-19-7acf2d87fb
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: eu-and-united-kingdom-agree-2027-fishing-opportunities-worth-more-than
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers

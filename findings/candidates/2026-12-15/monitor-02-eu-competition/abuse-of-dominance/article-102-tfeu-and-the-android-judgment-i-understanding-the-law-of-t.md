@@ -25,9 +25,9 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-15-98e11dc4ae
-cluster_size: 14
+cluster_size: 16
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Article 102 TFEU and the Android judgment (I): understanding the law of the exceptional (and the exceptional within the exceptional)

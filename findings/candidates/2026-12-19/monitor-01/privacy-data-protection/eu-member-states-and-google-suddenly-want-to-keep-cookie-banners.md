@@ -34,10 +34,10 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-15-8e1d4ffecf
-cluster_size: 7
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: eu-member-states-and-google-suddenly-want-to-keep-cookie-banners
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # EU Member States (and Google) suddenly want to keep cookie banners!

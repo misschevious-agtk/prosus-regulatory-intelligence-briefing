@@ -18,7 +18,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-f20d0420f8
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Check the Chain of Title Before Filing Suit

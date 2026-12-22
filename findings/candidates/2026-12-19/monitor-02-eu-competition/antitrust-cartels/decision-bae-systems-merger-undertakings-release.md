@@ -18,9 +18,9 @@ entities:
   matched_alias: Competition and Markets Authority
 case_numbers: []
 cluster_id: cluster-2026-12-19-457e888cdb
-cluster_size: 3
+cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Decision: BAE Systems merger undertakings release

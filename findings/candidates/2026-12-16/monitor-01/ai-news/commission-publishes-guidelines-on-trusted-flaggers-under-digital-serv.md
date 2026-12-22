@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-16-c79ecc4a41
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: commission-publishes-guidelines-on-trusted-flaggers-under-digital-serv
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Commission publishes guidelines on trusted flaggers under Digital Services Act

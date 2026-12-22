@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-533f390d89
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: law-student-one-semester-from-his-j-d-killed-on-birthday-trip
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Law Student One Semester From His J.D. Killed On Birthday Trip

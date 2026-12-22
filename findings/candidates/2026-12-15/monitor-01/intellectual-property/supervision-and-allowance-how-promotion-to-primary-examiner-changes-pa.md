@@ -17,7 +17,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-809b01977c
 cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Supervision and Allowance: How Promotion to Primary Examiner Changes Patent Grant Rates

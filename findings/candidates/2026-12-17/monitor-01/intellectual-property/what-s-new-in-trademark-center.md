@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-16-d7dc520622
-cluster_size: 14
+cluster_size: 17
 cluster_role: sibling
 cluster_canonical_slug: trademark-center-and-ttab-center-temporarily-unavailable
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # What’s new in Trademark Center

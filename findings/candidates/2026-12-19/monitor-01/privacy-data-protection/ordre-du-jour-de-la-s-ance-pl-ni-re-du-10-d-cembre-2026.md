@@ -18,10 +18,10 @@ entities:
   matched_alias: Commission Nationale de l'Informatique
 case_numbers: []
 cluster_id: cluster-2026-12-15-6be57e5219
-cluster_size: 20
+cluster_size: 22
 cluster_role: sibling
 cluster_canonical_slug: la-cnil-inria-le-peren-et-l-anssi-publient-paname-la-librairie-en-sour
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 10 décembre 2026

@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-2be368e091
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # DHS General Counsel Somehow Makes Botched Judge Leak Accusation Even Worse

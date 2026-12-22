@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-df98f77087
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Ken Crutchfield: Is BigLaw Too Big To Fail? Are Other Firms Vulnerable After the Weil Wind-Down?

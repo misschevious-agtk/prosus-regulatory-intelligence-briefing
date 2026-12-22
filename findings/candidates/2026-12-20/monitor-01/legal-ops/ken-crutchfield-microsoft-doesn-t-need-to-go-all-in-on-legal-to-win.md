@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-18-b7a710cf79
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: ken-crutchfield-microsoft-doesn-t-need-to-go-all-in-on-legal-to-win
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Ken Crutchfield: Microsoft Doesn’t Need to Go All-In on Legal to Win

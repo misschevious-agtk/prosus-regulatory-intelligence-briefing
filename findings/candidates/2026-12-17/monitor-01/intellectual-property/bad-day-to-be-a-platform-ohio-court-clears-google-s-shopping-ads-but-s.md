@@ -21,10 +21,10 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 221
+cluster_size: 254
 cluster_role: sibling
 cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Bad day to be a platform? Ohio court clears Google’s Shopping Ads but sends Amazon’s print-on-demand service to the jury

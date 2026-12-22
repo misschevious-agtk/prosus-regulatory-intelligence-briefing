@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-15-2d32ba97f0
 cluster_size: 9
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques

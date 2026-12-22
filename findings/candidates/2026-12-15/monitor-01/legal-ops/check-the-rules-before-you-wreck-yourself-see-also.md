@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-15-12abcffd08
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: missouri-governor-wants-to-consider-suing-quinn-emanuel-after-100-mill
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Check The Rules Before You Wreck Yourself — See Also

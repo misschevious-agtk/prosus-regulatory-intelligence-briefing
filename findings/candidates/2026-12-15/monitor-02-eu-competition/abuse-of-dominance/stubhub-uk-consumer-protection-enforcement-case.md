@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-15-204f2c02fe
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: stubhub-uk-consumer-protection-enforcement-case
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # StubHub UK: consumer protection enforcement case

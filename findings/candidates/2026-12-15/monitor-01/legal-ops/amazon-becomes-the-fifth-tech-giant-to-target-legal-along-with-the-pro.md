@@ -21,9 +21,9 @@ entities:
   matched_alias: AWS
 case_numbers: []
 cluster_id: cluster-2026-12-15-16aaca7ed6
-cluster_size: 7
+cluster_size: 8
 cluster_role: canonical
-ranked_at: '2026-12-21T16:37:24+00:00'
+ranked_at: '2026-12-22T14:48:11+00:00'
 ---
 
 # Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day

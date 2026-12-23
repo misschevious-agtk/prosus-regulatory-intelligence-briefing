@@ -18,11 +18,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-15-2d32ba97f0
-cluster_size: 9
+cluster_id: cluster-2026-12-16-a8bc2940ae
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: journ-e-rgpd-poitiers-des-changes-au-c-ur-des-enjeux-num-riques
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques

@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-bca28d3f00
+cluster_id: cluster-2026-12-16-e107ebc391
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: aba-website-goes-down-due-to-ai-powered-attacks
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # ABA Website Goes Down Due to AI-Powered Attacks

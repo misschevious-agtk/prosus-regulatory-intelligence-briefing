@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-16-0593902a9a
 cluster_size: 60
 cluster_role: canonical
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Out-of-hours veterinary businesses: tell the CMA you're complying with the Veterinary Services Market Investigation Order 2026

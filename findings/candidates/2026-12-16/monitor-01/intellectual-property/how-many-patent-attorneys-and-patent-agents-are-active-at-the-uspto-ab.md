@@ -19,11 +19,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-15-6e9e446a84
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: how-many-patent-attorneys-and-patent-agents-are-active-at-the-uspto-ab
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-f90f16437c
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # How Many Patent Attorneys and Patent Agents Are Active at the USPTO? About 18,900 in 2024

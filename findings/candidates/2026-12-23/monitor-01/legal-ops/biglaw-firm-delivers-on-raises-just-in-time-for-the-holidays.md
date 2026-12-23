@@ -1,0 +1,37 @@
+---
+date_found: 2026-12-23
+monitor: monitor-01
+domain: legal-ops
+source_url: https://abovethelaw.com/2026/12/biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays/
+source_publisher: Above the Law
+source_date: Mon, 21 Dec 2026 15:42:00 +0000
+source_method: rss
+title: Biglaw Firm Delivers On Raises Just In Time For The Holidays
+matched_keywords:
+- Above the Law
+match_count: 1
+status: candidate
+entities: []
+case_numbers: []
+cluster_id: cluster-2026-12-21-546de4d24b
+cluster_size: 13
+cluster_role: sibling
+cluster_canonical_slug: biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays
+ranked_at: '2026-12-23T14:40:25+00:00'
+---
+
+# Biglaw Firm Delivers On Raises Just In Time For The Holidays
+
+**Source:** [Above the Law](https://abovethelaw.com/2026/12/biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays/)
+**Published:** Mon, 21 Dec 2026 15:42:00 +0000
+**Matched keywords (1):** Above the Law
+
+## Summary excerpt
+
+More money is on the way for associates at this global law firm. The post Biglaw Firm Delivers On Raises Just In Time For The Holidays appeared first on Above the Law .
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

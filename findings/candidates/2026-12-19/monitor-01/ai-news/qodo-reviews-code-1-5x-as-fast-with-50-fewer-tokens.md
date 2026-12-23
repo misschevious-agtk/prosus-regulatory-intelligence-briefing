@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-336011e563
-cluster_size: 4
+cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Qodo reviews code 1.5x as fast with 50% fewer tokens

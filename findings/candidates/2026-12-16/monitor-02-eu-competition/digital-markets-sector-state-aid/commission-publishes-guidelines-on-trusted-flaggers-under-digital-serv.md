@@ -23,7 +23,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-16-c79ecc4a41
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Commission publishes guidelines on trusted flaggers under Digital Services Act

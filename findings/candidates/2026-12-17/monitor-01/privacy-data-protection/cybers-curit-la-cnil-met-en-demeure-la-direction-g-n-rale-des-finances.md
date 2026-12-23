@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-15-6be57e5219
-cluster_size: 22
+cluster_id: cluster-2026-12-16-8b0597f34c
+cluster_size: 21
 cluster_role: sibling
 cluster_canonical_slug: la-cnil-inria-le-peren-et-l-anssi-publient-paname-la-librairie-en-sour
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)

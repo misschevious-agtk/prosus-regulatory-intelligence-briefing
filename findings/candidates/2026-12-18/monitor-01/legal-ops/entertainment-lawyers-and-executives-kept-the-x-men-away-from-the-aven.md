@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-17-66c45c7896
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: entertainment-lawyers-and-executives-kept-the-x-men-away-from-the-aven
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Entertainment Lawyers And Executives Kept The X-Men Away From The Avengers Until Now

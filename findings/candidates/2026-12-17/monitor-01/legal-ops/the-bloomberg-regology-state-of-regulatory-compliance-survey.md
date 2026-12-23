@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-16-bbe3104a64
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-bloomberg-regology-state-of-regulatory-compliance-survey
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # The Bloomberg Regology State Of Regulatory Compliance Survey

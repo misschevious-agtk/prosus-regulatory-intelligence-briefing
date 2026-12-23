@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-963f491cf4
-cluster_size: 29
-cluster_role: sibling
-cluster_canonical_slug: biglaw-firm-sweetens-the-deal-for-senior-associates-with-465k-salaries
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-9419581103
+cluster_size: 30
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # The Biglaw Merger Machine Is Coming For New York

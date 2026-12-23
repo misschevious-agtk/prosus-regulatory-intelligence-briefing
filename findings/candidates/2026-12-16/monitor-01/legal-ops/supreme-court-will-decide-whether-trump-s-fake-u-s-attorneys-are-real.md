@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-32ff8fa5f0
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: supreme-court-will-decide-whether-trump-s-fake-u-s-attorneys-are-real
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-6f2b5f6298
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Supreme Court Will Decide Whether Trump’s Fake U.S. Attorneys Are Real

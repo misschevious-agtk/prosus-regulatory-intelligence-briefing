@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-508443df7a
-cluster_size: 22
+cluster_id: cluster-2026-12-16-0914ba2e58
+cluster_size: 19
 cluster_role: sibling
 cluster_canonical_slug: jason-boehmig-on-building-agi-for-law-at-openai
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Proof That AI Is Changing How Inhouse Lawyers Work

@@ -23,11 +23,10 @@ entities:
   jurisdiction: US
   matched_alias: Anthropic
 case_numbers: []
-cluster_id: cluster-2026-12-15-9477c7ca84
-cluster_size: 178
-cluster_role: sibling
-cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-38663b8bb1
+cluster_size: 181
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Joint statement from OpenAI and Anthropic on recent advances in cryptography

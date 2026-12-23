@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-18-406e9ed4d9
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # An Illinois Judge Throws The AI Baby Out With The Bathwater

@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-21-546de4d24b
-cluster_size: 5
+cluster_size: 13
 cluster_role: canonical
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Biglaw Firm Delivers On Raises Just In Time For The Holidays

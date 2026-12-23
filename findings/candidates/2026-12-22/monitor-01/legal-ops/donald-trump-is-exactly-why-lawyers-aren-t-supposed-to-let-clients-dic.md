@@ -26,7 +26,7 @@ cluster_id: cluster-2026-12-21-7d5e3b8d71
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: donald-trump-is-exactly-why-lawyers-aren-t-supposed-to-let-clients-dic
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Donald Trump Is Exactly Why Lawyers Aren’t Supposed To Let Clients Dictate Briefs — See Generally

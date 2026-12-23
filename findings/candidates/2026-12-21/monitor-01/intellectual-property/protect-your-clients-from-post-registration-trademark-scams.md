@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-d7dc520622
-cluster_size: 17
+cluster_id: cluster-2026-12-23-70abd57593
+cluster_size: 21
 cluster_role: sibling
-cluster_canonical_slug: trademark-center-and-ttab-center-temporarily-unavailable
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_canonical_slug: thanks-uspto-florida-mortgage-firms-in-legal-battle-over-completely-de
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Protect your clients from post-registration trademark scams

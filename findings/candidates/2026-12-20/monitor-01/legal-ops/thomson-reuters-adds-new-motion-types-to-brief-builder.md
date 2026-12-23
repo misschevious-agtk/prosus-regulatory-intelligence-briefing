@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-c4799f9881
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: thomson-reuters-adds-new-motion-types-to-brief-builder
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Thomson Reuters Adds New Motion Types to Brief Builder

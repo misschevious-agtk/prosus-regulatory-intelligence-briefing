@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-22-7184410d44
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: statement-by-the-commission-on-the-adoption-by-the-us-congress-of-the-
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Statement by the Commission on the adoption by the US Congress of the MATCH Act

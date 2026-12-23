@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-70ed93811a
-cluster_size: 3
+cluster_id: cluster-2026-12-16-b265b2f337
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-radeon
-ranked_at: '2026-12-22T14:48:11+00:00'
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon

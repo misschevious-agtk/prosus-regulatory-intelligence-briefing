@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-49081987fb
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: judge-reyes-tees-off-on-trump-again
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-004cd7927e
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Is Trump Bluffing, Or Is It Ignorance? (Or Both?)

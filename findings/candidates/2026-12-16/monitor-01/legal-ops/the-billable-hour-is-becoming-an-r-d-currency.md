@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-c10e1ab5b3
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: the-billable-hour-is-becoming-an-r-d-currency
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-390c9112f4
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # The Billable Hour Is Becoming An R&D Currency

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-15-ca2aa39747
-cluster_size: 22
-cluster_role: sibling
-cluster_canonical_slug: granite-docling-v2-compact-vision-language-models-for-end-to-end-docum
-ranked_at: '2026-12-22T14:48:11+00:00'
+cluster_id: cluster-2026-12-16-97723b27da
+cluster_size: 24
+cluster_role: canonical
+ranked_at: '2026-12-23T14:40:25+00:00'
 ---
 
 # Building Robust and Domain-Adapted Tabular Foundation Models

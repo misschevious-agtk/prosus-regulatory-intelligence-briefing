@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-23",
+  "total_candidates": 312,
+  "per_domain": {
+    "monitor-01/ai-news": 73,
+    "monitor-01/intellectual-property": 51,
+    "monitor-01/legal-ops": 66,
+    "monitor-01/privacy-data-protection": 46,
+    "monitor-02-eu-competition/abuse-of-dominance": 23,
+    "monitor-02-eu-competition/antitrust-cartels": 23,
+    "monitor-02-eu-competition/digital-markets-sector-state-aid": 29,
+    "monitor-02-eu-competition/merger-control-fdi": 1
+  },
+  "per_source": {
+    "NIST news (filtered for AI in script)": 26,
+    "European Commission press": 20,
+    "Hugging Face blog": 9,
+    "OpenAI blog": 22,
+    "AI Snake Oil": 4,
+    "Import AI (Jack Clark)": 2,
+    "IPKat blog": 11,
+    "WIPO news": 9,
+    "USPTO news": 19,
+    "Patently-O": 10,
+    "TechDirt copyright": 2,
+    "LawSites (Bob Ambrogi)": 30,
+    "Above the Law": 29,
+    "Artificial Lawyer": 7,
+    "CNIL actualités [FR]": 9,
+    "noyb news": 30,
+    "Garante per la protezione dei dati personali [IT]": 7,
+    "CMA news": 56,
+    "Chillin'Competition": 6,
+    "Kluwer Competition Law Blog": 4
+  },
+  "clusters": [
+    {
+      "id": "",
+      "size": 252,
+      "canonical_title": ""
+    },
+    {
+      "id": "",
+      "size": 181,
+      "canonical_title": ""
+    },
+    {
+      "id": "",
+      "size": 180,
+      "canonical_title": ""
+    },
+    {
+      "id": "",
+      "size": 152,
+      "canonical_title": ""
+    },
+    {
+      "id": "",
+      "size": 128,
+      "canonical_title": ""
+    }
+  ],
+  "top_titles": {
+    "monitor-01": [
+      {
+        "title": "Data Protection Day: 5 misconceptions about data protection, debunked",
+        "source": "noyb news",
+        "match_count": 16,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "Annual Report 2025 out now!",
+        "source": "noyb news",
+        "match_count": 14,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "EU Member States (and Google) suddenly want to keep cookie banners!",
+        "source": "noyb news",
+        "match_count": 13,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "AI training platform Outlier illegally surveils European platform workers",
+        "source": "noyb news",
+        "match_count": 13,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "AI: EU Member States approve “digital expropriation” for AI companies",
+        "source": "noyb news",
+        "match_count": 12,
+        "cluster_role": "sibling"
+      }
+    ],
+    "monitor-02-eu-competition": [
+      {
+        "title": "Article 102 TFEU and the Android judgment (I): understanding the law of the exceptional (and the exceptional within the exceptional)",
+        "source": "Chillin'Competition",
+        "match_count": 4,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "Google’s mobile platform",
+        "source": "CMA news",
+        "match_count": 3,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "Apple’s mobile platform",
+        "source": "CMA news",
+        "match_count": 3,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "A Dawn Raid by Email? The Limits of the Commission’s Digital Investigations After Meta",
+        "source": "Kluwer Competition Law Blog",
+        "match_count": 2,
+        "cluster_role": "sibling"
+      },
+      {
+        "title": "One platform, eight million stories: the similarity analysis in the Dutch collective action of SOMI against X",
+        "source": "Kluwer Competition Law Blog",
+        "match_count": 2,
+        "cluster_role": "sibling"
+      }
+    ]
+  },
+  "broken_feed_sources": [],
+  "top_entities": [
+    {
+      "name": "Competition and Markets Authority",
+      "count": 55
+    },
+    {
+      "name": "European Commission",
+      "count": 29
+    },
+    {
+      "name": "OpenAI",
+      "count": 21
+    },
+    {
+      "name": "Alphabet / Google",
+      "count": 17
+    },
+    {
+      "name": "United States Patent and Trademark Office",
+      "count": 16
+    },
+    {
+      "name": "Commission Nationale de l'Informatique et des Libertés",
+      "count": 10
+    },
+    {
+      "name": "World Intellectual Property Organization",
+      "count": 9
+    },
+    {
+      "name": "Garante per la protezione dei dati personali",
+      "count": 7
+    },
+    {
+      "name": "Court of Justice of the European Union",
+      "count": 7
+    },
+    {
+      "name": "Department of Justice",
+      "count": 6
+    }
+  ]
+}

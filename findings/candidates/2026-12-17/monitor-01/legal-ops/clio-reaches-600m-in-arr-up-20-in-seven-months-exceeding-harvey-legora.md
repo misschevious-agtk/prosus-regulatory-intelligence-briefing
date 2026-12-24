@@ -16,9 +16,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-17-ea2309d17a
-cluster_size: 7
+cluster_size: 8
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders

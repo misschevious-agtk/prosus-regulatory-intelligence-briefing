@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 252
+cluster_id: cluster-2026-12-17-a677d4efe6
+cluster_size: 9
 cluster_role: sibling
-cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_canonical_slug: federal-trademark-searching-overview
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Experienced practitioners: Trademark expungement and reexamination petitions

@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-20-3bd42716d7
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions

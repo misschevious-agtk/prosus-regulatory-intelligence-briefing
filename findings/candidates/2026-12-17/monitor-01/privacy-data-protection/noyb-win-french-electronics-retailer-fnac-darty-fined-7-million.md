@@ -20,11 +20,10 @@ match_count: 8
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-449ec579c1
+cluster_id: cluster-2026-12-17-9fa3c2c852
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: noyb-win-french-electronics-retailer-fnac-darty-fined-7-million
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # noyb win: French electronics retailer Fnac Darty fined €7 million

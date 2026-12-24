@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-17-0f8e7bfbc8
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-18-768951127c
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: biglaw-merger-mania-has-officially-reached-the-big-easy
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Biglaw Merger Mania Has Officially Reached The Big Easy

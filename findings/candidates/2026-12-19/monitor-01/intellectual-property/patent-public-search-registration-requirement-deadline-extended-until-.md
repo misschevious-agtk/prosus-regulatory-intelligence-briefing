@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 252
+cluster_id: cluster-2026-12-17-a7898e9216
+cluster_size: 117
 cluster_role: sibling
-cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Patent Public Search: Registration requirement deadline extended until further notice

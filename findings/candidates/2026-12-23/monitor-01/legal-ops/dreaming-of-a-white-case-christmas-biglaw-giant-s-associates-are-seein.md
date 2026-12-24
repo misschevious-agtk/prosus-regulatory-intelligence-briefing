@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-21-546de4d24b
-cluster_size: 13
+cluster_size: 19
 cluster_role: sibling
 cluster_canonical_slug: biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Dreaming Of A White (& Case) Christmas: Biglaw Giant’s Associates Are Seeing Green

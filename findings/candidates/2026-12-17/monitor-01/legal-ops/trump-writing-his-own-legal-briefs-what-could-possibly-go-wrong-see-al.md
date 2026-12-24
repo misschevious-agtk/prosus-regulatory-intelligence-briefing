@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-16-e6a19ac72b
-cluster_size: 4
+cluster_id: cluster-2026-12-17-b5f6af5aa7
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: donald-trump-may-have-just-dictated-the-worst-written-doj-brief-of-all
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Trump Writing His Own Legal Briefs? What Could Possibly Go Wrong? — See Also

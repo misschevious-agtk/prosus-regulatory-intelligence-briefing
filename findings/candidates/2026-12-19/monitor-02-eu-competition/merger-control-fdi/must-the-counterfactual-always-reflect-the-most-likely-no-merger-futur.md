@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-789be2f7d7
-cluster_size: 5
+cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Must the Counterfactual Always Reflect the Most Likely No-Merger Future? Lessons from Booking/eTraveli

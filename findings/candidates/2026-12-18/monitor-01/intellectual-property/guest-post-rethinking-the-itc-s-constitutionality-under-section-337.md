@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-3d35f8d15d
-cluster_size: 6
+cluster_id: cluster-2026-12-17-5514de6749
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: guest-post-rethinking-the-itc-s-constitutionality-under-section-337
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Guest Post: Rethinking the ITC’s Constitutionality Under Section 337

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 252
-cluster_role: sibling
-cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_id: cluster-2026-12-17-4cc7be954b
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Trademark Basics Boot Camp, Module 7: Keeping your registration alive

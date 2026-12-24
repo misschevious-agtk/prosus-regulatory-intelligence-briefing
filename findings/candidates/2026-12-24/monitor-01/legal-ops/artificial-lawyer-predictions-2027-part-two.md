@@ -1,0 +1,37 @@
+---
+date_found: 2026-12-24
+monitor: monitor-01
+domain: legal-ops
+source_url: https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/
+source_publisher: Artificial Lawyer
+source_date: Wed, 16 Dec 2026 07:42:30 +0000
+source_method: rss
+title: Artificial Lawyer Predictions 2027 – Part Two
+matched_keywords:
+- Artificial Lawyer
+match_count: 1
+status: candidate
+entities: []
+case_numbers: []
+cluster_id: cluster-2026-12-17-3c15f4094d
+cluster_size: 21
+cluster_role: sibling
+cluster_canonical_slug: artificial-lawyer-predictions-2027-part-one
+ranked_at: '2026-12-24T14:39:53+00:00'
+---
+
+# Artificial Lawyer Predictions 2027 – Part Two
+
+**Source:** [Artificial Lawyer](https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/)
+**Published:** Wed, 16 Dec 2026 07:42:30 +0000
+**Matched keywords (1):** Artificial Lawyer
+
+## Summary excerpt
+
+Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what ...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

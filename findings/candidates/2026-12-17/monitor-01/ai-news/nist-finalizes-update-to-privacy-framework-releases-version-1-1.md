@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-ba42ccee3f
+cluster_id: cluster-2026-12-17-6daee682ad
 cluster_size: 16
-cluster_role: sibling
-cluster_canonical_slug: nist-finalizes-update-to-privacy-framework-releases-version-1-1
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # NIST Finalizes Update to Privacy Framework, Releases Version 1.1

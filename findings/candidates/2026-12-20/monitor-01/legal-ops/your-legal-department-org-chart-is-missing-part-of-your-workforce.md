@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-b65c31e7b5
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: your-legal-department-org-chart-is-missing-part-of-your-workforce
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Your Legal Department Org Chart Is Missing Part of Your Workforce

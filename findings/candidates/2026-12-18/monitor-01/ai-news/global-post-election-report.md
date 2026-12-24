@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-16-38663b8bb1
-cluster_size: 181
+cluster_id: cluster-2026-12-17-b2885f44c2
+cluster_size: 171
 cluster_role: sibling
 cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Global post-election report

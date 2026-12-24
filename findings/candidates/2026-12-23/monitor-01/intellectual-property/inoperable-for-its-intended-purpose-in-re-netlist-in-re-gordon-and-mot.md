@@ -16,10 +16,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-20-5a7e191dc1
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: inoperable-for-its-intended-purpose-in-re-netlist-in-re-gordon-and-mot
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Inoperable for Its Intended Purpose: In re Netlist, In re Gordon and Motivation to Combine

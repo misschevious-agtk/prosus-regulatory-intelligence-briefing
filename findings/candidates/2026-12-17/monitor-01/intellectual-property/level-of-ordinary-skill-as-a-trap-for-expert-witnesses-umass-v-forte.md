@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-fd1a9dfc53
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: level-of-ordinary-skill-as-a-trap-for-expert-witnesses-umass-v-forte
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_id: cluster-2026-12-17-0306ab41e4
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Level of Ordinary Skill as a Trap for Expert Witnesses: UMass v. Forte

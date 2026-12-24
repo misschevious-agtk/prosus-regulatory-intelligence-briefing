@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-f1dd199d85
-cluster_size: 3
+cluster_id: cluster-2026-12-17-e964447247
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-in-house-view-750-law-dep-t-leaders-talk-billing-tech-and-insourci
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing

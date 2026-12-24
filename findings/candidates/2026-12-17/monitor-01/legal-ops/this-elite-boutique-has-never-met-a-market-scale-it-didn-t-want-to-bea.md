@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-eaf9a323f2
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: this-elite-boutique-has-never-met-a-market-scale-it-didn-t-want-to-bea
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_id: cluster-2026-12-17-467b0e7a42
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # This Elite Boutique Has Never Met A Market Scale It Didn’t Want To Beat

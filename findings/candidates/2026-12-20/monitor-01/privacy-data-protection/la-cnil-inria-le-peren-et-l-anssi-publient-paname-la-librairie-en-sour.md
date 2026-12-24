@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-16-8b0597f34c
-cluster_size: 21
+cluster_id: cluster-2026-12-17-aafac43533
+cluster_size: 20
 cluster_role: sibling
 cluster_canonical_slug: la-cnil-inria-le-peren-et-l-anssi-publient-paname-la-librairie-en-sour
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA

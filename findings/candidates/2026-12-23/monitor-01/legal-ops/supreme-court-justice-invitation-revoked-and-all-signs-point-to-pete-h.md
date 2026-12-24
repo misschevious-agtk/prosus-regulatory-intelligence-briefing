@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-22-b6cf60398a
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: supreme-court-justice-invitation-revoked-and-all-signs-point-to-pete-h
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Supreme Court Justice Invitation Revoked And All Signs Point To Pete Hegseth

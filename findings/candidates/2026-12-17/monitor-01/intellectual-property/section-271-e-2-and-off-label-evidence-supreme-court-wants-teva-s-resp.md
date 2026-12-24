@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-6566d7efeb
+cluster_id: cluster-2026-12-17-57b8941e84
 cluster_size: 16
-cluster_role: sibling
-cluster_canonical_slug: a-bitter-pill-to-swallow-high-court-confirms-formulation-patents-ineli
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Section 271(e)(2) and Off-Label Evidence: Supreme Court Wants Teva’s Response in Corcept

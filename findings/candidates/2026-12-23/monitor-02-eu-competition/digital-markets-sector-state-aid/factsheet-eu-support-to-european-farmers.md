@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2026-12-17-bd3603fd5b
-cluster_size: 152
+cluster_size: 136
 cluster_role: sibling
 cluster_canonical_slug: daily-news-17-12-2026
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Factsheet: EU support to European farmers

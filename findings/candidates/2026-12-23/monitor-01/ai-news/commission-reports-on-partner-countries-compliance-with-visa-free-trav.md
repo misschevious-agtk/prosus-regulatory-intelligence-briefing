@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-23-ac9bb711d8
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Commission reports on partner countries' compliance with visa-free travel requirements

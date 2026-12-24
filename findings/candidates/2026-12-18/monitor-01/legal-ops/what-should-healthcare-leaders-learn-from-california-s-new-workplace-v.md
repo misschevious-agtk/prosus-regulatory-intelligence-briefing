@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-18-b0fd6aecf8
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # What Should Healthcare Leaders Learn From California’s New Workplace Violence Law?

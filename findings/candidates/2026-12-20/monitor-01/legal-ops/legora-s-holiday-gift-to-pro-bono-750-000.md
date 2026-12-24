@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-17607b9ca3
+cluster_id: cluster-2026-12-17-b1cd341562
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: legora-s-holiday-gift-to-pro-bono-750-000
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Legora’s Holiday Gift to Pro Bono: $750,000

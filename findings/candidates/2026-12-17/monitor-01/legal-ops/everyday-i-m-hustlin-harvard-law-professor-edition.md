@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-b771f7bf40
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: everyday-i-m-hustlin-harvard-law-professor-edition
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_id: cluster-2026-12-17-2028490677
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Everyday I’m Hustlin’: Harvard Law Professor Edition

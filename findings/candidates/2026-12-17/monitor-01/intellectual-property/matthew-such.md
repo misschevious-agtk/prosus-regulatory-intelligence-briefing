@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-16-6d5c998f80
+cluster_id: cluster-2026-12-17-f36f16be2e
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: matthew-such
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Matthew Such

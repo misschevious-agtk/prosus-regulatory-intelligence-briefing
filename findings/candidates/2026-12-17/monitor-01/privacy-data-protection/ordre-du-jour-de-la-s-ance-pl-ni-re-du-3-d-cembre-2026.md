@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: Commission Nationale de l'Informatique
 case_numbers: []
-cluster_id: cluster-2026-12-16-a8bc2940ae
-cluster_size: 6
+cluster_id: cluster-2026-12-17-bfea4f7195
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: journ-e-rgpd-poitiers-des-changes-au-c-ur-des-enjeux-num-riques
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 3 décembre 2026

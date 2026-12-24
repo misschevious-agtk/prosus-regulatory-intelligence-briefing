@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-19-f4da752a00
 cluster_size: 8
 cluster_role: sibling
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 cluster_canonical_slug: when-the-aba-first-counted-lawyers-there-weren-t-many
 ---
 

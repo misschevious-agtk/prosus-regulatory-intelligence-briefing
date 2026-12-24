@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-31f6aff3ab
+cluster_id: cluster-2026-12-17-6d21f23744
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)

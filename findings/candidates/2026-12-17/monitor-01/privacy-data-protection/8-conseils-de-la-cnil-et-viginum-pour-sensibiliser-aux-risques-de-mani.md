@@ -17,11 +17,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-16-38663b8bb1
-cluster_size: 181
-cluster_role: sibling
-cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_id: cluster-2026-12-17-db70cd6b80
+cluster_size: 16
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # 8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne

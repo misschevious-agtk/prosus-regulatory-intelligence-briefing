@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-16-004cd7927e
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: is-trump-bluffing-or-is-it-ignorance-or-both
-ranked_at: '2026-12-23T14:40:25+00:00'
+cluster_id: cluster-2026-12-17-824bb9bb07
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Better To Be Thought A Fool Than Open Your Twitter And Remove All Doubt

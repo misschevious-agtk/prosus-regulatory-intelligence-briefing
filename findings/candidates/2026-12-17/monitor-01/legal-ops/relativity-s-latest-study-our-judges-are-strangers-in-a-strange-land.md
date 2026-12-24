@@ -17,7 +17,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-17-c4fc1146bd
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land

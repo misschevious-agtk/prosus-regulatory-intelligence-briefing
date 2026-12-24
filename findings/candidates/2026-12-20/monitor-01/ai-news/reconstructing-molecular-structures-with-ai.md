@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-16-7d99097b08
-cluster_size: 5
+cluster_id: cluster-2026-12-17-cbf0056996
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: reconstructing-molecular-structures-with-ai
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # Reconstructing molecular structures with AI

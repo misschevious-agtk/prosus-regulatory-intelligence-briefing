@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: X Corp
 case_numbers: []
-cluster_id: cluster-2026-12-16-9e13836f9b
-cluster_size: 252
+cluster_id: cluster-2026-12-17-4d33e90bd7
+cluster_size: 117
 cluster_role: sibling
 cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # One platform, eight million stories: the similarity analysis in the Dutch collective action of SOMI against X

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-54dd758aae
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: these-lawyers-are-fresh-out-of-law-school-and-already-costing-clients-
-ranked_at: '2026-12-23T14:40:25+00:00'
+ranked_at: '2026-12-24T14:39:53+00:00'
 ---
 
 # These Lawyers Are Fresh Out Of Law School And Already Costing Clients $1,000 An Hour

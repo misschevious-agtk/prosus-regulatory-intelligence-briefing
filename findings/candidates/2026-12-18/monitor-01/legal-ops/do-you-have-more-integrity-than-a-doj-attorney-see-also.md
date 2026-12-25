@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-17-9d8d0de893
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: do-you-have-more-integrity-than-a-doj-attorney-see-also
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-c7bdcdef5c
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Do You Have More Integrity Than A DOJ Attorney? — See Also

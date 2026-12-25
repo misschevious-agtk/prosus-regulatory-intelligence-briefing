@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-7338cd388c
+cluster_id: cluster-2026-12-18-438ea0c01f
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: spellbook-unveils-new-brand-identity-positions-itself-as-infrastructur
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Spellbook Unveils New Brand Identity, Positions Itself as ‘Infrastructure for Contracts’

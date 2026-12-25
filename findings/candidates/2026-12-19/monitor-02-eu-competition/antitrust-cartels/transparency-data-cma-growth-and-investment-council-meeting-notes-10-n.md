@@ -19,10 +19,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-18-0c99248060
-cluster_size: 21
+cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: transparency-data-cma-growth-and-investment-council-meeting-notes-10-n
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Transparency data: CMA Growth and Investment Council meeting notes: 10 November 2026

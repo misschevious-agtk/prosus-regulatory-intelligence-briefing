@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-f084c8d35e
+cluster_id: cluster-2026-12-18-3879d2844a
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +

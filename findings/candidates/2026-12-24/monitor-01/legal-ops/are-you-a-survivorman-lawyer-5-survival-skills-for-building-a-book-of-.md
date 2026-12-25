@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-23-7a7e61aaa9
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: are-you-a-survivorman-lawyer-5-survival-skills-for-building-a-book-of-
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Are You A ‘Survivorman’ Lawyer? 5 Survival Skills For Building A Book Of Business

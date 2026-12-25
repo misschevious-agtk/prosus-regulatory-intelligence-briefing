@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-fa6c10323a
+cluster_id: cluster-2026-12-18-efa08802ed
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: deck-the-halls-with-boughs-of-funding-my-holiday-gift-guide-for-legal-
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Deck the Halls with Boughs of Funding: My Holiday Gift Guide for Legal Tech CEOs

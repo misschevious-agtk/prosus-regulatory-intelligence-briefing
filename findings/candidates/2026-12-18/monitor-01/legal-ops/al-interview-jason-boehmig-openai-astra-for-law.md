@@ -18,11 +18,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-17-ccc297da50
+cluster_id: cluster-2026-12-18-2014994c0d
 cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: al-interview-jason-boehmig-openai-astra-for-law
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # AL Interview: Jason Boehmig – OpenAI + Astra for Law

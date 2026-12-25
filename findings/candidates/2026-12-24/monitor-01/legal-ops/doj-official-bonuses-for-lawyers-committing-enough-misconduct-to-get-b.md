@@ -18,10 +18,10 @@ entities:
   matched_alias: DOJ
 case_numbers: []
 cluster_id: cluster-2026-12-21-546de4d24b
-cluster_size: 19
+cluster_size: 25
 cluster_role: sibling
 cluster_canonical_slug: biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # DOJ Official: Bonuses For Lawyers Committing Enough Misconduct To Get Benchslapped

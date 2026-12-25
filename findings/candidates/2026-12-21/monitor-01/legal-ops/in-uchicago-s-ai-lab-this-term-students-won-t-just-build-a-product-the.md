@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-2e12a5f0f1
+cluster_id: cluster-2026-12-18-2887dad71a
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: in-uchicago-s-ai-lab-this-term-students-won-t-just-build-a-product-the
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # In UChicago’s AI Lab this Term, Students Won’t Just Build A Product, They’ll Launch A Startup

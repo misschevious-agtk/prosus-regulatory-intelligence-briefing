@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-19-623afb6a88
 cluster_size: 9
 cluster_role: canonical
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions

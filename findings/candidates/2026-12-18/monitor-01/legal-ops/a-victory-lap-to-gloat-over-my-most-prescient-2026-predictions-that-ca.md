@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-0896c3cb26
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: a-victory-lap-to-gloat-over-my-most-prescient-2026-predictions-that-ca
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-ad1149fc3e
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # A Victory Lap To Gloat Over My Most Prescient 2026 Predictions That Came To Pass During A Pretty Sucky Year

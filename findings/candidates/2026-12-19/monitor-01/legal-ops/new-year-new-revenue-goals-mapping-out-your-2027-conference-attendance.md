@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-18-5c928454dd
 cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: make-next-year-your-most-profitable-yet-the-small-firm-year-end-operat
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # New Year, New Revenue Goals: Mapping Out Your 2027 Conference Attendance

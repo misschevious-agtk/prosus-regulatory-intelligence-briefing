@@ -16,10 +16,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-23-89f302ee51
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: range-of-motion-challenges-judicial-gatekeeping-in-design-patent-litig
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Range of Motion Challenges Judicial Gatekeeping in Design Patent Litigation

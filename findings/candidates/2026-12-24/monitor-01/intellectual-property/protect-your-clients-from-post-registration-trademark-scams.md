@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-24-6110f8bd99
-cluster_size: 24
+cluster_size: 27
 cluster_role: sibling
 cluster_canonical_slug: lutnick-s-patent-office-is-making-bad-patents-harder-to-challenge-his-
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Protect your clients from post-registration trademark scams

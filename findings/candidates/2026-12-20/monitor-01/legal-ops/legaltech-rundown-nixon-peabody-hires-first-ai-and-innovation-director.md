@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-af955b7046
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: legaltech-rundown-nixon-peabody-hires-first-ai-and-innovation-director
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Legaltech Rundown: Nixon Peabody Hires First AI and Innovation Director, LegalZoom Acquires Nav Technologies, and More

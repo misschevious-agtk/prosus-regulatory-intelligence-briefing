@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-ce7499656e
+cluster_id: cluster-2026-12-18-ac0db0b5cc
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: gdprhub-academy-noyb-launches-gdpr-learning-platform
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # GDPRhub Academy: noyb launches GDPR learning platform

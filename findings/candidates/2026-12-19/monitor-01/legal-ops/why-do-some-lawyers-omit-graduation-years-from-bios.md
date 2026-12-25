@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-19-131466b060
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Why Do Some Lawyers Omit Graduation Years From Bios?

@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-17-b2885f44c2
-cluster_size: 171
+cluster_id: cluster-2026-12-18-b944f8ddc9
+cluster_size: 174
 cluster_role: sibling
 cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # ‘A Pretty Unprecedented Situation’: US Judge Considers Sending School Shooting Cases Against OpenAI to Canada

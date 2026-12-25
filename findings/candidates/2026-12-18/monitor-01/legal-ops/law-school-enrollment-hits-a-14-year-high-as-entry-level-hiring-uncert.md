@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-3532b64c06
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: law-school-enrollment-hits-a-14-year-high-as-entry-level-hiring-uncert
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-a79837478e
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Law School Enrollment Hits A 14-Year High As Entry-Level Hiring Uncertainty Looms

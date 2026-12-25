@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-4d33e90bd7
-cluster_size: 117
+cluster_id: cluster-2026-12-18-588acfc3bd
+cluster_size: 83
 cluster_role: sibling
-cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # A FOI request, a disclaimer and a copyright claim walk into the High Court

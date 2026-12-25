@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-18-406e9ed4d9
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # An Illinois Judge Throws The AI Baby Out With The Bathwater

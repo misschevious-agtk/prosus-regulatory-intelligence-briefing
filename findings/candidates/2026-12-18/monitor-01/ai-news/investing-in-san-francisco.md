@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-17-77a2981fb8
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: investing-in-san-francisco
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-b2dec6a43d
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Investing in San Francisco

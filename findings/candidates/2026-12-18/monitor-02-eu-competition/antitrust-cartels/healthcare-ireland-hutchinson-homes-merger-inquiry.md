@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-17-a9dd09500c
-cluster_size: 183
+cluster_id: cluster-2026-12-18-1425d40503
+cluster_size: 180
 cluster_role: sibling
-cluster_canonical_slug: akzonobel-axalta-merger-inquiry
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_canonical_slug: mccormick-unilever-merger-inquiry
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Healthcare Ireland / Hutchinson Homes merger inquiry

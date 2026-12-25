@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-22-7184410d44
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Statement by the Commission on the adoption by the US Congress of the MATCH Act

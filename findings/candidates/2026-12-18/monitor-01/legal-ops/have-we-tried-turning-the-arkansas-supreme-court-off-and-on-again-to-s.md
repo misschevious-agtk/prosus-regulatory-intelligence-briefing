@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-4d33e90bd7
-cluster_size: 117
+cluster_id: cluster-2026-12-18-b68d0f8192
+cluster_size: 28
 cluster_role: sibling
-ranked_at: '2026-12-24T14:39:53+00:00'
-cluster_canonical_slug: noyb-takes-luxembourgish-and-austrian-dpas-to-court-for-shielding-amaz
+ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: morning-docket-12-17-26
 ---
 
 # Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works?

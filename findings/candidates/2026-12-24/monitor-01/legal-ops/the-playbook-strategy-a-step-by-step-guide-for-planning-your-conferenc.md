@@ -18,7 +18,7 @@ cluster_id: cluster-2026-12-23-ec8a95e75c
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-playbook-strategy-a-step-by-step-guide-for-planning-your-conferenc
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # The Playbook Strategy: A Step-By-Step Guide For Planning Your Conference Success!

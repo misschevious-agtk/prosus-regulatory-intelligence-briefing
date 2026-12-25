@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-c4fc1146bd
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: relativity-s-latest-study-our-judges-are-strangers-in-a-strange-land
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-44b4c67982
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land

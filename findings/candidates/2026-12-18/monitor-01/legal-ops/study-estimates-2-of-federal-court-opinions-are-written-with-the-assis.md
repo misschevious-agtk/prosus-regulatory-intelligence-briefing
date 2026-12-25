@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-160abd9e19
+cluster_id: cluster-2026-12-18-6fd0e721fe
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: study-estimates-2-of-federal-court-opinions-are-written-with-the-assis
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI

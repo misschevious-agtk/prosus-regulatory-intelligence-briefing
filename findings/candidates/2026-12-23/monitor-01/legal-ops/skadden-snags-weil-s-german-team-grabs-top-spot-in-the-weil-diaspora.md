@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-23-d94251bf43
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Skadden Snags Weil’s German Team, Grabs Top Spot In The Weil Diaspora

@@ -18,11 +18,11 @@ entities:
   jurisdiction: INT
   matched_alias: WIPO
 case_numbers: []
-cluster_id: cluster-2026-12-17-e9aa36fe2f
-cluster_size: 3
+cluster_id: cluster-2026-12-18-676938ef80
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-global-innovation-index-gii-2026
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # The Global Innovation Index (GII) 2026

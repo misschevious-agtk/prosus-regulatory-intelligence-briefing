@@ -19,10 +19,10 @@ entities:
   matched_alias: DOJ
 case_numbers: []
 cluster_id: cluster-2026-12-21-984e0f6950
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: doj-sees-no-article-ii-distinction-between-apjs-and-immigration-judges
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # DOJ Sees No Article II Distinction Between APJs and Immigration Judges (And that all are fireable at will)

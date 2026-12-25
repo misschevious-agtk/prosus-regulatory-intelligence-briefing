@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-121b07680c
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: ip-powerhouse-rings-in-2027-with-associate-salaries-up-to-455k
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-10e6961187
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # IP Powerhouse Rings In 2027 With Associate Salaries Up To $455K

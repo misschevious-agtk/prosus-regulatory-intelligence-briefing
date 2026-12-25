@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-18-e2d5cc4523
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: sometimes-your-mentor-is-opposing-counsel
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Sometimes Your Mentor Is Opposing Counsel

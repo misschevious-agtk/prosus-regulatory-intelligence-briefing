@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-17-a7898e9216
-cluster_size: 117
+cluster_id: cluster-2026-12-18-0d6a42a9aa
+cluster_size: 116
 cluster_role: sibling
 cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Patent Center Experiencing Intermittent Service Interruptions

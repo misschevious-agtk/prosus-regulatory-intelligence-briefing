@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-17-db70cd6b80
+cluster_id: cluster-2026-12-18-33548b575b
 cluster_size: 16
 cluster_role: sibling
 cluster_canonical_slug: 8-conseils-de-la-cnil-et-viginum-pour-sensibiliser-aux-risques-de-mani
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux

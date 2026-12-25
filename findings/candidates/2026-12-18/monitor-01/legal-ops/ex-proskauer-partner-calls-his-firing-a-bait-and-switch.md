@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-56e597b4ea
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: ex-proskauer-partner-calls-his-firing-a-bait-and-switch
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-107e0c0307
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Ex-Proskauer Partner Calls His Firing A ‘Bait And Switch’

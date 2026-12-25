@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-18-4c4ec1be21
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Jenner & Block Makes History With New Co-Chair After Trump Fight

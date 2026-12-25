@@ -18,10 +18,10 @@ entities:
   matched_alias: Google
 case_numbers: []
 cluster_id: cluster-2026-12-19-f96cae63f0
-cluster_size: 8
+cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Google And Data Brokers Are Hoovering Up Sensitive Employee Data From Bankrupt Companies Without Any Oversight

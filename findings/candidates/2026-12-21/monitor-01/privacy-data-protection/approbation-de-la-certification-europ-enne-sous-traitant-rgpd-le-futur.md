@@ -20,9 +20,9 @@ entities:
   matched_alias: CNIL
 case_numbers: []
 cluster_id: cluster-2026-12-21-ce021184e5
-cluster_size: 4
+cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun

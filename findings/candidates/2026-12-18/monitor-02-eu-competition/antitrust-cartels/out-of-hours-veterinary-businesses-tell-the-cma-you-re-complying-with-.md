@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-17-57a4b015c4
-cluster_size: 48
+cluster_id: cluster-2026-12-18-3a28b5dcab
+cluster_size: 36
 cluster_role: sibling
 cluster_canonical_slug: out-of-hours-veterinary-businesses-tell-the-cma-you-re-complying-with-
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Out-of-hours veterinary businesses: tell the CMA you're complying with the Veterinary Services Market Investigation Order 2026

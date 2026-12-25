@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-17-0f8e7bfbc8
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: putting-james-comey-in-prison-the-doj-s-select-your-own-misadventure
-ranked_at: '2026-12-24T14:39:53+00:00'
+cluster_id: cluster-2026-12-18-c9da550466
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # Putting James Comey In Prison: The DOJ’s Select Your Own Misadventure

@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-17-57b8941e84
+cluster_id: cluster-2026-12-18-e711fcfb58
 cluster_size: 16
 cluster_role: sibling
 cluster_canonical_slug: section-271-e-2-and-off-label-evidence-supreme-court-wants-teva-s-resp
-ranked_at: '2026-12-24T14:39:53+00:00'
+ranked_at: '2026-12-25T14:32:08+00:00'
 ---
 
 # A bitter pill to swallow: High Court confirms formulation patents ineligible for PTE in Australia

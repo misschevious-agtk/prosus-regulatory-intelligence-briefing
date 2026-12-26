@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: YouTube
 case_numbers: []
-cluster_id: cluster-2026-12-18-5c928454dd
-cluster_size: 9
-cluster_role: sibling
-cluster_canonical_slug: make-next-year-your-most-profitable-yet-the-small-firm-year-end-operat
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_id: cluster-2026-12-19-e38c433460
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Starting A Law Firm In 2027? Check Out This Free Video Playlist!

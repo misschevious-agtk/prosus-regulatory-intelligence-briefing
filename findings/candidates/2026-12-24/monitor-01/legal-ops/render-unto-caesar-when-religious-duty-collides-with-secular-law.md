@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-24-7c3f6c2ea1
-cluster_size: 2
+cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Render Unto Caesar: When Religious Duty Collides With Secular Law

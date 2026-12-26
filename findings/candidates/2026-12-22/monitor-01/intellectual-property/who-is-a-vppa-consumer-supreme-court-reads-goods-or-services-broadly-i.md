@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-35d1cef9d5
-cluster_size: 5
+cluster_id: cluster-2026-12-19-d6f9467c81
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: who-is-a-vppa-consumer-supreme-court-reads-goods-or-services-broadly-i
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Who Is a VPPA Consumer? Supreme Court Reads “Goods or Services” Broadly in Salazar v. Paramount

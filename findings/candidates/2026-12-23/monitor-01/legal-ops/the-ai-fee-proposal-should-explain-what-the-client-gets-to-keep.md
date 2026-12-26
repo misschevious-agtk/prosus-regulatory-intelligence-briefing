@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-22-fb541795f5
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # The AI Fee Proposal Should Explain What The Client Gets To Keep

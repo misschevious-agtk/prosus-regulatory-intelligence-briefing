@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-18-0d6a42a9aa
-cluster_size: 116
+cluster_id: cluster-2026-12-19-7f6227fe52
+cluster_size: 98
 cluster_role: sibling
-cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: remarks-by-john-a-squires-at-the-20th-annual-uspto-gipc-ip-attach-roun
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Patent Trial and Appeal Case Tracking System (PTACTS) Maintenance

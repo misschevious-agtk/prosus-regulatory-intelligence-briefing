@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-9a9f5db234
+cluster_id: cluster-2026-12-19-74ddf8c7d0
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: schufa-insists-on-shadow-database-noyb-lawsuit-now-certain
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # SCHUFA insists on shadow database. noyb lawsuit now certain

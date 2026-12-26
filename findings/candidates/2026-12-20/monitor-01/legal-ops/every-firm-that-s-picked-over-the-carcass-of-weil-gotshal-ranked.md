@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-b68d0f8192
-cluster_size: 28
+cluster_id: cluster-2026-12-19-79b0050570
+cluster_size: 22
 cluster_role: sibling
-cluster_canonical_slug: morning-docket-12-17-26
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: morning-docket-12-18-26
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Every Firm That’s Picked Over The Carcass Of Weil Gotshal, Ranked

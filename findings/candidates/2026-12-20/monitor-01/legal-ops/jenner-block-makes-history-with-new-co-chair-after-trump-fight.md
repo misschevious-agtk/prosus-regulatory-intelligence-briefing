@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-4c4ec1be21
-cluster_size: 3
+cluster_id: cluster-2026-12-19-796617dd30
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: jenner-block-makes-history-with-new-co-chair-after-trump-fight
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Jenner & Block Makes History With New Co-Chair After Trump Fight

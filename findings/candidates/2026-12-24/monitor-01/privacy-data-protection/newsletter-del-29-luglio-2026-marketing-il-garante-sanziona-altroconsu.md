@@ -18,11 +18,11 @@ entities:
   jurisdiction: IT
   matched_alias: Garante
 case_numbers: []
-cluster_id: cluster-2026-12-18-ad3aedd788
-cluster_size: 79
+cluster_id: cluster-2026-12-19-c62a5c46e6
+cluster_size: 80
 cluster_role: sibling
 cluster_canonical_slug: actualit-du-cepd-avis-sur-les-donn-es-d-infractions-p-nales-et-approba
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # NEWSLETTER del 29 luglio 2026 - Marketing: il Garante sanziona Altroconsumo Edizioni per 280mila euro - AI Act, Garante: sì allo schema di decreto legislativo, ma con maggiori garanzie - AI Act, Garante: rafforzare le tutele per i dati biometrici - Data breach, il Garante sanziona la Città Metropolitana di Sassari

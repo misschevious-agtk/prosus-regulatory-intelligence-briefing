@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-23-08b6d65a71
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Your Billable Hours Are The Tip Of The Iceberg. Tell Us About The Rest.

@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-8c7fc4a5df
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: associate-compensation-scorecard-the-2026-biglaw-bonus-and-salary-trac
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Associate Compensation Scorecard: The 2026 Biglaw Bonus And Salary Tracker

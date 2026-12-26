@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-19-b65c31e7b5
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Your Legal Department Org Chart Is Missing Part of Your Workforce

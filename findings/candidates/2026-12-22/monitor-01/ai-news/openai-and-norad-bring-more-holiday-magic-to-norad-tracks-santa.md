@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-18-19a80ecf83
+cluster_id: cluster-2026-12-19-2b4ca7d498
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”

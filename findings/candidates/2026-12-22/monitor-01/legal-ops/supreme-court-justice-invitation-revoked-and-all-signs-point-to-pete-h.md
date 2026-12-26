@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-22-b6cf60398a
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Supreme Court Justice Invitation Revoked And All Signs Point To Pete Hegseth

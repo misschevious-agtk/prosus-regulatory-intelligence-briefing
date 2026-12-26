@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-cc16c69dd7
+cluster_id: cluster-2026-12-19-7a1598b635
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: nist-joins-national-genesis-mission-to-accelerate-ai-innovation
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # NIST Joins National Genesis Mission to Accelerate AI Innovation

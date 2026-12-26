@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-18-3a28b5dcab
-cluster_size: 36
+cluster_id: cluster-2026-12-19-626cf14580
+cluster_size: 24
 cluster_role: sibling
-cluster_canonical_slug: out-of-hours-veterinary-businesses-tell-the-cma-you-re-complying-with-
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: veterinary-services-for-household-pets
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Large veterinary businesses: complying with the CMA's Order

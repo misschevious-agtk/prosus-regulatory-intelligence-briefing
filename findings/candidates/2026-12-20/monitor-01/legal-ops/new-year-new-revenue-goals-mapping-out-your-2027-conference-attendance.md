@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-5c928454dd
-cluster_size: 9
+cluster_id: cluster-2026-12-19-668570c52b
+cluster_size: 4
 cluster_role: sibling
-cluster_canonical_slug: make-next-year-your-most-profitable-yet-the-small-firm-year-end-operat
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: new-year-new-revenue-goals-mapping-out-your-2027-conference-attendance
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # New Year, New Revenue Goals: Mapping Out Your 2027 Conference Attendance

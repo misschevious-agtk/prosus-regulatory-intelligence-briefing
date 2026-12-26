@@ -23,11 +23,10 @@ entities:
   jurisdiction: CN
   matched_alias: TikTok
 case_numbers: []
-cluster_id: cluster-2026-12-18-d80b2ef334
+cluster_id: cluster-2026-12-19-89d544af0d
 cluster_size: 136
-cluster_role: sibling
-cluster_canonical_slug: daily-news-17-12-2026
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Daily News 17 / 12 / 2026

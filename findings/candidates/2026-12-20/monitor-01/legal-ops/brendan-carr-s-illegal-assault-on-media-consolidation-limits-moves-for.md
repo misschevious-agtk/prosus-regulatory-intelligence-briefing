@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-19-483ab8f426
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: brendan-carr-s-illegal-assault-on-media-consolidation-limits-moves-for
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Brendan Carr’s Illegal Assault On Media Consolidation Limits Moves Forward

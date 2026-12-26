@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-19-18de44b6d1
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: newsweek-seeks-to-rally-publishers-in-class-action-against-openai
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Newsweek Seeks to Rally Publishers in Class Action Against OpenAI

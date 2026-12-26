@@ -16,11 +16,10 @@ match_count: 4
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-18-52dec2dbba
+cluster_id: cluster-2026-12-19-93c4c197c5
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: on-lawnext-ed-walters-on-clio-s-ai-bet-across-every-dimension-it-worke
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’

@@ -22,11 +22,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-18-0d6a42a9aa
-cluster_size: 116
+cluster_id: cluster-2026-12-19-cef23bb1d0
+cluster_size: 8
 cluster_role: sibling
-cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: district-court-stay-and-petitioner-s-stipulation-prompt-uspto-preceden
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # District court stay and petitioner’s stipulation prompt USPTO precedential decision on institution as AIA litigation alternative

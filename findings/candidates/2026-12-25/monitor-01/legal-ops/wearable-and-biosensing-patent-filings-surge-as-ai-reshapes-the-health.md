@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-24-fb2f64f69f
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-health
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Wearable And Biosensing Patent Filings Surge As AI Reshapes The Healthtech Landscape

@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-18-b944f8ddc9
-cluster_size: 174
+cluster_id: cluster-2026-12-19-4b19745c2f
+cluster_size: 177
 cluster_role: sibling
-cluster_canonical_slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-crypto
-ranked_at: '2026-12-25T14:32:08+00:00'
+cluster_canonical_slug: global-post-election-report
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # A Sonnet for Another Machine

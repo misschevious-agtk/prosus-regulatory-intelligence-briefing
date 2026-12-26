@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-19-ec9c5d5051
-cluster_size: 7
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: appellate-jmol-and-the-seventh-amendment-imd-v-cornell-asks-the-suprem
-ranked_at: '2026-12-25T14:32:08+00:00'
+ranked_at: '2026-12-26T13:58:17+00:00'
 ---
 
 # Appellate JMOL and the Seventh Amendment: IMD v. Cornell Asks the Supreme Court to Revisit Neely

@@ -18,11 +18,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-19-6072b691a9
+cluster_id: cluster-2026-12-20-0cc01cc72c
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: jason-boehmig-on-building-agi-for-law-at-openai
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Jason Boehmig on Building AGI for Law at OpenAI

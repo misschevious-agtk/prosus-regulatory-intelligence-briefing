@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-19-7f6227fe52
-cluster_size: 98
+cluster_id: cluster-2026-12-20-724985522d
+cluster_size: 93
 cluster_role: sibling
 cluster_canonical_slug: remarks-by-john-a-squires-at-the-20th-annual-uspto-gipc-ip-attach-roun
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # USPTO events for Dec. 21 - Jan. 18

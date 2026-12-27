@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-21-0de0605bf0
 cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’

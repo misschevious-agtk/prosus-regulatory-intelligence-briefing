@@ -19,10 +19,10 @@ entities:
   matched_alias: Anthropic
 case_numbers: []
 cluster_id: cluster-2026-12-21-3e5129b0ad
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: al-interview-robert-mahari-head-of-claude-for-legal
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # AL Interview: Robert Mahari, Head of Claude for Legal

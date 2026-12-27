@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-23-87f4e9d065
-cluster_size: 4
+cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Patent agents and attorneys: Learn to think like a patent examiner

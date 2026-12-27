@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-79c4db4d63
-cluster_size: 4
+cluster_id: cluster-2026-12-20-72441b8453
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: floyd-mayweather-is-not-your-lawyer-so-who-is
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Floyd Mayweather Is Not Your Lawyer. So Who Is?

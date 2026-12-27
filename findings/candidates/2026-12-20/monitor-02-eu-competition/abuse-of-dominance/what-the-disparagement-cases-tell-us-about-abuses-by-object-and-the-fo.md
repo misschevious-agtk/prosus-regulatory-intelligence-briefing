@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-35ae3f044c
+cluster_id: cluster-2026-12-20-cb241cbac8
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: what-the-disparagement-cases-tell-us-about-abuses-by-object-and-the-fo
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # What the disparagement cases tell us about abuses by object (and the forthcoming Guidelines)

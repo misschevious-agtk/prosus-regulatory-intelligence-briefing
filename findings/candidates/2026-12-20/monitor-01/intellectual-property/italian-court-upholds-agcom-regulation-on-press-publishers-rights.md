@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-20-12df00c88c
-cluster_size: 7
+cluster_size: 8
 cluster_role: canonical
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Italian Court upholds AGCOM Regulation on press publishers' rights

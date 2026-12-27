@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-b65c31e7b5
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: your-legal-department-org-chart-is-missing-part-of-your-workforce
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_id: cluster-2026-12-20-106560cb0c
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Your Legal Department Org Chart Is Missing Part of Your Workforce

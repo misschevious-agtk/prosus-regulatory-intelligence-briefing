@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-c6c93fb6b9
+cluster_id: cluster-2026-12-20-eca0d8ad13
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: nist-s-nanoscale-simulations-could-help-manufacturers-develop-stronger
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones

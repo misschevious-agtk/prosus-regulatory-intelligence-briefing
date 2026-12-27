@@ -20,11 +20,11 @@ entities:
   jurisdiction: US
   matched_alias: AWS
 case_numbers: []
-cluster_id: cluster-2026-12-19-a947f123ac
+cluster_id: cluster-2026-12-20-fb1071b98c
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-pro
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day

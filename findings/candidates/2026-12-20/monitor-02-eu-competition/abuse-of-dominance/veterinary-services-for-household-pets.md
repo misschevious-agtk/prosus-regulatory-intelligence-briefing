@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-19-626cf14580
-cluster_size: 24
+cluster_id: cluster-2026-12-20-37b7b40876
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: veterinary-services-for-household-pets
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Veterinary services for household pets

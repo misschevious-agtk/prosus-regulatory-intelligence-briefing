@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-f96cae63f0
+cluster_id: cluster-2026-12-20-2d328df6ba
 cluster_size: 10
 cluster_role: sibling
 cluster_canonical_slug: how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # How a small wealth firm puts ChatGPT, Codex, and dots to work

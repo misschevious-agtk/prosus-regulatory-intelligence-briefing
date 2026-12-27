@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-d715ef249c
+cluster_id: cluster-2026-12-20-8facab2128
 cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: federal-trademark-searching-overview
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Federal trademark searching: Overview

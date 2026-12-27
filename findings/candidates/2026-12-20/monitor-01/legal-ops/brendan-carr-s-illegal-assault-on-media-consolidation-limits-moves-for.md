@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-483ab8f426
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: brendan-carr-s-illegal-assault-on-media-consolidation-limits-moves-for
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_id: cluster-2026-12-20-176110c671
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Brendan Carr’s Illegal Assault On Media Consolidation Limits Moves Forward

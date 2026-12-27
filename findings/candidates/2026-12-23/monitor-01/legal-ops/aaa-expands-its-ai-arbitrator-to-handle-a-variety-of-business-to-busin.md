@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-35920ec37e
+cluster_id: cluster-2026-12-20-6dae7e9b49
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: aaa-expands-its-ai-arbitrator-to-handle-a-variety-of-business-to-busin
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # AAA Expands Its AI Arbitrator to Handle A Variety of Business-to-Business Disputes

@@ -19,10 +19,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-21-a1f3ed088d
-cluster_size: 57
+cluster_size: 69
 cluster_role: sibling
 cluster_canonical_slug: co-operative-group-southern-co-operative-merger-inquiry
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Co-operative Group / Southern Co-operative merger inquiry

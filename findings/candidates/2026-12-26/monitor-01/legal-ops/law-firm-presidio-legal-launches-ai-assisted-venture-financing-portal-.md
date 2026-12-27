@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-21-99f155b3ce
-cluster_size: 14
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: buying-legal-ai-starts-before-the-demo
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August

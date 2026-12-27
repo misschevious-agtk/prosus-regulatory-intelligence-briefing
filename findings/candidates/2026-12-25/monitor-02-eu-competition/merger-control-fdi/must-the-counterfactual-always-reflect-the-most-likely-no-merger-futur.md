@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-19-789be2f7d7
+cluster_id: cluster-2026-12-20-737d501f67
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: must-the-counterfactual-always-reflect-the-most-likely-no-merger-futur
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Must the Counterfactual Always Reflect the Most Likely No-Merger Future? Lessons from Booking/eTraveli

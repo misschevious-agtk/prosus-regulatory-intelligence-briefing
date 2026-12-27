@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-19-4ed800bf9c
+cluster_id: cluster-2026-12-20-bd3bb9c770
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: rapport-social-unique
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Rapport social unique

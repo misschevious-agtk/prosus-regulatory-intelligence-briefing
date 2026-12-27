@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-19-4b19745c2f
-cluster_size: 177
+cluster_id: cluster-2026-12-20-1ccaed13f6
+cluster_size: 178
 cluster_role: sibling
 cluster_canonical_slug: global-post-election-report
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak

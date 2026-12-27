@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-25-56e94d8aa0
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: house-democrats-recruit-biglaw-heavyweight-to-take-on-trump-s-abuse-of
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # House Democrats Recruit Biglaw Heavyweight To Take On Trump’s ‘Abuse Of Power’

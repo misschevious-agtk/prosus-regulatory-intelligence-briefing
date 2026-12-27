@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-19-0d189677b6
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: honoring-human-rights-defenders
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_id: cluster-2026-12-20-73956ecd08
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Honoring human rights defenders

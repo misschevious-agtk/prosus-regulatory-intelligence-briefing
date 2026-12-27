@@ -17,11 +17,11 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-19-89d544af0d
-cluster_size: 136
+cluster_id: cluster-2026-12-27-c36b28cb3d
+cluster_size: 141
 cluster_role: sibling
-cluster_canonical_slug: daily-news-17-12-2026
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_canonical_slug: 40c3-sources-and-materials
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day

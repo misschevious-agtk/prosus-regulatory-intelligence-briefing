@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-19-623afb6a88
-cluster_size: 9
-cluster_role: sibling
-cluster_canonical_slug: commission-approves-boston-scientific-s-acquisition-of-penumbra-subjec
-ranked_at: '2026-12-26T13:58:17+00:00'
+cluster_id: cluster-2026-12-20-a9b200656b
+cluster_size: 6
+cluster_role: canonical
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions

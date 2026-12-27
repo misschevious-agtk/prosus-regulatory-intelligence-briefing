@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-19-463fd91ca5
-cluster_size: 3
+cluster_id: cluster-2026-12-20-86d7861bf7
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: additional-privacy-information-for-australian-users
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # Additional privacy information for Australian users

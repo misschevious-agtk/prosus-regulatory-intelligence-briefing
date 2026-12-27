@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-25-56eb1e8670
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-v
-ranked_at: '2026-12-26T13:58:17+00:00'
+ranked_at: '2026-12-27T14:13:42+00:00'
 ---
 
 # SpaceX Admits To Slowing Ukrainian Starshield Speeds, Citing Contract Violations

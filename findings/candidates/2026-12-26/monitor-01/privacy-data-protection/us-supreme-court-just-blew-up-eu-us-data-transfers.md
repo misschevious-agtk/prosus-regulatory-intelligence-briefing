@@ -31,11 +31,11 @@ entities:
   jurisdiction: US
   matched_alias: FTC
 case_numbers: []
-cluster_id: cluster-2026-12-20-9e3b334ee4
+cluster_id: cluster-2026-12-21-3eddc2c7f1
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: us-supreme-court-just-blew-up-eu-us-data-transfers
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # US Supreme Court just blew up EU-US Data Transfers

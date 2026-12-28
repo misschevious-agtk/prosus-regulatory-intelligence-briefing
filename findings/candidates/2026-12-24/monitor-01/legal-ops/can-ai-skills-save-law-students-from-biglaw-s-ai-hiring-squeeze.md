@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-22-8ada639a31
-cluster_size: 8
+cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: law-firm-ai-procurement-strategy-no-easy-button
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?

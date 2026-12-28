@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-23-957c750bc2
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: the-copyright-office-belongs-in-a-library-not-in-the-president-s-hands
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # The Copyright Office Belongs In A Library, Not In The President’s Hands

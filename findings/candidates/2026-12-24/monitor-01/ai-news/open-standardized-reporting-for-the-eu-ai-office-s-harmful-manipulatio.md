@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-1ccaed13f6
-cluster_size: 178
+cluster_id: cluster-2026-12-21-01d09260fe
+cluster_size: 179
 cluster_role: sibling
 cluster_canonical_slug: global-post-election-report
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations

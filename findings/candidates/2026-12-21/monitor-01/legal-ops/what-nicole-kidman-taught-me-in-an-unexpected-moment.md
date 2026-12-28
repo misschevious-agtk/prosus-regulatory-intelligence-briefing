@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-56b8828704
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: what-nicole-kidman-taught-me-in-an-unexpected-moment
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_id: cluster-2026-12-21-6eda4101b6
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # What Nicole Kidman Taught Me In An Unexpected Moment

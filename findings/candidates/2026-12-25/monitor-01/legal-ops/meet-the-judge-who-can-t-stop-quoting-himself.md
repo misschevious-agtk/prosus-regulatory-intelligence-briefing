@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-23-7be70e097a
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: meet-the-judge-who-can-t-stop-quoting-himself
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Meet The Judge Who Can’t Stop Quoting Himself

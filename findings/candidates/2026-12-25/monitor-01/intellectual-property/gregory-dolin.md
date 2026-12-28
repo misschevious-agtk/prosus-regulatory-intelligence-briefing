@@ -20,10 +20,10 @@ entities:
   matched_alias: United States Patent and Trademark Office
 case_numbers: []
 cluster_id: cluster-2026-12-24-9afb284b1b
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: gregory-dolin
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Gregory Dolin

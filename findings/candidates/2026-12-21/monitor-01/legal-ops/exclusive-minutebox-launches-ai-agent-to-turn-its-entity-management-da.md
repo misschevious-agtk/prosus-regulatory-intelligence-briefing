@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-8aa7726a1f
+cluster_id: cluster-2026-12-21-abbdad5e73
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: exclusive-minutebox-launches-ai-agent-to-turn-its-entity-management-da
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Exclusive: MinuteBox Launches AI Agent to Turn Its Entity Management Database Into a ‘System of Work’

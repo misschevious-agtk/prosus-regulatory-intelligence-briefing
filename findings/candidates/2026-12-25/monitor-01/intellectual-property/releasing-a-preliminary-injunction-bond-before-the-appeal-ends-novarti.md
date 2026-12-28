@@ -16,10 +16,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-22-defb84c187
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: releasing-a-preliminary-injunction-bond-before-the-appeal-ends-novarti
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Releasing a Preliminary Injunction Bond Before the Appeal Ends: Novartis v. HEC and the $50 Million Gilenya Bond

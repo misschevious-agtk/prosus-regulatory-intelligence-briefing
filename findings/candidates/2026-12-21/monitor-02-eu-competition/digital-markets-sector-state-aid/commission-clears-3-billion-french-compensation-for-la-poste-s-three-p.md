@@ -21,7 +21,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-21-d58d644fb7
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules

@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-20-87a112c9aa
-cluster_size: 96
+cluster_id: cluster-2026-12-21-9d08b8b613
+cluster_size: 88
 cluster_role: sibling
 cluster_canonical_slug: google-s-mobile-platform
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Research: Google’s app certainty commitments update

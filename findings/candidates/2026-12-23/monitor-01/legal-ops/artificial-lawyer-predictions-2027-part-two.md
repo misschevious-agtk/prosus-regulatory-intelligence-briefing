@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-21-3f479ee74c
-cluster_size: 21
+cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: artificial-lawyer-predictions-2027-part-one
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Artificial Lawyer Predictions 2027 – Part Two

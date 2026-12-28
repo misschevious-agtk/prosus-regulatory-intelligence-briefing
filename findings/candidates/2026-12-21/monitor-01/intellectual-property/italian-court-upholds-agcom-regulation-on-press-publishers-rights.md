@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-12df00c88c
+cluster_id: cluster-2026-12-21-f4c42adf13
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: italian-court-upholds-agcom-regulation-on-press-publishers-rights
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Italian Court upholds AGCOM Regulation on press publishers' rights

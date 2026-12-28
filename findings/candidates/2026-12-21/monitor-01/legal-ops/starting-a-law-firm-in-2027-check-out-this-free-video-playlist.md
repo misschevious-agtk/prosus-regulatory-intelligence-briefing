@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: YouTube
 case_numbers: []
-cluster_id: cluster-2026-12-20-081ac331d6
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: starting-a-law-firm-in-2027-check-out-this-free-video-playlist
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_id: cluster-2026-12-21-d6ce46a896
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Starting A Law Firm In 2027? Check Out This Free Video Playlist!

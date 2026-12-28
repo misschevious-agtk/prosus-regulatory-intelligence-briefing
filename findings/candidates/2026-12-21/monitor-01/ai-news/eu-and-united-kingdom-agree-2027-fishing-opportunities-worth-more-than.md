@@ -17,11 +17,10 @@ entities:
   jurisdiction: EU
   matched_alias: European Commission
 case_numbers: []
-cluster_id: cluster-2026-12-20-aa121cec2c
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: eu-and-united-kingdom-agree-2027-fishing-opportunities-worth-more-than
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_id: cluster-2026-12-21-6ecd7a0bd6
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers

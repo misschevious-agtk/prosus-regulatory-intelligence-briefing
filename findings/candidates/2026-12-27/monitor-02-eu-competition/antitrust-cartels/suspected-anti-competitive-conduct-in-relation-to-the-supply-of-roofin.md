@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-20-a5c74e8b63
-cluster_size: 177
+cluster_id: cluster-2026-12-21-2e9b4fac3c
+cluster_size: 174
 cluster_role: sibling
 cluster_canonical_slug: mccormick-unilever-merger-inquiry
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Suspected anti-competitive conduct in relation to the supply of roofing and other construction services

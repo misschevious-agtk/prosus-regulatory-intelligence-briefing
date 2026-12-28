@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-a2cda3f4fc
+cluster_id: cluster-2026-12-21-52bf88bab4
 cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: building-robust-and-domain-adapted-tabular-foundation-models
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Building Robust and Domain-Adapted Tabular Foundation Models

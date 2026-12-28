@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-20-724985522d
+cluster_id: cluster-2026-12-21-5b1b82190b
 cluster_size: 93
 cluster_role: sibling
 cluster_canonical_slug: remarks-by-john-a-squires-at-the-20th-annual-uspto-gipc-ip-attach-roun
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # CANCELLED: Patent Trial and Appeal Case Tracking System (PTACTS) Maintenance

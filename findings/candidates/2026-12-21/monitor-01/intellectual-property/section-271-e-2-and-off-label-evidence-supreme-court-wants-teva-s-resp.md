@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-daa4828543
-cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: section-271-e-2-and-off-label-evidence-supreme-court-wants-teva-s-resp
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_id: cluster-2026-12-21-29606e72da
+cluster_size: 7
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Section 271(e)(2) and Off-Label Evidence: Supreme Court Wants Teva’s Response in Corcept

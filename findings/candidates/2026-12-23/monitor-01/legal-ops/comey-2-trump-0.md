@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-22-07c0cf426e
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: comey-2-trump-0
-ranked_at: '2026-12-27T14:13:42+00:00'
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Comey: 2, Trump: 0.

@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-20-dd98414ad0
+cluster_id: cluster-2026-12-21-96540a3108
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: legal-researchers-using-claude-can-now-access-the-library-at-lexblog-f
-ranked_at: '2026-12-27T14:13:42+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-28T17:30:14+00:00'
 ---
 
 # Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis

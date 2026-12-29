@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-21-5a9d52dd70
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: good-american-must-pay-9-million-to-fired-employee
-ranked_at: '2026-12-28T17:30:14+00:00'
+cluster_id: cluster-2026-12-22-ae86faf274
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Good American Must Pay $9 Million To Fired Employee

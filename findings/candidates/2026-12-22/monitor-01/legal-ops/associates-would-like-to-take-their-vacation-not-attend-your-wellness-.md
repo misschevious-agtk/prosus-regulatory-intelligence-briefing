@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-21-e5da69a2c7
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: associates-would-like-to-take-their-vacation-not-attend-your-wellness-
-ranked_at: '2026-12-28T17:30:14+00:00'
+cluster_id: cluster-2026-12-22-1ee89be95a
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Associates Would Like To Take Their Vacation, Not Attend Your Wellness Webinar

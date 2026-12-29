@@ -18,9 +18,9 @@ entities:
   matched_alias: DOJ
 case_numbers: []
 cluster_id: cluster-2026-12-24-b68fd01290
-cluster_size: 5
+cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # The Anti-Antitrust Division

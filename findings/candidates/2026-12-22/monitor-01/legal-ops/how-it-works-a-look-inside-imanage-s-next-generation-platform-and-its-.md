@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-21-4dafa3ff1c
+cluster_id: cluster-2026-12-22-622ae7656b
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: how-it-works-a-look-inside-imanage-s-next-generation-platform-and-its-
-ranked_at: '2026-12-28T17:30:14+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # How It Works: A Look Inside iManage’s Next-Generation Platform and Its New AI Capabilities

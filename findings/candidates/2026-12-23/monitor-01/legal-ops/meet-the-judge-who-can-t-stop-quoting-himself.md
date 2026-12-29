@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-23-7be70e097a
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Meet The Judge Who Can’t Stop Quoting Himself

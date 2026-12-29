@@ -13,10 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-28-231676edd6
-cluster_size: 1
-cluster_role: canonical
-ranked_at: '2026-12-28T17:30:14+00:00'
+cluster_id: cluster-2026-12-28-c40bfa9347
+cluster_size: 7
+cluster_role: sibling
+ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_canonical_slug: morning-docket-12-28-26
 ---
 
 # Did You Work On Christmas?

@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-23-4707e0a57b
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: clio-s-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms

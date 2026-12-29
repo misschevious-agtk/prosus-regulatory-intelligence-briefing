@@ -19,11 +19,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-21-59159f30a5
+cluster_id: cluster-2026-12-22-50e6b5bd9c
 cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: actualit-du-cepd-avis-sur-les-donn-es-d-infractions-p-nales-et-approba
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL

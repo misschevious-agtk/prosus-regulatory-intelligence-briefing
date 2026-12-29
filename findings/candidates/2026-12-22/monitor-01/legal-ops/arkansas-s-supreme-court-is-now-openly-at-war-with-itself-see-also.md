@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-21-69eee486ec
-cluster_size: 8
+cluster_id: cluster-2026-12-22-97bb4f014f
+cluster_size: 2
 cluster_role: sibling
-cluster_canonical_slug: morning-docket-12-18-26
-ranked_at: '2026-12-28T17:30:14+00:00'
+cluster_canonical_slug: every-firm-that-s-picked-over-the-carcass-of-weil-gotshal-ranked
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Arkansas’s Supreme Court Is Now Openly At War With Itself — See Also

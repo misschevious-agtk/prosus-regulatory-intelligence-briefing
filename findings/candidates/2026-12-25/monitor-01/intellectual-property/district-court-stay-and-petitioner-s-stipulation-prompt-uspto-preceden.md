@@ -22,11 +22,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-21-1298f508ab
+cluster_id: cluster-2026-12-22-ba7b18a264
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: district-court-stay-and-petitioner-s-stipulation-prompt-uspto-preceden
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # District court stay and petitioner’s stipulation prompt USPTO precedential decision on institution as AIA litigation alternative

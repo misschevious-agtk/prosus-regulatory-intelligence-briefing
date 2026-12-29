@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-22-decf49fa5d
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: commission-partially-registers-a-european-citizens-initiative-on-the-e
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Commission partially registers a European Citizens' Initiative on the extension of the scope of the European Disability Card

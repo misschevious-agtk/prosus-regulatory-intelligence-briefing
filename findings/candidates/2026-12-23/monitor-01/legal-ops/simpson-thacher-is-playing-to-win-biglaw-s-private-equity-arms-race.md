@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-22-4455225946
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: simpson-thacher-is-playing-to-win-biglaw-s-private-equity-arms-race
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Simpson Thacher Is Playing To Win Biglaw’s Private Equity Arms Race

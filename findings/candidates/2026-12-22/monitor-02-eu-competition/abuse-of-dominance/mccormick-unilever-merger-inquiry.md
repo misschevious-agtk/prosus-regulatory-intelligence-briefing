@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-21-2e9b4fac3c
-cluster_size: 174
+cluster_id: cluster-2026-12-22-5b8cad9350
+cluster_size: 171
 cluster_role: sibling
 cluster_canonical_slug: mccormick-unilever-merger-inquiry
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # McCormick / Unilever merger inquiry

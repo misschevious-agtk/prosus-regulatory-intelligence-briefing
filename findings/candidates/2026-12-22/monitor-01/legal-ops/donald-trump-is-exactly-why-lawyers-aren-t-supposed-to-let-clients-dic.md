@@ -22,11 +22,10 @@ entities:
   jurisdiction: US
   matched_alias: Facebook
 case_numbers: []
-cluster_id: cluster-2026-12-21-7d5e3b8d71
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: donald-trump-is-exactly-why-lawyers-aren-t-supposed-to-let-clients-dic
-ranked_at: '2026-12-28T17:30:14+00:00'
+cluster_id: cluster-2026-12-22-15a3a313f0
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Donald Trump Is Exactly Why Lawyers Aren’t Supposed To Let Clients Dictate Briefs — See Generally

@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-23-d0b5ea883d
 cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-28T17:30:14+00:00'
+ranked_at: '2026-12-29T15:38:08+00:00'
 ---
 
 # Todd Blanche Didn’t Want To Be In Your Stupid Club Anyway

@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-22-da74e177ee
+cluster_id: cluster-2026-12-23-89d95186bd
 cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: vivisol-air-liquide-home-oxygen-services-business-merger-inquiry
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Vivisol / Air Liquide (home oxygen services business) merger inquiry

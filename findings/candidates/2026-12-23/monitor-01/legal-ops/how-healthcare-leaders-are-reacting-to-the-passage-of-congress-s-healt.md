@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-23-747e77c16a
 cluster_size: 5
 cluster_role: canonical
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # How Healthcare Leaders Are Reacting To The Passage Of Congress’s Healthcare Package

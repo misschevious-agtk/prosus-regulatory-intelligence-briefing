@@ -17,11 +17,10 @@ entities:
   jurisdiction: INT
   matched_alias: WIPO
 case_numbers: []
-cluster_id: cluster-2026-12-22-32a3903976
+cluster_id: cluster-2026-12-23-4a7c576c12
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: wipo-s-creators-learn-intellectual-property-clip-initiative-expands-no
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # WIPO’s “Creators Learn Intellectual Property” (CLIP) Initiative Expands: Now  Supporting Visual Artists in Understanding and Managing their Rights

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-22-488294ebc7
-cluster_size: 9
+cluster_id: cluster-2026-12-23-520afc6ce3
+cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: experienced-practitioners-trademark-expungement-and-reexamination-peti
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Experienced practitioners: Trademark expungement and reexamination petitions

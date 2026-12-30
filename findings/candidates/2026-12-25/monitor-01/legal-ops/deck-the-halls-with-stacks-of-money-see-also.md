@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-22-6f05f9967a
-cluster_size: 47
+cluster_id: cluster-2026-12-23-6f8ffd188a
+cluster_size: 46
 cluster_role: sibling
 cluster_canonical_slug: biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Deck The Halls With Stacks Of Money — See Also

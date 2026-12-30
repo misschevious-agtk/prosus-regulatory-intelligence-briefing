@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: Commission Nationale de l'Informatique
 case_numbers: []
-cluster_id: cluster-2026-12-22-50e6b5bd9c
+cluster_id: cluster-2026-12-23-1803f77582
 cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: actualit-du-cepd-avis-sur-les-donn-es-d-infractions-p-nales-et-approba
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 17 décembre 2026

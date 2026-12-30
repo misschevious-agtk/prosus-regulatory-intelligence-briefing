@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-22-df7e39ab44
-cluster_size: 16
-cluster_role: sibling
-cluster_canonical_slug: buying-legal-ai-starts-before-the-demo
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_id: cluster-2026-12-23-803d670e1b
+cluster_size: 15
+cluster_role: canonical
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Buying Legal AI Starts Before the Demo

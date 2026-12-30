@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-22-7e86cb9e29
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: trump-agrees-to-be-deposed-hogwash
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_id: cluster-2026-12-23-6bee44b3de
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Trump Agrees To Be Deposed? Hogwash!

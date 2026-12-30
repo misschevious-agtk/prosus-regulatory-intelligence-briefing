@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-24-7c3f6c2ea1
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Render Unto Caesar: When Religious Duty Collides With Secular Law

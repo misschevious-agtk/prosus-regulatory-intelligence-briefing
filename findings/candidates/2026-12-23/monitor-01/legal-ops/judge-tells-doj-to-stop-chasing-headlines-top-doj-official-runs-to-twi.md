@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-22-fcd6c9e9dc
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: judge-tells-doj-to-stop-chasing-headlines-top-doj-official-runs-to-twi
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_id: cluster-2026-12-23-064339bf69
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Judge Tells DOJ To ‘Stop Chasing Headlines.’ Top DOJ Official Runs To Twitter Seeking Headlines.

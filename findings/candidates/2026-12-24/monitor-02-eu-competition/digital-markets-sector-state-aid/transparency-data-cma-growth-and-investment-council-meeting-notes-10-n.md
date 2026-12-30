@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-22-2460d6e9bc
+cluster_id: cluster-2026-12-23-aa329cb588
 cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: transparency-data-cma-growth-and-investment-council-meeting-notes-10-n
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Transparency data: CMA Growth and Investment Council meeting notes: 10 November 2026

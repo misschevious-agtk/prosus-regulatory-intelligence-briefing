@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-22-9855037f51
-cluster_size: 182
+cluster_id: cluster-2026-12-23-e919665183
+cluster_size: 184
 cluster_role: sibling
 cluster_canonical_slug: global-post-election-report
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # PerfectTed is making AI everyone’s advantage

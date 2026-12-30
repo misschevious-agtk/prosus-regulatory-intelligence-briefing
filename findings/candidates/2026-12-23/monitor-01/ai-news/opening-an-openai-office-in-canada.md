@@ -18,11 +18,10 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-22-b8bc151d09
+cluster_id: cluster-2026-12-23-13ff5deb31
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: opening-an-openai-office-in-canada
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Opening an OpenAI Office in Canada

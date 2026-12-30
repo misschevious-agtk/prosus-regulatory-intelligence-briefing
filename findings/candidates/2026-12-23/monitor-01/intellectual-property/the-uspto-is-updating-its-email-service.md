@@ -20,11 +20,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-22-fd710d09ee
+cluster_id: cluster-2026-12-23-9a59363bcc
 cluster_size: 79
-cluster_role: sibling
-cluster_canonical_slug: the-uspto-is-updating-its-email-service
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # The USPTO is updating its email service

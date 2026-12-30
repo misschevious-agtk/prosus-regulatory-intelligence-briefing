@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-22-6221645886
+cluster_id: cluster-2026-12-23-e080709207
 cluster_size: 16
 cluster_role: sibling
 cluster_canonical_slug: hugging-face-memo-series
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # State of Open Source on Hugging Face: Fall 2026

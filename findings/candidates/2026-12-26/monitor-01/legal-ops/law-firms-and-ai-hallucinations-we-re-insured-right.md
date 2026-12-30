@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-25-ae7270ea85
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: law-firms-and-ai-hallucinations-we-re-insured-right
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Law Firms And AI Hallucinations: We’re Insured, Right?

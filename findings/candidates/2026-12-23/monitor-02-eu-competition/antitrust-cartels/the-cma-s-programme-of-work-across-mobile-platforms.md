@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-22-fd9c80f4f3
-cluster_size: 80
+cluster_id: cluster-2026-12-23-8b7d6fa66b
+cluster_size: 72
 cluster_role: sibling
 cluster_canonical_slug: google-s-mobile-platform
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # The CMA's programme of work across mobile platforms

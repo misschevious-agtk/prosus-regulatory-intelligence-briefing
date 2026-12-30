@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-23-d0b5ea883d
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: todd-blanche-didn-t-want-to-be-in-your-stupid-club-anyway
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Todd Blanche Didn’t Want To Be In Your Stupid Club Anyway

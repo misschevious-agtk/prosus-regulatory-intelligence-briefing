@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-24-9161c9e7a4
-cluster_size: 6
+cluster_size: 7
 cluster_role: sibling
 cluster_canonical_slug: merry-christmas-patents-for-santa-the-tree-the-candy-cane-and-the-ging
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Merry Christmas: Patents for Santa, the Tree, the Candy Cane and the Gingerbread House

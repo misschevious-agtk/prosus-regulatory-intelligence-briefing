@@ -14,11 +14,11 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-28-c40bfa9347
-cluster_size: 7
+cluster_id: cluster-2026-12-23-fd0ee3a99a
+cluster_size: 108
 cluster_role: sibling
-cluster_canonical_slug: morning-docket-12-28-26
-ranked_at: '2026-12-29T15:38:08+00:00'
+cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Morning Docket: 12.29.26

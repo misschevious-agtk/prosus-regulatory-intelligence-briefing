@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-22-7704ac482d
+cluster_id: cluster-2026-12-23-cef3aa7459
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face-buckets
-ranked_at: '2026-12-29T15:38:08+00:00'
+ranked_at: '2026-12-30T14:53:56+00:00'
 ---
 
 # Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets

@@ -1,0 +1,37 @@
+---
+date_found: 2026-12-30
+monitor: monitor-01
+domain: legal-ops
+source_url: https://abovethelaw.com/2026/12/did-you-work-on-christmas/
+source_publisher: Above the Law
+source_date: Mon, 28 Dec 2026 16:11:00 +0000
+source_method: rss
+title: Did You Work On Christmas?
+matched_keywords:
+- Above the Law
+match_count: 1
+status: candidate
+entities: []
+case_numbers: []
+cluster_id: cluster-2026-12-23-fd0ee3a99a
+cluster_size: 108
+cluster_role: sibling
+cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
+ranked_at: '2026-12-30T14:53:56+00:00'
+---
+
+# Did You Work On Christmas?
+
+**Source:** [Above the Law](https://abovethelaw.com/2026/12/did-you-work-on-christmas/)
+**Published:** Mon, 28 Dec 2026 16:11:00 +0000
+**Matched keywords (1):** Above the Law
+
+## Summary excerpt
+
+Tell us whether you had to work over the holiday. The post Did You Work On Christmas? appeared first on Above the Law .
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

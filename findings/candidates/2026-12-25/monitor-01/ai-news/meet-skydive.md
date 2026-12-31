@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-23-73280cd459
+cluster_id: cluster-2026-12-24-cf86e88da7
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: meet-skydive
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Meet Skydive

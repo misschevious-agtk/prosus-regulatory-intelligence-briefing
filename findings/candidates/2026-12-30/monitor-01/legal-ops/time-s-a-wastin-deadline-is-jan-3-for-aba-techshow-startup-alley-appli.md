@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-30-4813869387
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Time’s a-Wastin’: Deadline is Jan. 3 for ABA TECHSHOW Startup Alley Applications

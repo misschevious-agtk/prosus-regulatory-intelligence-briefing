@@ -21,7 +21,7 @@ cluster_id: cluster-2026-12-24-b68fd01290
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: the-anti-antitrust-division
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # The Anti-Antitrust Division

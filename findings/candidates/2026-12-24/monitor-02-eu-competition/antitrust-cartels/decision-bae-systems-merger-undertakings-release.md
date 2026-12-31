@@ -17,11 +17,10 @@ entities:
   jurisdiction: UK
   matched_alias: Competition and Markets Authority
 case_numbers: []
-cluster_id: cluster-2026-12-23-612fed3d60
+cluster_id: cluster-2026-12-24-56752c69a3
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: decision-bae-systems-merger-undertakings-release
-ranked_at: '2026-12-30T14:53:56+00:00'
+cluster_role: canonical
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Decision: BAE Systems merger undertakings release

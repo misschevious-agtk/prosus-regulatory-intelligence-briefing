@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-24-ceec39ba92
 cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: sidley-just-announced-its-largest-partnership-class-ever-following-the
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Sidley Just Announced Its Largest Partnership Class Ever Following The Adoption Of Its Nonequity Tier

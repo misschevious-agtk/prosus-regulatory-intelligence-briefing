@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-24-2894b57202
 cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: the-in-house-view-750-law-dep-t-leaders-talk-billing-tech-and-insourci
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # The In-House View: 750 Law Dep’t Leaders Talk Billing, Tech, And Insourcing

@@ -25,9 +25,9 @@ entities:
   matched_alias: USPTO
 case_numbers: []
 cluster_id: cluster-2026-12-24-6110f8bd99
-cluster_size: 34
+cluster_size: 33
 cluster_role: canonical
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Lutnick’s Patent Office Is Making Bad Patents Harder To Challenge. His Kids’ Firm Is Suing With His Patents.

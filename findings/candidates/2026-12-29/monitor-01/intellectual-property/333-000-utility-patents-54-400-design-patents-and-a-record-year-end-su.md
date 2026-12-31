@@ -20,9 +20,9 @@ entities:
   matched_alias: USPTO
 case_numbers: []
 cluster_id: cluster-2026-12-29-b5d8426ca5
-cluster_size: 2
+cluster_size: 3
 cluster_role: canonical
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # 333,000 Utility Patents, 54,400 Design Patents, and a Record Year-End Surge

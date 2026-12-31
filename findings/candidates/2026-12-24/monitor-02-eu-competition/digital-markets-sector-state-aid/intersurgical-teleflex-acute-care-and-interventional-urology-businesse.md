@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-23-33696750a7
-cluster_size: 165
+cluster_id: cluster-2026-12-24-0a739093b3
+cluster_size: 162
 cluster_role: sibling
 cluster_canonical_slug: bt-talktalk-merger-inquiry
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Intersurgical / Teleflex (acute care and interventional urology businesses) merger inquiry

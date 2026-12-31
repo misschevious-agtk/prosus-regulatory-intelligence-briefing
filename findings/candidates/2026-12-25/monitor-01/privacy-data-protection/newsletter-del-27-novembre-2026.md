@@ -17,11 +17,11 @@ entities:
   jurisdiction: IT
   matched_alias: Garante
 case_numbers: []
-cluster_id: cluster-2026-12-23-2103105082
+cluster_id: cluster-2026-12-24-9d89426b20
 cluster_size: 56
 cluster_role: sibling
 cluster_canonical_slug: newsletter-del-16-luglio-2026-data-breach-il-garante-privacy-sanziona-
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # NEWSLETTER del 27 novembre 2026

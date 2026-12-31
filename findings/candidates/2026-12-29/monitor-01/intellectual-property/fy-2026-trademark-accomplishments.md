@@ -15,11 +15,11 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-23-d2b3afa8ce
-cluster_size: 14
+cluster_id: cluster-2026-12-24-0bf6c4c262
+cluster_size: 15
 cluster_role: sibling
 cluster_canonical_slug: remarks-by-john-a-squires-at-the-20th-annual-uspto-gipc-ip-attach-roun
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # FY 2026 Trademark accomplishments

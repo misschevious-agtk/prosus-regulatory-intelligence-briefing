@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-23-d94251bf43
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: skadden-snags-weil-s-german-team-grabs-top-spot-in-the-weil-diaspora
-ranked_at: '2026-12-30T14:53:56+00:00'
+cluster_id: cluster-2026-12-24-f538c9f881
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Skadden Snags Weil’s German Team, Grabs Top Spot In The Weil Diaspora

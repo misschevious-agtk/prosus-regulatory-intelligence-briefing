@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-23-4a02774fff
-cluster_size: 8
+cluster_id: cluster-2026-12-24-c8cc152eec
+cluster_size: 6
 cluster_role: sibling
-cluster_canonical_slug: law-firm-ai-procurement-strategy-no-easy-button
-ranked_at: '2026-12-30T14:53:56+00:00'
+cluster_canonical_slug: can-ai-skills-save-law-students-from-biglaw-s-ai-hiring-squeeze
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Law Firm Leverage: We Hardly Know You

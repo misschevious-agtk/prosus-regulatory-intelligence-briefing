@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-23-6f8ffd188a
-cluster_size: 46
-cluster_role: sibling
-cluster_canonical_slug: biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays
-ranked_at: '2026-12-30T14:53:56+00:00'
+cluster_id: cluster-2026-12-24-4802df22f5
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Some Biglaw Firms Are Making Bank, Others Are Losing Offices — See Also

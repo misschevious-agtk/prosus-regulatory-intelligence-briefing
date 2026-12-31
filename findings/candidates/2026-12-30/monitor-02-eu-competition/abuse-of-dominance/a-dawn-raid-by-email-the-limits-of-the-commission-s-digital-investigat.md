@@ -34,11 +34,11 @@ case_numbers:
   citation: C-496/23
 - scheme: EU Court of Justice
   citation: C-497/23
-cluster_id: cluster-2026-12-23-fd0ee3a99a
-cluster_size: 108
+cluster_id: cluster-2026-12-24-6ef3378233
+cluster_size: 114
 cluster_role: sibling
 cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # A Dawn Raid by Email? The Limits of the Commission’s Digital Investigations After Meta

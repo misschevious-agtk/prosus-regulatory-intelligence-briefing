@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-23-6f8ffd188a
-cluster_size: 46
-cluster_role: sibling
-cluster_canonical_slug: biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays
-ranked_at: '2026-12-30T14:53:56+00:00'
+cluster_id: cluster-2026-12-24-02561fda20
+cluster_size: 13
+cluster_role: canonical
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Biglaw Firm Is Doling Out Bonuses Of More Than $200K To Its Hardest-Working Associates

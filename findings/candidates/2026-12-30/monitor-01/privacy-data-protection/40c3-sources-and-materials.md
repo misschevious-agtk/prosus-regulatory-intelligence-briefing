@@ -24,10 +24,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-27-c36b28cb3d
-cluster_size: 162
+cluster_size: 165
 cluster_role: sibling
 cluster_canonical_slug: 40c3-sources-and-materials
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # 40c3 - Sources and Materials

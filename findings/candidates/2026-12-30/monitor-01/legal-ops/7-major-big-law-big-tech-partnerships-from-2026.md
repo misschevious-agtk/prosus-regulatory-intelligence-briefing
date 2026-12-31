@@ -25,7 +25,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-30-42bd3b31a1
 cluster_size: 2
 cluster_role: canonical
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # 7 Major Big Law/Big Tech Partnerships From 2026

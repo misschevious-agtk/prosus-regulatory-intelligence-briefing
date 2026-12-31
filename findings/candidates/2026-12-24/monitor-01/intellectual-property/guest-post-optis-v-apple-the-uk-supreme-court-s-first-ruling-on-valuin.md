@@ -17,11 +17,11 @@ entities: []
 case_numbers:
 - scheme: UK Supreme Court
   citation: '[2026] UKSC 40'
-cluster_id: cluster-2026-12-23-fd0ee3a99a
-cluster_size: 108
+cluster_id: cluster-2026-12-24-6ef3378233
+cluster_size: 114
 cluster_role: sibling
 cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # [Guest post]: Optis v Apple: the UK Supreme Court’s first ruling on valuing FRAND royalties

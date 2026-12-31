@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-30-42bd3b31a1
 cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: 7-major-big-law-big-tech-partnerships-from-2026
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Legaltech Rundown: Nixon Peabody Hires First AI and Innovation Director, LegalZoom Acquires Nav Technologies, and More

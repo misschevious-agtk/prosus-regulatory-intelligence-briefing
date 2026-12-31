@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-23-08b6d65a71
-cluster_size: 2
-cluster_role: sibling
-cluster_canonical_slug: your-billable-hours-are-the-tip-of-the-iceberg-tell-us-about-the-rest
-ranked_at: '2026-12-30T14:53:56+00:00'
+cluster_id: cluster-2026-12-24-297c118a14
+cluster_size: 1
+cluster_role: canonical
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Your Billable Hours Are The Tip Of The Iceberg. Tell Us About The Rest.

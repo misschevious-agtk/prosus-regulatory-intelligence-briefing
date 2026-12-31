@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-28-3334929933
-cluster_size: 3
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # New Legislation Aims To Get Breakthrough Medtech To Patients Faster

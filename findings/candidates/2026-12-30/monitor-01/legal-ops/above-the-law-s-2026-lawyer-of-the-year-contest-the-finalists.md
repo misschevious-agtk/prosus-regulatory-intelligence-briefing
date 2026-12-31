@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-30-52c74ee818
-cluster_size: 3
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: last-chance-vote-for-the-atl-holiday-card-contest-finalists-2026
-ranked_at: '2026-12-30T14:53:56+00:00'
+ranked_at: '2026-12-31T15:04:00+00:00'
 ---
 
 # Above The Law’s 2026 Lawyer Of The Year Contest: The Finalists!

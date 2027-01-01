@@ -23,11 +23,10 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-24-0f0cf6b17b
+cluster_id: cluster-2026-12-25-be632e18e8
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: conseil-d-tat-upholds-criteo-s-40m-gdpr-fine
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Conseil d'État upholds Criteo's €40M GDPR fine

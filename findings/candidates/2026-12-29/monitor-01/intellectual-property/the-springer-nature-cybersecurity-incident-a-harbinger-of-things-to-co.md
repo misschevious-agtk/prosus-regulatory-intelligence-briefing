@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-27-b214f4863f
-cluster_size: 5
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: the-springer-nature-cybersecurity-incident-a-harbinger-of-things-to-co
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # The Springer Nature "cybersecurity incident": A harbinger of things to come?

@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-ceec39ba92
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: sidley-just-announced-its-largest-partnership-class-ever-following-the
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-d59dcda0ed
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Sidley Just Announced Its Largest Partnership Class Ever Following The Adoption Of Its Nonequity Tier

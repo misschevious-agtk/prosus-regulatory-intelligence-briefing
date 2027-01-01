@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-24-231167ac33
+cluster_id: cluster-2026-12-25-6424ded70d
 cluster_size: 79
 cluster_role: sibling
 cluster_canonical_slug: the-uspto-is-updating-its-email-service
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # USPTO Vendor Portal

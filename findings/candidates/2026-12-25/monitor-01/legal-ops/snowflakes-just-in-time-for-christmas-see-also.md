@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-b1f17eb829
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: snowflakes-just-in-time-for-christmas-see-also
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-8a950b6249
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Snowflakes Just In Time For Christmas — See Also

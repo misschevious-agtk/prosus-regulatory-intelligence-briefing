@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-29-40fa53eb13
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: calling-mulligans-from-the-clubhouse
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Calling Mulligans From The Clubhouse

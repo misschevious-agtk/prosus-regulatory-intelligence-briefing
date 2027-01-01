@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-25-6d20ab71be
 cluster_size: 6
 cluster_role: canonical
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # The One About Prompt Portability When Lawyers Depart A Firm

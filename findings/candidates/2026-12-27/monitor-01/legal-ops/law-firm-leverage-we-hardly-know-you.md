@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-c8cc152eec
-cluster_size: 6
+cluster_id: cluster-2026-12-25-4f17c36e5f
+cluster_size: 4
 cluster_role: sibling
-cluster_canonical_slug: can-ai-skills-save-law-students-from-biglaw-s-ai-hiring-squeeze
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_canonical_slug: law-firm-leverage-we-hardly-know-you
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Law Firm Leverage: We Hardly Know You

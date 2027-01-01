@@ -17,11 +17,11 @@ entities: []
 case_numbers:
 - scheme: UK Court of Appeal
   citation: '[2026] EWCA Civ 1599'
-cluster_id: cluster-2026-12-24-6ef3378233
-cluster_size: 114
+cluster_id: cluster-2026-12-25-e7967c984b
+cluster_size: 129
 cluster_role: sibling
 cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Getty Images v Stability AI: Sparkly legal gymnastics à la Lord Justice Arnold

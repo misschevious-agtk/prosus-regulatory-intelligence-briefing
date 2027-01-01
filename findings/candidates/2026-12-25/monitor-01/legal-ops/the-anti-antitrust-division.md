@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-24-b68fd01290
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: the-anti-antitrust-division
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-7f8c1057c3
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # The Anti-Antitrust Division

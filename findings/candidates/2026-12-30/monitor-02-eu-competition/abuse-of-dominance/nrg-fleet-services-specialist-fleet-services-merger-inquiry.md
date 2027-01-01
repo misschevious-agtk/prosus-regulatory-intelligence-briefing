@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-24-0a739093b3
-cluster_size: 162
+cluster_id: cluster-2026-12-25-25bcff1e21
+cluster_size: 159
 cluster_role: sibling
 cluster_canonical_slug: bt-talktalk-merger-inquiry
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # NRG Fleet Services / Specialist Fleet Services merger inquiry

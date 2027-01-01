@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-6e8461e5d5
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: bad-choices-worse-choices
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-01bbb020e8
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Bad Choices, Worse Choices

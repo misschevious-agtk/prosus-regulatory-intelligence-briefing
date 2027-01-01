@@ -18,11 +18,10 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-24-8431369a81
+cluster_id: cluster-2026-12-25-185e213f8c
 cluster_size: 96
-cluster_role: sibling
-cluster_canonical_slug: co-operative-group-southern-co-operative-merger-inquiry
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Co-operative Group / Southern Co-operative merger inquiry

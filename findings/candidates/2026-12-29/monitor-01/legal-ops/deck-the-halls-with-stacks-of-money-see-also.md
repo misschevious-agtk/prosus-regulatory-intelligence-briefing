@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-4bdd2afffa
-cluster_size: 25
+cluster_id: cluster-2026-12-25-b90b6a53b8
+cluster_size: 24
 cluster_role: sibling
-cluster_canonical_slug: dreaming-of-a-white-case-christmas-biglaw-giant-s-associates-are-seein
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_canonical_slug: biglaw-firm-matches-market-raises-and-bonuses-but-associates-aren-t-fe
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Deck The Halls With Stacks Of Money — See Also

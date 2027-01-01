@@ -13,10 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-30-52c74ee818
-cluster_size: 6
-cluster_role: canonical
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-e7967c984b
+cluster_size: 129
+cluster_role: sibling
+ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_canonical_slug: bad-day-to-be-a-platform-ohio-court-clears-google-s-shopping-ads-but-s
 ---
 
 # Last Chance: Vote For The ATL Holiday Card Contest Finalists! (2026)

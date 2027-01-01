@@ -21,11 +21,11 @@ match_count: 9
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-b9e39e51c6
-cluster_size: 3
+cluster_id: cluster-2026-12-25-6a15554051
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: crif-case-shows-public-registries-are-increasingly-being-misused
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # CRIF case shows: Public registries are increasingly being misused

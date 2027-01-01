@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-a92c5cc781
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: the-copyright-office-belongs-in-a-library-not-in-the-president-s-hands
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-abf84998aa
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # The Copyright Office Belongs In A Library, Not In The President’s Hands

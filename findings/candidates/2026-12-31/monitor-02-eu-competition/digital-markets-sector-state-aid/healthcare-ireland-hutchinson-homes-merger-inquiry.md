@@ -18,10 +18,10 @@ entities:
   matched_alias: CMA
 case_numbers: []
 cluster_id: cluster-2026-12-30-67d63f2c05
-cluster_size: 6
+cluster_size: 9
 cluster_role: sibling
 cluster_canonical_slug: healthcare-ireland-hutchinson-homes-merger-inquiry
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Healthcare Ireland / Hutchinson Homes merger inquiry

@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-24-02561fda20
-cluster_size: 13
-cluster_role: sibling
-cluster_canonical_slug: biglaw-firm-is-doling-out-bonuses-of-more-than-200k-to-its-hardest-wor
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_id: cluster-2026-12-25-d671a1d0e8
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Blanche Blanked — See Also

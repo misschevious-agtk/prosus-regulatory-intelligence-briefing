@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-29-b955a0d6a7
-cluster_size: 3
+cluster_size: 4
 cluster_role: canonical
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # SOAR presents: Learn the three-step approach to filing a patent application without an attorney

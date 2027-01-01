@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: OpenAI
 case_numbers: []
-cluster_id: cluster-2026-12-24-2d52ee5886
+cluster_id: cluster-2026-12-25-c8ec669b59
 cluster_size: 184
 cluster_role: sibling
 cluster_canonical_slug: a-sonnet-for-another-machine
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Preserving human understanding in the age of superintelligence

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-dd92b640f7
-cluster_size: 4
+cluster_id: cluster-2026-12-25-4f403b6cc1
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: todd-blanche-didn-t-want-to-be-in-your-stupid-club-anyway
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Todd Blanche Didn’t Want To Be In Your Stupid Club Anyway

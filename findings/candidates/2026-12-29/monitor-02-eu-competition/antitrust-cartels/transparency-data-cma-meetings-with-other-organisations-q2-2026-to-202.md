@@ -17,11 +17,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-24-608d0ddace
+cluster_id: cluster-2026-12-25-5204d7d90e
 cluster_size: 24
 cluster_role: sibling
 cluster_canonical_slug: transparency-data-cma-meetings-with-other-organisations-q2-2026-to-202
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Transparency data: CMA: meetings with other organisations, Q2 2026 to 2027

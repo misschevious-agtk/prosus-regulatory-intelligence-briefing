@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-28-3c8196e1d3
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: cabinet-secretary-doesn-t-let-a-little-thing-like-a-court-order-stop-h
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Cabinet Secretary Doesn’t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message

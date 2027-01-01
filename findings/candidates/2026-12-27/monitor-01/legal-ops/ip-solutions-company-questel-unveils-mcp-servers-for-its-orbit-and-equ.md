@@ -18,11 +18,11 @@ entities:
   jurisdiction: US
   matched_alias: X Corp
 case_numbers: []
-cluster_id: cluster-2026-12-24-225e59c901
+cluster_id: cluster-2026-12-25-e3f3b7965e
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equ
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # IP Solutions Company Questel Unveils MCP Servers for Its Orbit and Equinox Corporate Platforms

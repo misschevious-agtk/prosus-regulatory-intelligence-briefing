@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-1a383a8702
+cluster_id: cluster-2026-12-25-c2369236e0
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: nist-researchers-correct-common-error-confounding-nanotech-measurement
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # NIST Researchers Correct Common Error Confounding Nanotech Measurements

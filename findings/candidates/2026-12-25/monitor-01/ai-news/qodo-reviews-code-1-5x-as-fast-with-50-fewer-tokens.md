@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-996202fcda
+cluster_id: cluster-2026-12-25-a5852544fb
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Qodo reviews code 1.5x as fast with 50% fewer tokens

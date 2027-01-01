@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-24-de9a6a401b
-cluster_size: 5
+cluster_id: cluster-2026-12-25-2b8d7f1486
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: tis-the-season-for-thomas-and-alito-s-self-importance-to-cost-conserva
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # ’Tis The Season For Thomas And Alito’s Self-Importance To Cost Conservatives Their Supreme Court Majority

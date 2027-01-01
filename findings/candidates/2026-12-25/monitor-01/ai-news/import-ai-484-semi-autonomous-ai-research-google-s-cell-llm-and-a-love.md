@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-24-0b6e8a1c50
+cluster_id: cluster-2026-12-25-e0714d54bd
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: import-ai-484-semi-autonomous-ai-research-google-s-cell-llm-and-a-love
-ranked_at: '2026-12-31T15:04:00+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI

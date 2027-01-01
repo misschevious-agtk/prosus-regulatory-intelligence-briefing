@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: CNIL
 case_numbers: []
-cluster_id: cluster-2026-12-24-5321d12590
+cluster_id: cluster-2026-12-25-e7950a65d3
 cluster_size: 16
 cluster_role: sibling
 cluster_canonical_slug: cybers-curit-la-cnil-met-en-demeure-la-direction-g-n-rale-des-finances
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)

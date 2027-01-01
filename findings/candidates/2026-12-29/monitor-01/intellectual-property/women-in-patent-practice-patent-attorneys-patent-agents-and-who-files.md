@@ -15,10 +15,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-28-9744b688ee
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: women-in-patent-practice-patent-attorneys-patent-agents-and-who-files
-ranked_at: '2026-12-31T15:04:00+00:00'
+ranked_at: '2027-01-01T15:34:41+00:00'
 ---
 
 # Women in Patent Practice: Patent Attorneys, Patent Agents, and Who Files

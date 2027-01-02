@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-2916cac952
-cluster_size: 5
-cluster_role: sibling
-cluster_canonical_slug: render-unto-caesar-when-religious-duty-collides-with-secular-law
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_id: cluster-2026-12-26-cf704df53e
+cluster_size: 4
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Render Unto Caesar: When Religious Duty Collides With Secular Law

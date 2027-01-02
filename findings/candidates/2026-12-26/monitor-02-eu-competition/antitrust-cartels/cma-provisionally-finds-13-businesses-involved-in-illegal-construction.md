@@ -18,11 +18,10 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-25-44590b964f
+cluster_id: cluster-2026-12-26-5fc1862264
 cluster_size: 24
-cluster_role: sibling
-cluster_canonical_slug: cma-provisionally-finds-13-businesses-involved-in-illegal-construction
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # CMA provisionally finds 13 businesses involved in illegal construction cartel

@@ -25,11 +25,10 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-25-6bb38f0fcf
-cluster_size: 4
-cluster_role: sibling
-cluster_canonical_slug: uspto-tells-judges-that-staying-the-case-will-help-keep-an-ipr-alive
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_id: cluster-2026-12-26-4682a922d8
+cluster_size: 3
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # USPTO Tells Judges That Staying the Case Will Help Keep an IPR Alive

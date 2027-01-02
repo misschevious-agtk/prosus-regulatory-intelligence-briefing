@@ -14,9 +14,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2027-01-01-3a15eb9c95
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # The Alleged Honeypot Was Working In Biglaw

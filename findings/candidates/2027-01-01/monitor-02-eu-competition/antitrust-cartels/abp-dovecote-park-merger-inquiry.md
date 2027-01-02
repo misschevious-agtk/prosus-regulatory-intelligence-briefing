@@ -18,11 +18,11 @@ entities:
   jurisdiction: UK
   matched_alias: CMA
 case_numbers: []
-cluster_id: cluster-2026-12-25-185e213f8c
+cluster_id: cluster-2026-12-26-33568e7d1b
 cluster_size: 96
 cluster_role: sibling
 cluster_canonical_slug: co-operative-group-southern-co-operative-merger-inquiry
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # ABP / Dovecote Park merger inquiry

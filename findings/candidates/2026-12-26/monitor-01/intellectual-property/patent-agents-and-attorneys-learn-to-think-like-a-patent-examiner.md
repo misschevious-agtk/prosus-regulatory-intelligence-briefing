@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-fed092a8dd
+cluster_id: cluster-2026-12-26-aae559ce67
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: patent-agents-and-attorneys-learn-to-think-like-a-patent-examiner
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Patent agents and attorneys: Learn to think like a patent examiner

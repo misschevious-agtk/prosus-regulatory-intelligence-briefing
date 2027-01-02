@@ -20,9 +20,9 @@ entities:
   matched_alias: WIPO
 case_numbers: []
 cluster_id: cluster-2027-01-01-1fca0d33a3
-cluster_size: 1
+cluster_size: 2
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Nice Agreement Thirteenth Edition version 2026 general remarks, class headings and explanatory notes

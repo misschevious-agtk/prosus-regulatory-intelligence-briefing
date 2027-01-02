@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-3cf39c6ab5
+cluster_id: cluster-2026-12-26-305c605cf3
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: nist-project-aims-to-accelerate-mobile-driver-s-license-adoption
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # NIST Project Aims to Accelerate Mobile Driver’s License Adoption

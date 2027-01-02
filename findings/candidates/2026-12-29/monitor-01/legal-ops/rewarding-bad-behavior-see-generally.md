@@ -22,7 +22,7 @@ cluster_id: cluster-2026-12-28-b73352866c
 cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: rewarding-bad-behavior-see-generally
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Rewarding Bad Behavior — See Generally

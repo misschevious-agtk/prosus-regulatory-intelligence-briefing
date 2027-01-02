@@ -19,11 +19,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-25-b25d502c5d
-cluster_size: 31
+cluster_id: cluster-2026-12-26-3a82e26510
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: lutnick-s-patent-office-is-making-bad-patents-harder-to-challenge-his-
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Thanks USPTO: Florida Mortgage Firms In Legal Battle Over Completely Descriptive Trademark

@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-6198ec0ed8
-cluster_size: 5
+cluster_id: cluster-2026-12-26-95c96da1eb
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: jeff-clark-thinks-he-got-lower-grades-in-law-school-because-he-was-con
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Jeff Clark Thinks He Got Lower Grades In Law School Because He Was Conservative. Aw… Honey, No

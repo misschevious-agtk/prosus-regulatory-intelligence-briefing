@@ -15,9 +15,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-27-b214f4863f
-cluster_size: 6
+cluster_size: 7
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # The Springer Nature "cybersecurity incident": A harbinger of things to come?

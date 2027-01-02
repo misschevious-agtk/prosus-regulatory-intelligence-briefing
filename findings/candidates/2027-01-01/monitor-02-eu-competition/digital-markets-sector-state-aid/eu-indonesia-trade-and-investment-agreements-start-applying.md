@@ -18,10 +18,10 @@ entities:
   matched_alias: European Commission
 case_numbers: []
 cluster_id: cluster-2027-01-01-700354f715
-cluster_size: 2
+cluster_size: 4
 cluster_role: sibling
 cluster_canonical_slug: eu-indonesia-trade-and-investment-agreements-start-applying
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # EU-Indonesia trade and investment agreements start applying

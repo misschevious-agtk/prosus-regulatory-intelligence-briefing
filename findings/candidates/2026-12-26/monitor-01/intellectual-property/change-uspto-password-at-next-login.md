@@ -17,11 +17,10 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-25-ccfa0b2264
+cluster_id: cluster-2026-12-26-18264c7422
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: change-uspto-password-at-next-login
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Change USPTO Password at Next Login

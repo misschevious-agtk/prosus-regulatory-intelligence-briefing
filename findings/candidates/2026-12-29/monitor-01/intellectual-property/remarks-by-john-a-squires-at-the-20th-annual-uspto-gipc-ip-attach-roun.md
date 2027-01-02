@@ -20,11 +20,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-25-e5726f40da
+cluster_id: cluster-2026-12-26-f94f78f8e0
 cluster_size: 16
 cluster_role: sibling
 cluster_canonical_slug: remarks-by-john-a-squires-at-the-20th-annual-uspto-gipc-ip-attach-roun
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Remarks by John A. Squires at the 20th Annual USPTO-GIPC IP Attaché Roundtable

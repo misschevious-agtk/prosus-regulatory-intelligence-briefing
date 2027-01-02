@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-364abc825e
+cluster_id: cluster-2026-12-26-ef971779f2
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: self-employed-solopreneur-nist-has-a-cybersecurity-guide-just-for-you
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You

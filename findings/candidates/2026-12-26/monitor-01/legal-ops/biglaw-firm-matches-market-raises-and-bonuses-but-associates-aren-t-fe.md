@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-b90b6a53b8
-cluster_size: 24
-cluster_role: sibling
-cluster_canonical_slug: biglaw-firm-matches-market-raises-and-bonuses-but-associates-aren-t-fe
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_id: cluster-2026-12-26-2870b5c253
+cluster_size: 20
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Biglaw Firm Matches Market Raises And Bonuses, But Associates Aren’t Feeling The Holiday Cheer

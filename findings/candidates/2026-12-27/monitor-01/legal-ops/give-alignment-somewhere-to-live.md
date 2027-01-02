@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-2d5ebbed94
-cluster_size: 3
+cluster_id: cluster-2026-12-26-9caf2e059f
+cluster_size: 2
 cluster_role: sibling
 cluster_canonical_slug: give-alignment-somewhere-to-live
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Give Alignment Somewhere To Live

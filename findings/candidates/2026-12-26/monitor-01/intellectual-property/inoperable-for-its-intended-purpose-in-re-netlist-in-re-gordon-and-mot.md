@@ -15,11 +15,10 @@ match_count: 3
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-7eed27fd59
+cluster_id: cluster-2026-12-26-0b3e2466c9
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: inoperable-for-its-intended-purpose-in-re-netlist-in-re-gordon-and-mot
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Inoperable for Its Intended Purpose: In re Netlist, In re Gordon and Motivation to Combine

@@ -16,9 +16,9 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-31-d605044350
-cluster_size: 2
+cluster_size: 3
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Patent Exhaustion by Eminent Domain: Section 1498 and Induced Infringement in Arbutus v. Moderna

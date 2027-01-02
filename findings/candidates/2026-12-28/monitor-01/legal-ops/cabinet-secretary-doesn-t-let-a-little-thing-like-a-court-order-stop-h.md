@@ -16,7 +16,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-28-3c8196e1d3
 cluster_size: 4
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Cabinet Secretary Doesn’t Let A Little Thing Like A Court Order Stop Her From Religious Holiday Message

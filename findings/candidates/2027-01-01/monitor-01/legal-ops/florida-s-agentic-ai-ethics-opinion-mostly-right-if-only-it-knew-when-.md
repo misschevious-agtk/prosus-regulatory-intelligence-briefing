@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-31-7194a2e5b8
-cluster_size: 4
+cluster_size: 6
 cluster_role: sibling
 cluster_canonical_slug: florida-s-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop

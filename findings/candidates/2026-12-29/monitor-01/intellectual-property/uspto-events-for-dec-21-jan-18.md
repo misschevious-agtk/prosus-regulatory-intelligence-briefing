@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: USPTO
 case_numbers: []
-cluster_id: cluster-2026-12-25-6424ded70d
+cluster_id: cluster-2026-12-26-dfcae7787a
 cluster_size: 79
 cluster_role: sibling
 cluster_canonical_slug: the-uspto-is-updating-its-email-service
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # USPTO events for Dec. 21 - Jan. 18

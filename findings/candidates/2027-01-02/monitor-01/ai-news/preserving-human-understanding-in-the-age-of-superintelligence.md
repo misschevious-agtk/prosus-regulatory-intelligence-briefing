@@ -1,0 +1,41 @@
+---
+date_found: 2027-01-02
+monitor: monitor-01
+domain: ai-news
+source_url: https://openai.com/index/preserving-human-understanding
+source_publisher: OpenAI blog
+source_date: Mon, 14 Dec 2026 12:00:00 GMT
+source_method: rss
+title: Preserving human understanding in the age of superintelligence
+matched_keywords:
+- OpenAI
+match_count: 1
+status: candidate
+entities:
+- name: OpenAI
+  type: company
+  jurisdiction: US
+  matched_alias: OpenAI
+case_numbers: []
+cluster_id: cluster-2026-12-26-3e21fb57c1
+cluster_size: 184
+cluster_role: sibling
+cluster_canonical_slug: a-sonnet-for-another-machine
+ranked_at: '2027-01-02T14:16:43+00:00'
+---
+
+# Preserving human understanding in the age of superintelligence
+
+**Source:** [OpenAI blog](https://openai.com/index/preserving-human-understanding)
+**Published:** Mon, 14 Dec 2026 12:00:00 GMT
+**Matched keywords (1):** OpenAI
+
+## Summary excerpt
+
+OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

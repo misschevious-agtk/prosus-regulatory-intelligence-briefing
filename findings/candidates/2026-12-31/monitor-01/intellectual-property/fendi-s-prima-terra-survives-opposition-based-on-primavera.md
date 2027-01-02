@@ -25,11 +25,11 @@ entities:
 case_numbers:
 - scheme: EU General Court
   citation: T-65/26
-cluster_id: cluster-2026-12-25-7abc0f7e13
+cluster_id: cluster-2026-12-26-832d625eb8
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: fendi-s-prima-terra-survives-opposition-based-on-primavera
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Fendi’s “PRIMA TERRA” survives opposition based on “PRIMAVERA”

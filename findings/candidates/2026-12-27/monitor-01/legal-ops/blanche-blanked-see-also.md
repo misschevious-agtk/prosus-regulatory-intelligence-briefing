@@ -17,11 +17,11 @@ entities:
   jurisdiction: US
   matched_alias: DOJ
 case_numbers: []
-cluster_id: cluster-2026-12-25-d671a1d0e8
-cluster_size: 4
+cluster_id: cluster-2026-12-26-5274d0c60a
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: blanche-blanked-see-also
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Blanche Blanked — See Also

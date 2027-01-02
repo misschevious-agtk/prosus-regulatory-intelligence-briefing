@@ -17,11 +17,11 @@ entities:
   jurisdiction: FR
   matched_alias: Commission Nationale de l'Informatique
 case_numbers: []
-cluster_id: cluster-2026-12-25-e7950a65d3
+cluster_id: cluster-2026-12-26-80e4a10d9a
 cluster_size: 16
 cluster_role: sibling
 cluster_canonical_slug: cybers-curit-la-cnil-met-en-demeure-la-direction-g-n-rale-des-finances
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Ordre du jour de la séance plénière du 10 décembre 2026

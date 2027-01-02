@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-f6e0c53935
+cluster_id: cluster-2026-12-26-af69232235
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: nist-report-assesses-wind-damage-from-hurricane-ian-s-landfall-in-flor
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida

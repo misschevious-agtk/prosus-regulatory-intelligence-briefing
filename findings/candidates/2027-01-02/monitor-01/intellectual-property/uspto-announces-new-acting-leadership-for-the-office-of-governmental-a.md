@@ -1,0 +1,44 @@
+---
+date_found: 2027-01-02
+monitor: monitor-01
+domain: intellectual-property
+source_url: https://www.uspto.gov/subscription-center/2026/uspto-announces-new-acting-leadership-office-governmental-affairs
+source_publisher: USPTO news
+source_date: Wed, 12/16/2026 - 11:35
+source_method: rss
+title: USPTO announces new acting leadership for the Office of Governmental Affairs
+matched_keywords:
+- patent
+- Patent
+- trademark
+- USPTO
+match_count: 4
+status: candidate
+entities:
+- name: United States Patent and Trademark Office
+  type: regulator
+  jurisdiction: US
+  matched_alias: USPTO
+case_numbers: []
+cluster_id: cluster-2026-12-26-dfcae7787a
+cluster_size: 79
+cluster_role: sibling
+cluster_canonical_slug: the-uspto-is-updating-its-email-service
+ranked_at: '2027-01-02T14:16:43+00:00'
+---
+
+# USPTO announces new acting leadership for the Office of Governmental Affairs
+
+**Source:** [USPTO news](https://www.uspto.gov/subscription-center/2026/uspto-announces-new-acting-leadership-office-governmental-affairs)
+**Published:** Wed, 12/16/2026 - 11:35
+**Matched keywords (4):** patent, Patent, trademark, USPTO
+
+## Summary excerpt
+
+[[VIEW_THIS]] News Brief USPTO announces new acting leadership for the Office of Governmental Affairs America’s Innovation Agency, the U.S. Patent and Trademark Office (USPTO), announced...
+
+---
+
+*Auto-generated candidate from `scripts/fetch_articles.py`. Review against the
+persona's `interrogation-checklist.md` before promoting to a formal finding
+under `output-schema.md`.*

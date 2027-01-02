@@ -13,11 +13,11 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-131b1b0ea5
+cluster_id: cluster-2026-12-26-fbafc80673
 cluster_size: 8
 cluster_role: sibling
 cluster_canonical_slug: guidance-private-motor-insurance-market-investigation-order-2015
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Guidance: Private Motor Insurance Market Investigation Order 2015

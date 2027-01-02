@@ -22,11 +22,11 @@ entities:
   jurisdiction: US
   matched_alias: Google
 case_numbers: []
-cluster_id: cluster-2026-12-25-81c94d1c86
+cluster_id: cluster-2026-12-26-eb3426f79f
 cluster_size: 72
 cluster_role: sibling
 cluster_canonical_slug: google-s-mobile-platform
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Google’s mobile platform

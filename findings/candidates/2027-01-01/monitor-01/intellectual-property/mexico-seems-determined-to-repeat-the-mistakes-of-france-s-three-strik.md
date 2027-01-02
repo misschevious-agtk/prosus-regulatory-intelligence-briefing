@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-31-52ac2e46b2
-cluster_size: 2
+cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: mexico-seems-determined-to-repeat-the-mistakes-of-france-s-three-strik
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law

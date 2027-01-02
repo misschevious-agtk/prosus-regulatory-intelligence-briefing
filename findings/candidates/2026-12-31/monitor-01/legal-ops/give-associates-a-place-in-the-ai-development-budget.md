@@ -17,7 +17,7 @@ cluster_id: cluster-2026-12-29-a17a540878
 cluster_size: 3
 cluster_role: sibling
 cluster_canonical_slug: give-associates-a-place-in-the-ai-development-budget
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Give Associates A Place In The AI Development Budget

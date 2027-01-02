@@ -14,10 +14,10 @@ status: candidate
 entities: []
 case_numbers: []
 cluster_id: cluster-2026-12-29-0c6dff7d67
-cluster_size: 4
+cluster_size: 5
 cluster_role: sibling
 cluster_canonical_slug: why-2026-was-the-most-disruptive-year-ever-in-legal-tech
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Why 2026 Was the Most Disruptive Year Ever in Legal Tech

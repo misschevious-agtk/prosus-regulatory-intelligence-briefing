@@ -20,7 +20,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-29-c54f9a9994
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # OpenAI’s ‘Rogue’ AI Wedding Looks A Lot Less Rogue In The Details

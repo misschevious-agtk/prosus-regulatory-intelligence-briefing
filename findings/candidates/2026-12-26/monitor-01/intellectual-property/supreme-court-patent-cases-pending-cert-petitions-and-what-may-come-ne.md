@@ -14,11 +14,10 @@ match_count: 2
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-89e497f38a
+cluster_id: cluster-2026-12-26-52128fb0fe
 cluster_size: 8
-cluster_role: sibling
-cluster_canonical_slug: supreme-court-patent-cases-pending-cert-petitions-and-what-may-come-ne
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Supreme Court Patent Cases: Pending Cert Petitions and What May Come Next (December 2026)

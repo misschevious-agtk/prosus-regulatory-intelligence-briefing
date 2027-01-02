@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-e6e208bfb1
-cluster_size: 6
-cluster_role: sibling
-cluster_canonical_slug: the-case-for-being-a-3-out-of-5-lawyer
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_id: cluster-2026-12-26-857208e399
+cluster_size: 5
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # The Case For Being A 3 Out Of 5 Lawyer

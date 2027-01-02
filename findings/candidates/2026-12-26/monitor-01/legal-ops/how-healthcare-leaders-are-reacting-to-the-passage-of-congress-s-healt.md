@@ -13,11 +13,10 @@ match_count: 1
 status: candidate
 entities: []
 case_numbers: []
-cluster_id: cluster-2026-12-25-e68924d903
-cluster_size: 3
-cluster_role: sibling
-cluster_canonical_slug: how-healthcare-leaders-are-reacting-to-the-passage-of-congress-s-healt
-ranked_at: '2027-01-01T15:34:41+00:00'
+cluster_id: cluster-2026-12-26-d1d8658c7a
+cluster_size: 2
+cluster_role: canonical
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # How Healthcare Leaders Are Reacting To The Passage Of Congress’s Healthcare Package

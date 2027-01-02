@@ -18,7 +18,7 @@ case_numbers: []
 cluster_id: cluster-2026-12-30-ae9147320c
 cluster_size: 1
 cluster_role: canonical
-ranked_at: '2027-01-01T15:34:41+00:00'
+ranked_at: '2027-01-02T14:16:43+00:00'
 ---
 
 # Is AI Notetaking Technology Worth the Business Risk?
